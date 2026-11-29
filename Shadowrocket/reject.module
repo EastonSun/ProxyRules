@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-11-28 08:01:55 (北京时间)
-#!rule_count = 44420
+#!update = 2026-11-29 08:02:07 (北京时间)
+#!rule_count = 44422
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -42766,6 +42766,8 @@ DOMAIN-SUFFIX,winfuture.de###div-divrecund,REJECT
 DOMAIN-SUFFIX,winfuture.de###g_content_recommendation,REJECT
 DOMAIN-SUFFIX,winfuture.de###ob_mb1,REJECT
 DOMAIN-SUFFIX,winfuture.de##.rutschdiv,REJECT
+DOMAIN-SUFFIX,winfuture.de##.ue-werbung,REJECT
+DOMAIN-SUFFIX,winfuture.de##.wf-wp,REJECT
 DOMAIN-SUFFIX,wired.com##.ad--footer,REJECT
 DOMAIN-SUFFIX,wired.com##.ad-stickyhero-enable-mobile,REJECT
 DOMAIN-SUFFIX,wired.com##.amp-wp-banner-ad,REJECT
