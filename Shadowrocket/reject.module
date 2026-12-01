@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-11-30 08:02:13 (北京时间)
-#!rule_count = 44421
+#!update = 2026-12-01 08:02:21 (北京时间)
+#!rule_count = 44420
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -42824,7 +42824,6 @@ DOMAIN-SUFFIX,woman.ru###div-mob-video,REJECT
 DOMAIN-SUFFIX,woman.ru##.mob-in__container,REJECT
 DOMAIN-SUFFIX,woman.ru##.notification__ad,REJECT
 DOMAIN-SUFFIX,womane.ru###slidebox_container,REJECT
-DOMAIN-SUFFIX,womanlife.online##.afc_popup,REJECT
 DOMAIN-SUFFIX,won.wooribank.com,REJECT
 DOMAIN-SUFFIX,woodpeckerlog.com,REJECT
 DOMAIN-SUFFIX,woodruffsweitzer.actonservice.com,REJECT

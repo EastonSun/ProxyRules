@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-11-30 08:02:13 (北京时间)
-#!rule_count = 135238
+#!update = 2026-12-01 08:02:21 (北京时间)
+#!rule_count = 135242
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -11276,6 +11276,7 @@ DOMAIN-SUFFIX,alibaba.net,DIRECT
 DOMAIN-SUFFIX,alibabacapital.com,DIRECT
 DOMAIN-SUFFIX,alibabachengdun.com,DIRECT
 DOMAIN-SUFFIX,alibabachengdun.net,DIRECT
+DOMAIN-SUFFIX,alibabacloudsso.com,DIRECT
 DOMAIN-SUFFIX,alibabacorp.com,DIRECT
 DOMAIN-SUFFIX,alibabadesign-enable.com,DIRECT
 DOMAIN-SUFFIX,alibabadesign.com,DIRECT
@@ -20910,6 +20911,9 @@ DOMAIN-SUFFIX,chatppt.com,DIRECT
 DOMAIN-SUFFIX,chatqidian.cn,DIRECT
 DOMAIN-SUFFIX,chatqidian.net,DIRECT
 DOMAIN-SUFFIX,chatqp.net,DIRECT
+DOMAIN-SUFFIX,chatterfly.cn,DIRECT
+DOMAIN-SUFFIX,chatterfly.tencent.com,DIRECT
+DOMAIN-SUFFIX,chatterflycdn.com,DIRECT
 DOMAIN-SUFFIX,chattext.cn,DIRECT
 DOMAIN-SUFFIX,chatvgx.com,DIRECT
 DOMAIN-SUFFIX,chatwrite.net,DIRECT
