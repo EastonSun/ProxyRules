@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-01 08:02:21 (北京时间)
-#!rule_count = 44420
+#!update = 2026-12-02 08:02:31 (北京时间)
+#!rule_count = 44424
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -4746,6 +4746,7 @@ DOMAIN-SUFFIX,adhood.com,REJECT
 DOMAIN-SUFFIX,adhub.porcino-kinoko.workers.dev,REJECT
 DOMAIN-SUFFIX,adhudg.nec-lavie.jp,REJECT
 DOMAIN-SUFFIX,adi.ni.com,REJECT
+DOMAIN-SUFFIX,adimage.bwton.com,REJECT
 DOMAIN-SUFFIX,adimg.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,adinfo.tango.me,REJECT
 DOMAIN-SUFFIX,adintl.cn,REJECT
@@ -5148,6 +5149,7 @@ DOMAIN-SUFFIX,advisorservicesfpc.etradefinancial.com,REJECT
 DOMAIN-SUFFIX,advisorycloud-dev.actonservice.com,REJECT
 DOMAIN-SUFFIX,advombat.ru,REJECT
 DOMAIN-SUFFIX,advtek.actonservice.com,REJECT
+DOMAIN-SUFFIX,adwangmail.com,REJECT
 DOMAIN-SUFFIX,adwmab.card-db.com,REJECT
 DOMAIN-SUFFIX,adx-*.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,adx-*.op.dbankcloud.com.edgekey.net,REJECT
@@ -8195,6 +8197,7 @@ DOMAIN-SUFFIX,bianxian.com,REJECT
 DOMAIN-SUFFIX,biberukalap.com,REJECT
 DOMAIN-SUFFIX,bibglj.timberland.fr,REJECT
 DOMAIN-SUFFIX,bicp-analytics.postscript.io,REJECT
+DOMAIN-SUFFIX,bid.buluken.com,REJECT
 DOMAIN-SUFFIX,bid.shanghailingye.cn,REJECT
 DOMAIN-SUFFIX,bidder.a11.vega.aurion11.io,REJECT
 DOMAIN-SUFFIX,bidder.mediams.mb.softbank.jp,REJECT
@@ -11970,6 +11973,7 @@ DOMAIN-SUFFIX,dni.ru##.article-footer-adv,REJECT
 DOMAIN-SUFFIX,dni.ru##.container__partners-line,REJECT
 DOMAIN-SUFFIX,dnkeyt.svetsochtillbehor.se,REJECT
 DOMAIN-SUFFIX,dnltkp.lampeetlumiere.fr,REJECT
+DOMAIN-SUFFIX,dnsrobot.net##.ad-break,REJECT
 DOMAIN-SUFFIX,dnt-userreport.com,REJECT
 DOMAIN-SUFFIX,dnxcok.pentik.com,REJECT
 DOMAIN-SUFFIX,do-not-tracker.org,REJECT

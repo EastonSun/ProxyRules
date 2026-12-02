@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-01 08:02:21 (北京时间)
-#!rule_count = 29199
+#!update = 2026-12-02 08:02:31 (北京时间)
+#!rule_count = 29200
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -1461,6 +1461,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk,PROXY
 DOMAIN-SUFFIX,alibabacloud.com.my,PROXY
 DOMAIN-SUFFIX,alibabacloud.com.sg,PROXY
 DOMAIN-SUFFIX,alibabacloud.com.tw,PROXY
+DOMAIN-SUFFIX,alibabacloudsso.com,PROXY
 DOMAIN-SUFFIX,alicejapan.co.jp,PROXY
 DOMAIN-SUFFIX,alicloud.com,PROXY
 DOMAIN-SUFFIX,aliengu.com,PROXY
