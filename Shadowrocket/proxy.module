@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-02 08:02:31 (北京时间)
-#!rule_count = 29200
+#!update = 2026-12-03 08:02:16 (北京时间)
+#!rule_count = 29202
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -26129,6 +26129,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com,PROXY
 DOMAIN-SUFFIX,viber.co,PROXY
 DOMAIN-SUFFIX,viber.com,PROXY
 DOMAIN-SUFFIX,viber.me,PROXY
+DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,vica.info,PROXY
 DOMAIN-SUFFIX,victimsofcommunism.org,PROXY
 DOMAIN-SUFFIX,vid.me,PROXY
@@ -28550,6 +28551,7 @@ DOMAIN-SUFFIX,yazhouse8.com,PROXY
 DOMAIN-SUFFIX,yb-payment.ru,PROXY
 DOMAIN-SUFFIX,yccdn.ru,PROXY
 DOMAIN-SUFFIX,yclients.com,PROXY
+DOMAIN-SUFFIX,yclients.ru,PROXY
 DOMAIN-SUFFIX,ycombinator.com,PROXY
 DOMAIN-SUFFIX,ydb.tech,PROXY
 DOMAIN-SUFFIX,ydn.com.tw,PROXY

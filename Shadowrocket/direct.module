@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-02 08:02:31 (北京时间)
-#!rule_count = 135532
+#!update = 2026-12-03 08:02:16 (北京时间)
+#!rule_count = 135538
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -26924,6 +26924,7 @@ DOMAIN-SUFFIX,ctszh.com,DIRECT
 DOMAIN-SUFFIX,ctszs.com,DIRECT
 DOMAIN-SUFFIX,cttbj.com,DIRECT
 DOMAIN-SUFFIX,cttgd.com,DIRECT
+DOMAIN-SUFFIX,cttic.cn,DIRECT
 DOMAIN-SUFFIX,cttip.org,DIRECT
 DOMAIN-SUFFIX,cttms.com,DIRECT
 DOMAIN-SUFFIX,cttq.com,DIRECT
@@ -38003,6 +38004,7 @@ DOMAIN-SUFFIX,gdokpackaging.com,DIRECT
 DOMAIN-SUFFIX,gdolai.com,DIRECT
 DOMAIN-SUFFIX,gdou.com,DIRECT
 DOMAIN-SUFFIX,gdpace.com,DIRECT
+DOMAIN-SUFFIX,gdpass.com,DIRECT
 DOMAIN-SUFFIX,gdpcdz.com,DIRECT
 DOMAIN-SUFFIX,gdpdd.com,DIRECT
 DOMAIN-SUFFIX,gdpengquan.com,DIRECT
@@ -43430,6 +43432,8 @@ DOMAIN-SUFFIX,gzmould.com,DIRECT
 DOMAIN-SUFFIX,gzmpc.com,DIRECT
 DOMAIN-SUFFIX,gzmri.com,DIRECT
 DOMAIN-SUFFIX,gzmstech.com,DIRECT
+DOMAIN-SUFFIX,gzmtr.cc,DIRECT
+DOMAIN-SUFFIX,gzmtr.cn,DIRECT
 DOMAIN-SUFFIX,gzmtr.com,DIRECT
 DOMAIN-SUFFIX,gzmtrticket.com,DIRECT
 DOMAIN-SUFFIX,gzmylike.com,DIRECT
@@ -83235,6 +83239,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com,DIRECT
 DOMAIN-SUFFIX,shenzhenjgw.com,DIRECT
 DOMAIN-SUFFIX,shenzhenlianhua.com,DIRECT
 DOMAIN-SUFFIX,shenzhenmakerfaire.com,DIRECT
+DOMAIN-SUFFIX,shenzhenmc.com,DIRECT
 DOMAIN-SUFFIX,shenzhenshouxin.com,DIRECT
 DOMAIN-SUFFIX,shenzhenshuixie.com,DIRECT
 DOMAIN-SUFFIX,shenzhentong.com,DIRECT
@@ -108041,6 +108046,7 @@ DOMAIN-SUFFIX,yoyojlb.com,DIRECT
 DOMAIN-SUFFIX,yoyokko.com,DIRECT
 DOMAIN-SUFFIX,yoyoogo.com,DIRECT
 DOMAIN-SUFFIX,yoyosc.com,DIRECT
+DOMAIN-SUFFIX,yoyoticket.com,DIRECT
 DOMAIN-SUFFIX,yoyotown.com,DIRECT
 DOMAIN-SUFFIX,yoyou.com,DIRECT
 DOMAIN-SUFFIX,yoytang.com,DIRECT
