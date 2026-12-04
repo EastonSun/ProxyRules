@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-03 08:02:16 (北京时间)
-#!rule_count = 44393
+#!update = 2026-12-04 08:02:01 (北京时间)
+#!rule_count = 44394
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -25707,6 +25707,7 @@ DOMAIN-SUFFIX,nuvi.actonservice.com,REJECT
 DOMAIN-SUFFIX,nuyibu.pieper.de,REJECT
 DOMAIN-SUFFIX,nuyujp.barstoolsports.com,REJECT
 DOMAIN-SUFFIX,nv.inhaabit.com,REJECT
+DOMAIN-SUFFIX,nv.ua##.mobile-top-branding,REJECT
 DOMAIN-SUFFIX,nvpdaa.brightcellars.com,REJECT
 DOMAIN-SUFFIX,nvumcv.standoil.kr,REJECT
 DOMAIN-SUFFIX,nvxlag.liligo.fr,REJECT

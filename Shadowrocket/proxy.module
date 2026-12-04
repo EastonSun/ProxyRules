@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-03 08:02:16 (北京时间)
-#!rule_count = 29202
+#!update = 2026-12-04 08:02:01 (北京时间)
+#!rule_count = 29203
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -19734,6 +19734,7 @@ DOMAIN-SUFFIX,paysitesreviews.net,PROXY
 DOMAIN-SUFFIX,paywb.com,PROXY
 DOMAIN-SUFFIX,paywb.ru,PROXY
 DOMAIN-SUFFIX,payypal.com,PROXY
+DOMAIN-SUFFIX,payzonaecom.com,PROXY
 DOMAIN-SUFFIX,pbabes.com,PROXY
 DOMAIN-SUFFIX,pbjar1205.pro,PROXY
 DOMAIN-SUFFIX,pbs.org,PROXY
