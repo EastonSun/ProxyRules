@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-04 08:02:01 (北京时间)
-#!rule_count = 44394
+#!update = 2026-12-05 08:02:24 (北京时间)
+#!rule_count = 44396
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -10674,6 +10674,7 @@ DOMAIN-SUFFIX,daily.co.jp###dssp-relation-rcmtest3,REJECT
 DOMAIN-SUFFIX,daily.co.jp##.daily-unext-widget,REJECT
 DOMAIN-SUFFIX,dailymail.co.uk##.mpu,REJECT
 DOMAIN-SUFFIX,dailymaverick.co.za##.dm_add_wrapper,REJECT
+DOMAIN-SUFFIX,dailyshincho.jp###overlay_block,REJECT
 DOMAIN-SUFFIX,dajdnm.splits59.com,REJECT
 DOMAIN-SUFFIX,dallas-content.cresa.com,REJECT
 DOMAIN-SUFFIX,danielsmoving.actonservice.com,REJECT
@@ -14067,6 +14068,7 @@ DOMAIN-SUFFIX,fishing.daigostudio.com,REJECT
 DOMAIN-SUFFIX,fishingjapan.jp##.common__adv_chowari_app,REJECT
 DOMAIN-SUFFIX,fishki.net###fixed-mobile,REJECT
 DOMAIN-SUFFIX,fishki.net##.mobile-float-nav.visible-xs.visible,REJECT
+DOMAIN-SUFFIX,fitbook.de###banner_btf,REJECT
 DOMAIN-SUFFIX,fiwinet.firmenwissen.com,REJECT
 DOMAIN-SUFFIX,fiwinet.firmenwissen.de,REJECT
 DOMAIN-SUFFIX,fizopp.duluthtrading.com,REJECT

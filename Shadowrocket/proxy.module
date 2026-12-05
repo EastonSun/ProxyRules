@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-04 08:02:01 (北京时间)
-#!rule_count = 29203
+#!update = 2026-12-05 08:02:24 (北京时间)
+#!rule_count = 29208
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -19200,6 +19200,7 @@ DOMAIN-SUFFIX,open.com.hk,PROXY
 DOMAIN-SUFFIX,open.firstory.me,PROXY
 DOMAIN-SUFFIX,openai.com,PROXY
 DOMAIN-SUFFIX,openai.org,PROXY
+DOMAIN-SUFFIX,openaimerge.com,PROXY
 DOMAIN-SUFFIX,openallweb.com,PROXY
 DOMAIN-SUFFIX,openamt.com,PROXY
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn,PROXY
@@ -20991,6 +20992,7 @@ DOMAIN-SUFFIX,qcmod.xyz,PROXY
 DOMAIN-SUFFIX,qcomgeo2.com,PROXY
 DOMAIN-SUFFIX,qctconnect.com,PROXY
 DOMAIN-SUFFIX,qdiehzz7.me,PROXY
+DOMAIN-SUFFIX,qgcmz.com,PROXY
 DOMAIN-SUFFIX,qgirl.com.tw,PROXY
 DOMAIN-SUFFIX,qhigh.com,PROXY
 DOMAIN-SUFFIX,qi-gong.me,PROXY
@@ -22154,6 +22156,7 @@ DOMAIN-SUFFIX,search.aol.com,PROXY
 DOMAIN-SUFFIX,search.com,PROXY
 DOMAIN-SUFFIX,search.xxx,PROXY
 DOMAIN-SUFFIX,search.yahoo.co.jp,PROXY
+DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,searchlightpictures.com,PROXY
 DOMAIN-SUFFIX,searchtruth.com,PROXY
 DOMAIN-SUFFIX,searx.me,PROXY
@@ -26863,6 +26866,7 @@ DOMAIN-SUFFIX,waccas.com,PROXY
 DOMAIN-SUFFIX,wadax.ne.jp,PROXY
 DOMAIN-SUFFIX,waffle1999.com,PROXY
 DOMAIN-SUFFIX,wahas.com,PROXY
+DOMAIN-SUFFIX,waifulabs.com,PROXY
 DOMAIN-SUFFIX,waigaobu.com,PROXY
 DOMAIN-SUFFIX,waikeung.org,PROXY
 DOMAIN-SUFFIX,wailaike.net,PROXY
@@ -27965,6 +27969,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,PROXY
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,PROXY
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc,PROXY
 DOMAIN-SUFFIX,xn--sjqr38j.com,PROXY
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com,PROXY
 DOMAIN-SUFFIX,xn--tkry91n.com,PROXY
 DOMAIN-SUFFIX,xn--u2u927b.com,PROXY
 DOMAIN-SUFFIX,xn--ubt498knmf.com,PROXY
