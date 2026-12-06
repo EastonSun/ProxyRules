@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-05 08:02:24 (北京时间)
-#!rule_count = 29208
+#!update = 2026-12-06 08:02:15 (北京时间)
+#!rule_count = 29212
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -5098,6 +5098,9 @@ DOMAIN-SUFFIX,bybit-global.com,PROXY
 DOMAIN-SUFFIX,bybit.biz,PROXY
 DOMAIN-SUFFIX,bybit.cloud,PROXY
 DOMAIN-SUFFIX,bybit.com,PROXY
+DOMAIN-SUFFIX,bybit.eu,PROXY
+DOMAIN-SUFFIX,bybit.kz,PROXY
+DOMAIN-SUFFIX,bybit.org,PROXY
 DOMAIN-SUFFIX,bybitglobal.com,PROXY
 DOMAIN-SUFFIX,bycbe.com,PROXY
 DOMAIN-SUFFIX,bycsi.com,PROXY
@@ -27550,6 +27553,7 @@ DOMAIN-SUFFIX,wsjmediakit.com,PROXY
 DOMAIN-SUFFIX,wsjplus.com,PROXY
 DOMAIN-SUFFIX,wsjshop.com,PROXY
 DOMAIN-SUFFIX,wsjwine.com,PROXY
+DOMAIN-SUFFIX,wsot2022.com,PROXY
 DOMAIN-SUFFIX,wtbn.org,PROXY
 DOMAIN-SUFFIX,wtfpass.com,PROXY
 DOMAIN-SUFFIX,wtfpeople.com,PROXY
