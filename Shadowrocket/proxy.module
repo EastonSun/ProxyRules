@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-07 11:26:17 (北京时间)
-#!rule_count = 29212
+#!update = 2026-12-07 13:10:39 (北京时间)
+#!rule_count = 28918
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -691,7 +691,6 @@ DOMAIN-SUFFIX,a-normal-day.com,PROXY
 DOMAIN-SUFFIX,a-teenz.com,PROXY
 DOMAIN-SUFFIX,a0pple.net,PROXY
 DOMAIN-SUFFIX,a1av.xyz,PROXY
-DOMAIN-SUFFIX,a248.e.akamai.net,PROXY
 DOMAIN-SUFFIX,a2z.com,PROXY
 DOMAIN-SUFFIX,a5.com.ru,PROXY
 DOMAIN-SUFFIX,a7sex.com,PROXY
@@ -729,14 +728,12 @@ DOMAIN-SUFFIX,abellalist.com,PROXY
 DOMAIN-SUFFIX,abema-tv.com,PROXY
 DOMAIN-SUFFIX,abema.io,PROXY
 DOMAIN-SUFFIX,abema.tv,PROXY
-DOMAIN-SUFFIX,abematv.akamaized.net,PROXY
 DOMAIN-SUFFIX,abematv.co.jp,PROXY
 DOMAIN-SUFFIX,abgsp1.buzz,PROXY
 DOMAIN-SUFFIX,abigass.com,PROXY
 DOMAIN-SUFFIX,ablmm.com,PROXY
 DOMAIN-SUFFIX,ablwang.com,PROXY
 DOMAIN-SUFFIX,aboluowang.com,PROXY
-DOMAIN-SUFFIX,about.gitlab.com,PROXY
 DOMAIN-SUFFIX,about.me,PROXY
 DOMAIN-SUFFIX,aboutamazon.co.uk,PROXY
 DOMAIN-SUFFIX,aboutamazon.com,PROXY
@@ -853,7 +850,6 @@ DOMAIN-SUFFIX,adcex.com,PROXY
 DOMAIN-SUFFIX,adcommerce.tv,PROXY
 DOMAIN-SUFFIX,addictedtocoffee.de,PROXY
 DOMAIN-SUFFIX,addison-wesley.ch,PROXY
-DOMAIN-SUFFIX,addons.mozilla.org,PROXY
 DOMAIN-SUFFIX,addthis.com,PROXY
 DOMAIN-SUFFIX,addthiscdn.com,PROXY
 DOMAIN-SUFFIX,addthisedge.com,PROXY
@@ -962,7 +958,6 @@ DOMAIN-SUFFIX,adidastabletennis.com,PROXY
 DOMAIN-SUFFIX,adidasusnews.com,PROXY
 DOMAIN-SUFFIX,adinst.com,PROXY
 DOMAIN-SUFFIX,admeld.com,PROXY
-DOMAIN-SUFFIX,admin.recaptcha.net,PROXY
 DOMAIN-SUFFIX,admob-cn.com,PROXY
 DOMAIN-SUFFIX,admob.com,PROXY
 DOMAIN-SUFFIX,adobe-aemassets-value.com,PROXY
@@ -1029,7 +1024,6 @@ DOMAIN-SUFFIX,adult-home-videos.com,PROXY
 DOMAIN-SUFFIX,adult-list.com,PROXY
 DOMAIN-SUFFIX,adult-sex-games.com,PROXY
 DOMAIN-SUFFIX,adult-web-site.net,PROXY
-DOMAIN-SUFFIX,adult.contents.fc2.com,PROXY
 DOMAIN-SUFFIX,adult.friendfinder.com,PROXY
 DOMAIN-SUFFIX,adult.toonsearch.net,PROXY
 DOMAIN-SUFFIX,adult3dcomics.com,PROXY
@@ -1368,7 +1362,6 @@ DOMAIN-SUFFIX,akamai-thailand.net,PROXY
 DOMAIN-SUFFIX,akamai-trials.com,PROXY
 DOMAIN-SUFFIX,akamai.co.kr,PROXY
 DOMAIN-SUFFIX,akamai.net,PROXY
-DOMAIN-SUFFIX,akamai.tvb.com,PROXY
 DOMAIN-SUFFIX,akamaiedge.net,PROXY
 DOMAIN-SUFFIX,akamaientrypoint.net,PROXY
 DOMAIN-SUFFIX,akamaietpcnctest.com,PROXY
@@ -1934,7 +1927,6 @@ DOMAIN-SUFFIX,antenna.co.kr,PROXY
 DOMAIN-SUFFIX,anthemgame.com,PROXY
 DOMAIN-SUFFIX,anthemthegame.com,PROXY
 DOMAIN-SUFFIX,anthonycalzadilla.com,PROXY
-DOMAIN-SUFFIX,anthropic.auth0.com,PROXY
 DOMAIN-SUFFIX,anthropic.com,PROXY
 DOMAIN-SUFFIX,anthropic.team,PROXY
 DOMAIN-SUFFIX,anti1984.com,PROXY
@@ -1989,21 +1981,13 @@ DOMAIN-SUFFIX,apetube.com,PROXY
 DOMAIN-SUFFIX,apexlegends.com,PROXY
 DOMAIN-SUFFIX,apexprint.com.hk,PROXY
 DOMAIN-SUFFIX,api-extractor.com,PROXY
-DOMAIN-SUFFIX,api-secure.recaptcha.net,PROXY
-DOMAIN-SUFFIX,api-verify.recaptcha.net,PROXY
 DOMAIN-SUFFIX,api.ai,PROXY
 DOMAIN-SUFFIX,api.amplitude.com,PROXY
 DOMAIN-SUFFIX,api.mixpanel.com,PROXY
 DOMAIN-SUFFIX,api.moomoobull.com,PROXY
 DOMAIN-SUFFIX,api.news,PROXY
-DOMAIN-SUFFIX,api.palworldgame.com,PROXY
 DOMAIN-SUFFIX,api.proxlet.com,PROXY
-DOMAIN-SUFFIX,api.pureapk.com,PROXY
-DOMAIN-SUFFIX,api.recaptcha.net,PROXY
 DOMAIN-SUFFIX,api.shuaiapi.com,PROXY
-DOMAIN-SUFFIX,api.steampowered.com,PROXY
-DOMAIN-SUFFIX,api.termius.com,PROXY
-DOMAIN-SUFFIX,api.themoviedb.org,PROXY
 DOMAIN-SUFFIX,api.waqi.info,PROXY
 DOMAIN-SUFFIX,apiary.io,PROXY
 DOMAIN-SUFFIX,apiauto.ru,PROXY
@@ -2039,12 +2023,6 @@ DOMAIN-SUFFIX,app-measurement-cn.com,PROXY
 DOMAIN-SUFFIX,app-measurement.net,PROXY
 DOMAIN-SUFFIX,app-pay.jp,PROXY
 DOMAIN-SUFFIX,app-store.wang,PROXY
-DOMAIN-SUFFIX,app.box.com,PROXY
-DOMAIN-SUFFIX,app.cloudcone.com,PROXY
-DOMAIN-SUFFIX,app.element.io,PROXY
-DOMAIN-SUFFIX,app.heywire.com,PROXY
-DOMAIN-SUFFIX,app.smartmailcloud.com,PROXY
-DOMAIN-SUFFIX,app.tutanota.com,PROXY
 DOMAIN-SUFFIX,app0le.com,PROXY
 DOMAIN-SUFFIX,app756.com,PROXY
 DOMAIN-SUFFIX,appadvice.com,PROXY
@@ -2385,8 +2363,6 @@ DOMAIN-SUFFIX,applw.com,PROXY
 DOMAIN-SUFFIX,appmedia.jp,PROXY
 DOMAIN-SUFFIX,appmediagroup.com,PROXY
 DOMAIN-SUFFIX,approvedusedbmw.com,PROXY
-DOMAIN-SUFFIX,apps.apple.com,PROXY
-DOMAIN-SUFFIX,apps.evozi.com,PROXY
 DOMAIN-SUFFIX,apps5.oingo.com,PROXY
 DOMAIN-SUFFIX,appshopper.com,PROXY
 DOMAIN-SUFFIX,appsmail.ru,PROXY
@@ -2579,8 +2555,6 @@ DOMAIN-SUFFIX,ass4all.com,PROXY
 DOMAIN-SUFFIX,assembla.com,PROXY
 DOMAIN-SUFFIX,assemblesystems.com,PROXY
 DOMAIN-SUFFIX,assesphoto.com,PROXY
-DOMAIN-SUFFIX,assets-priconne-redive-us.akamaized.net,PROXY
-DOMAIN-SUFFIX,assets.bwbx.io,PROXY
 DOMAIN-SUFFIX,assets.nxtrace.org,PROXY
 DOMAIN-SUFFIX,assetsadobe.com,PROXY
 DOMAIN-SUFFIX,assimp.org,PROXY
@@ -2676,7 +2650,6 @@ DOMAIN-SUFFIX,atubex.com,PROXY
 DOMAIN-SUFFIX,atwiki.jp,PROXY
 DOMAIN-SUFFIX,atypi.org,PROXY
 DOMAIN-SUFFIX,aucheapbeats.com,PROXY
-DOMAIN-SUFFIX,auctions.yahoo.co.jp,PROXY
 DOMAIN-SUFFIX,audacy.com,PROXY
 DOMAIN-SUFFIX,audible.com,PROXY
 DOMAIN-SUFFIX,audiencenetwork.com,PROXY
@@ -3059,7 +3032,6 @@ DOMAIN-SUFFIX,b-ok.asia,PROXY
 DOMAIN-SUFFIX,b-ok.cc,PROXY
 DOMAIN-SUFFIX,b-ok.global,PROXY
 DOMAIN-SUFFIX,b-ok.org,PROXY
-DOMAIN-SUFFIX,b.hatena.ne.jp,PROXY
 DOMAIN-SUFFIX,b0ne.com,PROXY
 DOMAIN-SUFFIX,b2c-digest.ru,PROXY
 DOMAIN-SUFFIX,b37mrtl.ru,PROXY
@@ -3096,7 +3068,6 @@ DOMAIN-SUFFIX,babypink.to,PROXY
 DOMAIN-SUFFIX,babyzone.com,PROXY
 DOMAIN-SUFFIX,backchina.com,PROXY
 DOMAIN-SUFFIX,backdoorlesbians.com,PROXY
-DOMAIN-SUFFIX,backend-v2.crixet.com,PROXY
 DOMAIN-SUFFIX,backpackers.com.tw,PROXY
 DOMAIN-SUFFIX,backroomcastingcouch.com,PROXY
 DOMAIN-SUFFIX,backtotiananmen.com,PROXY
@@ -3192,13 +3163,11 @@ DOMAIN-SUFFIX,barrons-advisor.com,PROXY
 DOMAIN-SUFFIX,barrons-conferences.com,PROXY
 DOMAIN-SUFFIX,barrons.com,PROXY
 DOMAIN-SUFFIX,barss1207.pro,PROXY
-DOMAIN-SUFFIX,bartender.dowjones.com,PROXY
 DOMAIN-SUFFIX,barton.de,PROXY
 DOMAIN-SUFFIX,bartvpn.com,PROXY
 DOMAIN-SUFFIX,base.org,PROXY
 DOMAIN-SUFFIX,baselinestudy.com,PROXY
 DOMAIN-SUFFIX,baselinestudy.org,PROXY
-DOMAIN-SUFFIX,basemaps.arcgis.com,PROXY
 DOMAIN-SUFFIX,basilisk-browser.org,PROXY
 DOMAIN-SUFFIX,bastillepost.com,PROXY
 DOMAIN-SUFFIX,bastropfirestone.com,PROXY
@@ -3251,14 +3220,7 @@ DOMAIN-SUFFIX,bbnradio.org,PROXY
 DOMAIN-SUFFIX,bbqm1.xyz,PROXY
 DOMAIN-SUFFIX,bbr.ru,PROXY
 DOMAIN-SUFFIX,bbs-tw.com,PROXY
-DOMAIN-SUFFIX,bbs.cantonese.asia,PROXY
-DOMAIN-SUFFIX,bbs.hanminzu.org,PROXY
-DOMAIN-SUFFIX,bbs.junglobal.net,PROXY
 DOMAIN-SUFFIX,bbs.kimy.com.tw,PROXY
-DOMAIN-SUFFIX,bbs.mikocon.com,PROXY
-DOMAIN-SUFFIX,bbs.mychat.to,PROXY
-DOMAIN-SUFFIX,bbs.naixi.net,PROXY
-DOMAIN-SUFFIX,bbs.nyinfor.com,PROXY
 DOMAIN-SUFFIX,bbs.qmzdd.com,PROXY
 DOMAIN-SUFFIX,bbs.tuitui.info,PROXY
 DOMAIN-SUFFIX,bbsdigest.com,PROXY
@@ -4030,7 +3992,6 @@ DOMAIN-SUFFIX,blip.tv,PROXY
 DOMAIN-SUFFIX,blizzak-juken.jp,PROXY
 DOMAIN-SUFFIX,blizzard.com,PROXY
 DOMAIN-SUFFIX,blizzardgearstore.com,PROXY
-DOMAIN-SUFFIX,blobstore.apple.com,PROXY
 DOMAIN-SUFFIX,blockcast.it,PROXY
 DOMAIN-SUFFIX,blockchain.com,PROXY
 DOMAIN-SUFFIX,blockchair.com,PROXY
@@ -4040,27 +4001,13 @@ DOMAIN-SUFFIX,blockedbyhk.com,PROXY
 DOMAIN-SUFFIX,blockfrost.io,PROXY
 DOMAIN-SUFFIX,blockless.com,PROXY
 DOMAIN-SUFFIX,blocktempo.com,PROXY
-DOMAIN-SUFFIX,blog.calibre-ebook.com,PROXY
 DOMAIN-SUFFIX,blog.com,PROXY
-DOMAIN-SUFFIX,blog.cryptographyengineering.com,PROXY
 DOMAIN-SUFFIX,blog.de,PROXY
 DOMAIN-SUFFIX,blog.descargasgay.com,PROXY
 DOMAIN-SUFFIX,blog.exblog.co.jp,PROXY
-DOMAIN-SUFFIX,blog.excite.co.jp,PROXY
-DOMAIN-SUFFIX,blog.expofutures.com,PROXY
-DOMAIN-SUFFIX,blog.fizzik.com,PROXY
-DOMAIN-SUFFIX,blog.fuckgfw233.org,PROXY
-DOMAIN-SUFFIX,blog.jackjia.com,PROXY
 DOMAIN-SUFFIX,blog.jp,PROXY
 DOMAIN-SUFFIX,blog.kangye.org,PROXY
-DOMAIN-SUFFIX,blog.martinoei.com,PROXY
-DOMAIN-SUFFIX,blog.pathtosharepoint.com,PROXY
-DOMAIN-SUFFIX,blog.pentalogic.net,PROXY
 DOMAIN-SUFFIX,blog.qooza.hk,PROXY
-DOMAIN-SUFFIX,blog.ranxiang.com,PROXY
-DOMAIN-SUFFIX,blog.reimu.net,PROXY
-DOMAIN-SUFFIX,blog.soylent.com,PROXY
-DOMAIN-SUFFIX,blog.tiney.com,PROXY
 DOMAIN-SUFFIX,blogblog.com,PROXY
 DOMAIN-SUFFIX,blogcatalog.com,PROXY
 DOMAIN-SUFFIX,blogcdn.com,PROXY
@@ -4981,7 +4928,6 @@ DOMAIN-SUFFIX,bumptop.net,PROXY
 DOMAIN-SUFFIX,bumptop.org,PROXY
 DOMAIN-SUFFIX,bumptunes.com,PROXY
 DOMAIN-SUFFIX,bunbunhk.com,PROXY
-DOMAIN-SUFFIX,bunka.go.jp,PROXY
 DOMAIN-SUFFIX,bunny.net,PROXY
 DOMAIN-SUFFIX,bunnycdn.com,PROXY
 DOMAIN-SUFFIX,bunnylust.com,PROXY
@@ -5397,7 +5343,6 @@ DOMAIN-SUFFIX,cashpassport.net,PROXY
 DOMAIN-SUFFIX,cashpassportglobe.com,PROXY
 DOMAIN-SUFFIX,cashvideotube.com,PROXY
 DOMAIN-SUFFIX,casimages.com,PROXY
-DOMAIN-SUFFIX,casino.williamhill.com,PROXY
 DOMAIN-SUFFIX,casinobellini.com,PROXY
 DOMAIN-SUFFIX,casinoking.com,PROXY
 DOMAIN-SUFFIX,casinoriva.com,PROXY
@@ -5445,7 +5390,6 @@ DOMAIN-SUFFIX,cbkiller.com,PROXY
 DOMAIN-SUFFIX,cbm.com.mm,PROXY
 DOMAIN-SUFFIX,cbn.com.br,PROXY
 DOMAIN-SUFFIX,cbs.com,PROXY
-DOMAIN-SUFFIX,cbs.ntu.edu.tw,PROXY
 DOMAIN-SUFFIX,cbsaavideo.com,PROXY
 DOMAIN-SUFFIX,cbscorporation.com,PROXY
 DOMAIN-SUFFIX,cbsi.com,PROXY
@@ -5506,19 +5450,12 @@ DOMAIN-SUFFIX,cdkworkshop.com,PROXY
 DOMAIN-SUFFIX,cdmatech.com,PROXY
 DOMAIN-SUFFIX,cdn-apple.com,PROXY
 DOMAIN-SUFFIX,cdn-cookieyes.com,PROXY
-DOMAIN-SUFFIX,cdn-images.mailchimp.com,PROXY
 DOMAIN-SUFFIX,cdn-telegram.org,PROXY
 DOMAIN-SUFFIX,cdn-terapeak.com,PROXY
 DOMAIN-SUFFIX,cdn-tinkoff.ru,PROXY
 DOMAIN-SUFFIX,cdn-vk.net,PROXY
 DOMAIN-SUFFIX,cdn-vk.ru,PROXY
 DOMAIN-SUFFIX,cdn.angruo.com,PROXY
-DOMAIN-SUFFIX,cdn.arstechnica.net,PROXY
-DOMAIN-SUFFIX,cdn.jwplayer.com,PROXY
-DOMAIN-SUFFIX,cdn.printfriendly.com,PROXY
-DOMAIN-SUFFIX,cdn.seatguru.com,PROXY
-DOMAIN-SUFFIX,cdn.softlayer.net,PROXY
-DOMAIN-SUFFIX,cdn.statically.io,PROXY
 DOMAIN-SUFFIX,cdn77.com,PROXY
 DOMAIN-SUFFIX,cdn77.org,PROXY
 DOMAIN-SUFFIX,cdnblackmyth.club,PROXY
@@ -5596,7 +5533,6 @@ DOMAIN-SUFFIX,cert-gib.com,PROXY
 DOMAIN-SUFFIX,cert-gib.ru,PROXY
 DOMAIN-SUFFIX,certificat2.com,PROXY
 DOMAIN-SUFFIX,certificate-transparency.org,PROXY
-DOMAIN-SUFFIX,certificate.revocationcheck.com,PROXY
 DOMAIN-SUFFIX,certinomis.com,PROXY
 DOMAIN-SUFFIX,certinomis.fr,PROXY
 DOMAIN-SUFFIX,certsign.ro,PROXY
@@ -5646,8 +5582,6 @@ DOMAIN-SUFFIX,charlotte-anime.jp,PROXY
 DOMAIN-SUFFIX,charmescorts.com,PROXY
 DOMAIN-SUFFIX,charticulator.com,PROXY
 DOMAIN-SUFFIX,chat.com,PROXY
-DOMAIN-SUFFIX,chat.lmsys.org,PROXY
-DOMAIN-SUFFIX,chat.openai.com,PROXY
 DOMAIN-SUFFIX,chatango.com,PROXY
 DOMAIN-SUFFIX,chatbotclaude.com,PROXY
 DOMAIN-SUFFIX,chatgpt.com,PROXY
@@ -5733,7 +5667,6 @@ DOMAIN-SUFFIX,chenguangcheng.com,PROXY
 DOMAIN-SUFFIX,chenpokong.com,PROXY
 DOMAIN-SUFFIX,chenpokong.net,PROXY
 DOMAIN-SUFFIX,chenpokongvip.com,PROXY
-DOMAIN-SUFFIX,chenshan20042005.wordpress.com,PROXY
 DOMAIN-SUFFIX,cherry-tale.com,PROXY
 DOMAIN-SUFFIX,cherryasia.com,PROXY
 DOMAIN-SUFFIX,cherrybrady.com,PROXY
@@ -5767,7 +5700,6 @@ DOMAIN-SUFFIX,china-mmm.net,PROXY
 DOMAIN-SUFFIX,china-mmm.sa.com,PROXY
 DOMAIN-SUFFIX,china-review.com.ua,PROXY
 DOMAIN-SUFFIX,china-week.com,PROXY
-DOMAIN-SUFFIX,china.ucanews.com,PROXY
 DOMAIN-SUFFIX,china101.com,PROXY
 DOMAIN-SUFFIX,china18.org,PROXY
 DOMAIN-SUFFIX,china21.com,PROXY
@@ -5820,7 +5752,6 @@ DOMAIN-SUFFIX,chinatopsex.com,PROXY
 DOMAIN-SUFFIX,chinatown.com.au,PROXY
 DOMAIN-SUFFIX,chinatweeps.com,PROXY
 DOMAIN-SUFFIX,chinauncensored.tv,PROXY
-DOMAIN-SUFFIX,chinaview.wordpress.com,PROXY
 DOMAIN-SUFFIX,chinaway.org,PROXY
 DOMAIN-SUFFIX,chinaworker.info,PROXY
 DOMAIN-SUFFIX,chinaxchina.com,PROXY
@@ -5832,7 +5763,6 @@ DOMAIN-SUFFIX,chinese-leaders.org,PROXY
 DOMAIN-SUFFIX,chinese-memorial.org,PROXY
 DOMAIN-SUFFIX,chinese-porn-videos.com,PROXY
 DOMAIN-SUFFIX,chinese-xnxx.com,PROXY
-DOMAIN-SUFFIX,chinese.engadget.com,PROXY
 DOMAIN-SUFFIX,chinesedaily.com,PROXY
 DOMAIN-SUFFIX,chinesedailynews.com,PROXY
 DOMAIN-SUFFIX,chinesedemocracy.com,PROXY
@@ -6036,7 +5966,6 @@ DOMAIN-SUFFIX,clawhub.ai,PROXY
 DOMAIN-SUFFIX,clb.org.hk,PROXY
 DOMAIN-SUFFIX,clck.ru,PROXY
 DOMAIN-SUFFIX,clco.cc,PROXY
-DOMAIN-SUFFIX,cldr.unicode.org,PROXY
 DOMAIN-SUFFIX,cleansite.biz,PROXY
 DOMAIN-SUFFIX,cleansite.info,PROXY
 DOMAIN-SUFFIX,cleansite.us,PROXY
@@ -6076,9 +6005,6 @@ DOMAIN-SUFFIX,cloakpoint.com,PROXY
 DOMAIN-SUFFIX,clock.isc.org,PROXY
 DOMAIN-SUFFIX,clojure.org,PROXY
 DOMAIN-SUFFIX,cloud.cupronickel.goog,PROXY
-DOMAIN-SUFFIX,cloud.dify.ai,PROXY
-DOMAIN-SUFFIX,cloud.mail.ru,PROXY
-DOMAIN-SUFFIX,cloud.oracle.com,PROXY
 DOMAIN-SUFFIX,cloudapp.net,PROXY
 DOMAIN-SUFFIX,cloudappsecurity.com,PROXY
 DOMAIN-SUFFIX,cloudburstresearch.com,PROXY
@@ -6175,14 +6101,9 @@ DOMAIN-SUFFIX,cmule.com,PROXY
 DOMAIN-SUFFIX,cmule.org,PROXY
 DOMAIN-SUFFIX,cmx.im,PROXY
 DOMAIN-SUFFIX,cn-proxy.com,PROXY
-DOMAIN-SUFFIX,cn.fmnnow.com,PROXY
-DOMAIN-SUFFIX,cn.sandscotaicentral.com,PROXY
-DOMAIN-SUFFIX,cn.shafaqna.com,PROXY
-DOMAIN-SUFFIX,cn.theaustralian.com.au,PROXY
 DOMAIN-SUFFIX,cn6.eu,PROXY
 DOMAIN-SUFFIX,cna.com.tw,PROXY
 DOMAIN-SUFFIX,cnabc.com,PROXY
-DOMAIN-SUFFIX,cnbbnews.wordpress.com,PROXY
 DOMAIN-SUFFIX,cnbc.com,PROXY
 DOMAIN-SUFFIX,cnbccouncils.com,PROXY
 DOMAIN-SUFFIX,cnbcfm.com,PROXY
@@ -6203,7 +6124,6 @@ DOMAIN-SUFFIX,cnn.io,PROXY
 DOMAIN-SUFFIX,cnn.it,PROXY
 DOMAIN-SUFFIX,cnnamador.com,PROXY
 DOMAIN-SUFFIX,cnnarabic.com,PROXY
-DOMAIN-SUFFIX,cnnews.chosun.com,PROXY
 DOMAIN-SUFFIX,cnnikebrand.com,PROXY
 DOMAIN-SUFFIX,cnnlabs.com,PROXY
 DOMAIN-SUFFIX,cnnmoney.ch,PROXY
@@ -6355,7 +6275,6 @@ DOMAIN-SUFFIX,conan.xxx,PROXY
 DOMAIN-SUFFIX,conda.io,PROXY
 DOMAIN-SUFFIX,connaissancesfinancierespratiques.ca,PROXY
 DOMAIN-SUFFIX,connect-in-canada.com,PROXY
-DOMAIN-SUFFIX,connect.facebook.net,PROXY
 DOMAIN-SUFFIX,connectcommerce.hk,PROXY
 DOMAIN-SUFFIX,connectcommerce.info,PROXY
 DOMAIN-SUFFIX,connectcommerce.tv,PROXY
@@ -6371,7 +6290,6 @@ DOMAIN-SUFFIX,conscrypt.com,PROXY
 DOMAIN-SUFFIX,conscrypt.org,PROXY
 DOMAIN-SUFFIX,consentmanager.net,PROXY
 DOMAIN-SUFFIX,consentpro.com,PROXY
-DOMAIN-SUFFIX,console.typesafe.ai,PROXY
 DOMAIN-SUFFIX,constitutionalism.solutions,PROXY
 DOMAIN-SUFFIX,constructware.com,PROXY
 DOMAIN-SUFFIX,consul.io,PROXY
@@ -6379,10 +6297,8 @@ DOMAIN-SUFFIX,contactmagazine.net,PROXY
 DOMAIN-SUFFIX,contactossexoecuador.com,PROXY
 DOMAIN-SUFFIX,containersonaws.com,PROXY
 DOMAIN-SUFFIX,contechacademy.com,PROXY
-DOMAIN-SUFFIX,content.office.net,PROXY
 DOMAIN-SUFFIX,contentful.com,PROXY
 DOMAIN-SUFFIX,contest.com,PROXY
-DOMAIN-SUFFIX,contests.twilio.com,PROXY
 DOMAIN-SUFFIX,context7.com,PROXY
 DOMAIN-SUFFIX,convio.net,PROXY
 DOMAIN-SUFFIX,convrgencegame.com,PROXY
@@ -6412,7 +6328,6 @@ DOMAIN-SUFFIX,coova.net,PROXY
 DOMAIN-SUFFIX,coova.org,PROXY
 DOMAIN-SUFFIX,copilot-stg.com,PROXY
 DOMAIN-SUFFIX,copilot.com,PROXY
-DOMAIN-SUFFIX,copilot.microsoft.com,PROXY
 DOMAIN-SUFFIX,copro.pw,PROXY
 DOMAIN-SUFFIX,copy-manga.com,PROXY
 DOMAIN-SUFFIX,copy20.com,PROXY
@@ -6579,7 +6494,6 @@ DOMAIN-SUFFIX,csifund.org,PROXY
 DOMAIN-SUFFIX,csis.org,PROXY
 DOMAIN-SUFFIX,csmonitor.com,PROXY
 DOMAIN-SUFFIX,csrankings.org,PROXY
-DOMAIN-SUFFIX,css.pixnet.in,PROXY
 DOMAIN-SUFFIX,cstatic.net,PROXY
 DOMAIN-SUFFIX,csuchen.de,PROXY
 DOMAIN-SUFFIX,csw.org.uk,PROXY
@@ -6618,7 +6532,6 @@ DOMAIN-SUFFIX,cuckvideos.com,PROXY
 DOMAIN-SUFFIX,cuckwatchingwife.com,PROXY
 DOMAIN-SUFFIX,cuckwimp.com,PROXY
 DOMAIN-SUFFIX,cuebic.biz,PROXY
-DOMAIN-SUFFIX,cuhk.edu.hk,PROXY
 DOMAIN-SUFFIX,cuhk.hk,PROXY
 DOMAIN-SUFFIX,cuhkacs.org,PROXY
 DOMAIN-SUFFIX,cuihua.org,PROXY
@@ -6677,7 +6590,6 @@ DOMAIN-SUFFIX,cutout.pro,PROXY
 DOMAIN-SUFFIX,cutscenes.net,PROXY
 DOMAIN-SUFFIX,cutt.ly,PROXY
 DOMAIN-SUFFIX,cve.org,PROXY
-DOMAIN-SUFFIX,cvws.icloud-content.com,PROXY
 DOMAIN-SUFFIX,cw.com.tw,PROXY
 DOMAIN-SUFFIX,cwcams.com,PROXY
 DOMAIN-SUFFIX,cxacg.com,PROXY
@@ -6791,7 +6703,6 @@ DOMAIN-SUFFIX,dalianmeng.org,PROXY
 DOMAIN-SUFFIX,daliulian.org,PROXY
 DOMAIN-SUFFIX,damduc.org,PROXY
 DOMAIN-SUFFIX,damplips.com,PROXY
-DOMAIN-SUFFIX,danbooru.donmai.us,PROXY
 DOMAIN-SUFFIX,dandalinvoa.com,PROXY
 DOMAIN-SUFFIX,dandanplay.com,PROXY
 DOMAIN-SUFFIX,dandanplay.net,PROXY
@@ -6889,7 +6800,6 @@ DOMAIN-SUFFIX,dcard.io,PROXY
 DOMAIN-SUFFIX,dcard.link,PROXY
 DOMAIN-SUFFIX,dcard.tw,PROXY
 DOMAIN-SUFFIX,dcmilitary.com,PROXY
-DOMAIN-SUFFIX,dcs-spotify.megaphone.fm,PROXY
 DOMAIN-SUFFIX,dctbeatsbydre.com,PROXY
 DOMAIN-SUFFIX,ddc.com.tw,PROXY
 DOMAIN-SUFFIX,ddd-smart.net,PROXY
@@ -7132,7 +7042,6 @@ DOMAIN-SUFFIX,deluxe.com.hk,PROXY
 DOMAIN-SUFFIX,delvenetworks.com,PROXY
 DOMAIN-SUFFIX,demandware.com,PROXY
 DOMAIN-SUFFIX,demo.opera-mini.net,PROXY
-DOMAIN-SUFFIX,demo.unlock-music.dev,PROXY
 DOMAIN-SUFFIX,democracy.earth,PROXY
 DOMAIN-SUFFIX,democrats.org,PROXY
 DOMAIN-SUFFIX,demonoid.is,PROXY
@@ -7236,8 +7145,6 @@ DOMAIN-SUFFIX,dev-theguardian.com,PROXY
 DOMAIN-SUFFIX,dev.to,PROXY
 DOMAIN-SUFFIX,devcon.org,PROXY
 DOMAIN-SUFFIX,developer-advisor.com,PROXY
-DOMAIN-SUFFIX,developer.apple.com,PROXY
-DOMAIN-SUFFIX,developers.box.net,PROXY
 DOMAIN-SUFFIX,developria.com,PROXY
 DOMAIN-SUFFIX,deviantart.com,PROXY
 DOMAIN-SUFFIX,deviantart.net,PROXY
@@ -7432,8 +7339,6 @@ DOMAIN-SUFFIX,discuss4u.com,PROXY
 DOMAIN-SUFFIX,discussionsapple.com,PROXY
 DOMAIN-SUFFIX,dish.com,PROXY
 DOMAIN-SUFFIX,dishworld.com,PROXY
-DOMAIN-SUFFIX,disk.yandex.com,PROXY
-DOMAIN-SUFFIX,disk.yandex.ru,PROXY
 DOMAIN-SUFFIX,diskstation.me,PROXY
 DOMAIN-SUFFIX,disney-asia.com,PROXY
 DOMAIN-SUFFIX,disney-discount.com,PROXY
@@ -7518,7 +7423,6 @@ DOMAIN-SUFFIX,disneynow.com,PROXY
 DOMAIN-SUFFIX,disneypeoplesurveys.com,PROXY
 DOMAIN-SUFFIX,disneyplus.bn5x.net,PROXY
 DOMAIN-SUFFIX,disneyplus.com,PROXY
-DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net,PROXY
 DOMAIN-SUFFIX,disneyprivacycenter.com,PROXY
 DOMAIN-SUFFIX,disneyredirects.com,PROXY
 DOMAIN-SUFFIX,disneysrivieraresort.com,PROXY
@@ -7555,7 +7459,6 @@ DOMAIN-SUFFIX,dkr.com,PROXY
 DOMAIN-SUFFIX,dkrecttv.com,PROXY
 DOMAIN-SUFFIX,dl-iphone.com,PROXY
 DOMAIN-SUFFIX,dl-laby.jp,PROXY
-DOMAIN-SUFFIX,dl.box.net,PROXY
 DOMAIN-SUFFIX,dlaf.jp,PROXY
 DOMAIN-SUFFIX,dlap001.xyz,PROXY
 DOMAIN-SUFFIX,dlap301.com,PROXY
@@ -7598,7 +7501,6 @@ DOMAIN-SUFFIX,dnaspaces.io,PROXY
 DOMAIN-SUFFIX,dndbeyond.com,PROXY
 DOMAIN-SUFFIX,dns-dns.com,PROXY
 DOMAIN-SUFFIX,dns-stuff.com,PROXY
-DOMAIN-SUFFIX,dns.cloudflare.com,PROXY
 DOMAIN-SUFFIX,dns.sb,PROXY
 DOMAIN-SUFFIX,dns04.com,PROXY
 DOMAIN-SUFFIX,dns05.com,PROXY
@@ -8057,7 +7959,6 @@ DOMAIN-SUFFIX,dyndns.pro,PROXY
 DOMAIN-SUFFIX,dynssl.com,PROXY
 DOMAIN-SUFFIX,dynu.com,PROXY
 DOMAIN-SUFFIX,dynu.net,PROXY
-DOMAIN-SUFFIX,dynupdate.no-ip.com,PROXY
 DOMAIN-SUFFIX,dysfz.cc,PROXY
 DOMAIN-SUFFIX,dzcdn.net,PROXY
 DOMAIN-SUFFIX,dzen.ru,PROXY
@@ -8320,7 +8221,6 @@ DOMAIN-SUFFIX,ebonyinlove.com,PROXY
 DOMAIN-SUFFIX,ebonythots.com,PROXY
 DOMAIN-SUFFIX,ebonywebcamhub.com,PROXY
 DOMAIN-SUFFIX,eboobstore.com,PROXY
-DOMAIN-SUFFIX,ebook.hyread.com.tw,PROXY
 DOMAIN-SUFFIX,ebookbrowse.com,PROXY
 DOMAIN-SUFFIX,ebookee.com,PROXY
 DOMAIN-SUFFIX,ebookforipad.com,PROXY
@@ -8500,7 +8400,6 @@ DOMAIN-SUFFIX,ems-ph.org,PROXY
 DOMAIN-SUFFIX,emule-ed2k.com,PROXY
 DOMAIN-SUFFIX,emulefans.com,PROXY
 DOMAIN-SUFFIX,emuparadise.me,PROXY
-DOMAIN-SUFFIX,en.favotter.net,PROXY
 DOMAIN-SUFFIX,enablementadobe.com,PROXY
 DOMAIN-SUFFIX,enanyang.my,PROXY
 DOMAIN-SUFFIX,enbank.ir,PROXY
@@ -8762,7 +8661,6 @@ DOMAIN-SUFFIX,eset.systems,PROXY
 DOMAIN-SUFFIX,esetsoftware.com,PROXY
 DOMAIN-SUFFIX,esforce.com,PROXY
 DOMAIN-SUFFIX,esforce.ru,PROXY
-DOMAIN-SUFFIX,esg.t91y.com,PROXY
 DOMAIN-SUFFIX,esim.redteago.com,PROXY
 DOMAIN-SUFFIX,eskimotube.com,PROXY
 DOMAIN-SUFFIX,eslite.com,PROXY
@@ -8808,7 +8706,6 @@ DOMAIN-SUFFIX,etizer.org,PROXY
 DOMAIN-SUFFIX,etna.ai,PROXY
 DOMAIN-SUFFIX,etnet.com.hk,PROXY
 DOMAIN-SUFFIX,etokki.com,PROXY
-DOMAIN-SUFFIX,etools.ncol.com,PROXY
 DOMAIN-SUFFIX,etowns.net,PROXY
 DOMAIN-SUFFIX,etowns.org,PROXY
 DOMAIN-SUFFIX,etpress.com.hk,PROXY
@@ -8844,8 +8741,6 @@ DOMAIN-SUFFIX,eurosexscene.com,PROXY
 DOMAIN-SUFFIX,evaelfie.com,PROXY
 DOMAIN-SUFFIX,evalviewer.com,PROXY
 DOMAIN-SUFFIX,evanottyvideos.com,PROXY
-DOMAIN-SUFFIX,evchk.wikia.com,PROXY
-DOMAIN-SUFFIX,evchk.wikia.org,PROXY
 DOMAIN-SUFFIX,evemodels.com,PROXY
 DOMAIN-SUFFIX,even.stream,PROXY
 DOMAIN-SUFFIX,eventsinfocus.org,PROXY
@@ -8891,7 +8786,6 @@ DOMAIN-SUFFIX,expatshield.com,PROXY
 DOMAIN-SUFFIX,expecthim.com,PROXY
 DOMAIN-SUFFIX,expekt.com,PROXY
 DOMAIN-SUFFIX,experience-vmware.com,PROXY
-DOMAIN-SUFFIX,experience.arcgis.com,PROXY
 DOMAIN-SUFFIX,experiencebillmelater.com,PROXY
 DOMAIN-SUFFIX,expertmaker.com,PROXY
 DOMAIN-SUFFIX,experts-univers.com,PROXY
@@ -9381,7 +9275,6 @@ DOMAIN-SUFFIX,faseboox.com,PROXY
 DOMAIN-SUFFIX,fashionbykakao.com,PROXY
 DOMAIN-SUFFIX,fashionnike.com,PROXY
 DOMAIN-SUFFIX,fast.com,PROXY
-DOMAIN-SUFFIX,fast.wistia.com,PROXY
 DOMAIN-SUFFIX,fastestvpn.com,PROXY
 DOMAIN-SUFFIX,fastindianporn.com,PROXY
 DOMAIN-SUFFIX,fastlane.ci,PROXY
@@ -9498,7 +9391,6 @@ DOMAIN-SUFFIX,feedburner.com,PROXY
 DOMAIN-SUFFIX,feeder.co,PROXY
 DOMAIN-SUFFIX,feedherfuckher.com,PROXY
 DOMAIN-SUFFIX,feedly.com,PROXY
-DOMAIN-SUFFIX,feeds.fileforum.com,PROXY
 DOMAIN-SUFFIX,feedsportal.com,PROXY
 DOMAIN-SUFFIX,feedx.net,PROXY
 DOMAIN-SUFFIX,feelssh.com,PROXY
@@ -9566,7 +9458,6 @@ DOMAIN-SUFFIX,ficeboock.com,PROXY
 DOMAIN-SUFFIX,ficgs.com,PROXY
 DOMAIN-SUFFIX,ficmania.com,PROXY
 DOMAIN-SUFFIX,fictionmania.tv,PROXY
-DOMAIN-SUFFIX,fiddle.jshell.net,PROXY
 DOMAIN-SUFFIX,fifastreet.com,PROXY
 DOMAIN-SUFFIX,fifastreet3.com,PROXY
 DOMAIN-SUFFIX,fifthns.com,PROXY
@@ -9576,7 +9467,6 @@ DOMAIN-SUFFIX,figma.com,PROXY
 DOMAIN-SUFFIX,figprayer.com,PROXY
 DOMAIN-SUFFIX,fileflyer.com,PROXY
 DOMAIN-SUFFIX,fileforum.com,PROXY
-DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY
 DOMAIN-SUFFIX,files2me.com,PROXY
 DOMAIN-SUFFIX,fileserve.com,PROXY
 DOMAIN-SUFFIX,filesmonster.vip,PROXY
@@ -9823,7 +9713,6 @@ DOMAIN-SUFFIX,fmnnow.com,PROXY
 DOMAIN-SUFFIX,fnac.be,PROXY
 DOMAIN-SUFFIX,fnac.com,PROXY
 DOMAIN-SUFFIX,fnacebook.com,PROXY
-DOMAIN-SUFFIX,fnc.ebc.net.tw,PROXY
 DOMAIN-SUFFIX,fnlondon.com,PROXY
 DOMAIN-SUFFIX,fnmt.es,PROXY
 DOMAIN-SUFFIX,foampositeshoes.com,PROXY
@@ -9879,7 +9768,6 @@ DOMAIN-SUFFIX,forthebadge.com,PROXY
 DOMAIN-SUFFIX,forthethrone.com,PROXY
 DOMAIN-SUFFIX,fortnite.com,PROXY
 DOMAIN-SUFFIX,fortuneinsight.com,PROXY
-DOMAIN-SUFFIX,forum.cyberctm.com,PROXY
 DOMAIN-SUFFIX,forum.omy.sg,PROXY
 DOMAIN-SUFFIX,forum4hk.com,PROXY
 DOMAIN-SUFFIX,forums-free.com,PROXY
@@ -10159,7 +10047,6 @@ DOMAIN-SUFFIX,freedomchina.info,PROXY
 DOMAIN-SUFFIX,freedomcollection.org,PROXY
 DOMAIN-SUFFIX,freedomhongkong.org,PROXY
 DOMAIN-SUFFIX,freedomhouse.org,PROXY
-DOMAIN-SUFFIX,freedominfonetweb.wordpress.com,PROXY
 DOMAIN-SUFFIX,freedomplatform.tv,PROXY
 DOMAIN-SUFFIX,freedomsherald.org,PROXY
 DOMAIN-SUFFIX,freefacebook.com,PROXY
@@ -10227,7 +10114,6 @@ DOMAIN-SUFFIX,freeterabox.com,PROXY
 DOMAIN-SUFFIX,freetibet.net,PROXY
 DOMAIN-SUFFIX,freetibet.org,PROXY
 DOMAIN-SUFFIX,freetibetanheroes.org,PROXY
-DOMAIN-SUFFIX,freetls.fastly.net,PROXY
 DOMAIN-SUFFIX,freetribe.me,PROXY
 DOMAIN-SUFFIX,freeuseporn.com,PROXY
 DOMAIN-SUFFIX,freeviewmovies.com,PROXY
@@ -10983,8 +10869,6 @@ DOMAIN-SUFFIX,glitchprod.com,PROXY
 DOMAIN-SUFFIX,glitchproductions.store,PROXY
 DOMAIN-SUFFIX,glitchwave.com,PROXY
 DOMAIN-SUFFIX,global-sci.org,PROXY
-DOMAIN-SUFFIX,global.bing.com,PROXY
-DOMAIN-SUFFIX,global.ssl.fastly.net,PROXY
 DOMAIN-SUFFIX,globaledu.org,PROXY
 DOMAIN-SUFFIX,globaljihad.net,PROXY
 DOMAIN-SUFFIX,globalmediaoutreach.com,PROXY
@@ -11089,7 +10973,6 @@ DOMAIN-SUFFIX,go.com,PROXY
 DOMAIN-SUFFIX,go.dev,PROXY
 DOMAIN-SUFFIX,go.jp,PROXY
 DOMAIN-SUFFIX,go.nesnode.com,PROXY
-DOMAIN-SUFFIX,go.sony.com,PROXY
 DOMAIN-SUFFIX,go141.com,PROXY
 DOMAIN-SUFFIX,go2av.com,PROXY
 DOMAIN-SUFFIX,go5.dev,PROXY
@@ -11135,7 +11018,6 @@ DOMAIN-SUFFIX,gogotunnel.com,PROXY
 DOMAIN-SUFFIX,gohappy.com.tw,PROXY
 DOMAIN-SUFFIX,gohentai.net,PROXY
 DOMAIN-SUFFIX,goicq.org,PROXY
-DOMAIN-SUFFIX,gojet.krtco.com.tw,PROXY
 DOMAIN-SUFFIX,gokbayrak.com,PROXY
 DOMAIN-SUFFIX,golang.com,PROXY
 DOMAIN-SUFFIX,golang.net,PROXY
@@ -11565,7 +11447,6 @@ DOMAIN-SUFFIX,great-firewall.com,PROXY
 DOMAIN-SUFFIX,great-roc.org,PROXY
 DOMAIN-SUFFIX,greatergothammini.com,PROXY
 DOMAIN-SUFFIX,greatfire.org,PROXY
-DOMAIN-SUFFIX,greatfire.us7.list-manage.com,PROXY
 DOMAIN-SUFFIX,greatfirevpn.com,PROXY
 DOMAIN-SUFFIX,greatfirewall.biz,PROXY
 DOMAIN-SUFFIX,greatfirewallofchina.net,PROXY
@@ -11621,7 +11502,6 @@ DOMAIN-SUFFIX,gsearch.media,PROXY
 DOMAIN-SUFFIX,gshow.com,PROXY
 DOMAIN-SUFFIX,gshow.com.br,PROXY
 DOMAIN-SUFFIX,gslink.us,PROXY
-DOMAIN-SUFFIX,gsp.target.com,PROXY
 DOMAIN-SUFFIX,gsrc.io,PROXY
 DOMAIN-SUFFIX,gstatic-cn.com,PROXY
 DOMAIN-SUFFIX,gstatic.com,PROXY
@@ -11976,7 +11856,6 @@ DOMAIN-SUFFIX,hellotxt.com,PROXY
 DOMAIN-SUFFIX,hellouk.org,PROXY
 DOMAIN-SUFFIX,hellporno.com,PROXY
 DOMAIN-SUFFIX,hellven.net,PROXY
-DOMAIN-SUFFIX,help.byspotify.com,PROXY
 DOMAIN-SUFFIX,helpeachpeople.com,PROXY
 DOMAIN-SUFFIX,helplinfen.com,PROXY
 DOMAIN-SUFFIX,helpshift.com,PROXY
@@ -12271,15 +12150,11 @@ DOMAIN-SUFFIX,hjb7e9.top,PROXY
 DOMAIN-SUFFIX,hjclub.info,PROXY
 DOMAIN-SUFFIX,hjd2048.com,PROXY
 DOMAIN-SUFFIX,hk-pub.com,PROXY
-DOMAIN-SUFFIX,hk.gradconnection.com,PROXY
-DOMAIN-SUFFIX,hk.jiepang.com,PROXY
 DOMAIN-SUFFIX,hk01.com,PROXY
 DOMAIN-SUFFIX,hk1lib.org,PROXY
 DOMAIN-SUFFIX,hk32168.com,PROXY
-DOMAIN-SUFFIX,hka8964.wordpress.com,PROXY
 DOMAIN-SUFFIX,hkacg.com,PROXY
 DOMAIN-SUFFIX,hkacg.net,PROXY
-DOMAIN-SUFFIX,hkanews.wordpress.com,PROXY
 DOMAIN-SUFFIX,hkatvnews.com,PROXY
 DOMAIN-SUFFIX,hkbc.net,PROXY
 DOMAIN-SUFFIX,hkbf.org,PROXY
@@ -12298,7 +12173,6 @@ DOMAIN-SUFFIX,hkcitycreation.com,PROXY
 DOMAIN-SUFFIX,hkcmi.edu,PROXY
 DOMAIN-SUFFIX,hkcnews.com,PROXY
 DOMAIN-SUFFIX,hkcoc.com,PROXY
-DOMAIN-SUFFIX,hkcoc.weather.com.hk,PROXY
 DOMAIN-SUFFIX,hkcourtnews.com,PROXY
 DOMAIN-SUFFIX,hkcsl.com,PROXY
 DOMAIN-SUFFIX,hkdailynews.com.hk,PROXY
@@ -12384,7 +12258,6 @@ DOMAIN-SUFFIX,hola.com,PROXY
 DOMAIN-SUFFIX,hola.org,PROXY
 DOMAIN-SUFFIX,holaporno.xxx,PROXY
 DOMAIN-SUFFIX,holdemstripem.com,PROXY
-DOMAIN-SUFFIX,hole.thu.monster,PROXY
 DOMAIN-SUFFIX,holloporn.com,PROXY
 DOMAIN-SUFFIX,hollyrandall.com,PROXY
 DOMAIN-SUFFIX,hololens.com,PROXY
@@ -12396,7 +12269,6 @@ DOMAIN-SUFFIX,home-sex-tapes.com,PROXY
 DOMAIN-SUFFIX,home-song.com,PROXY
 DOMAIN-SUFFIX,home.bank,PROXY
 DOMAIN-SUFFIX,home.saxo,PROXY
-DOMAIN-SUFFIX,home.so-net.net.tw,PROXY
 DOMAIN-SUFFIX,homealonemilfs.com,PROXY
 DOMAIN-SUFFIX,homebox.com,PROXY
 DOMAIN-SUFFIX,homeboxoffice.com,PROXY
@@ -12698,8 +12570,6 @@ DOMAIN-SUFFIX,hqdesexo.com,PROXY
 DOMAIN-SUFFIX,hqjapanesesex.com,PROXY
 DOMAIN-SUFFIX,hqmovies.com,PROXY
 DOMAIN-SUFFIX,hqporner.com,PROXY
-DOMAIN-SUFFIX,hqsbnet.wordpress.com,PROXY
-DOMAIN-SUFFIX,hqsbonline.wordpress.com,PROXY
 DOMAIN-SUFFIX,hqseek.com,PROXY
 DOMAIN-SUFFIX,hqtrannytube.com,PROXY
 DOMAIN-SUFFIX,hqtube.xxx,PROXY
@@ -12953,8 +12823,6 @@ DOMAIN-SUFFIX,i-cablecomm.com,PROXY
 DOMAIN-SUFFIX,i-o-u.info,PROXY
 DOMAIN-SUFFIX,i-part.com.tw,PROXY
 DOMAIN-SUFFIX,i-scmp.com,PROXY
-DOMAIN-SUFFIX,i.111666.best,PROXY
-DOMAIN-SUFFIX,i.lithium.com,PROXY
 DOMAIN-SUFFIX,i.org,PROXY
 DOMAIN-SUFFIX,i1.hk,PROXY
 DOMAIN-SUFFIX,i234.me,PROXY
@@ -13115,7 +12983,6 @@ DOMAIN-SUFFIX,icqvideo.com,PROXY
 DOMAIN-SUFFIX,icsd.fiz-karlsruhe.de,PROXY
 DOMAIN-SUFFIX,icu-project.org,PROXY
 DOMAIN-SUFFIX,icuminside.com,PROXY
-DOMAIN-SUFFIX,id.heroku.com,PROXY
 DOMAIN-SUFFIX,idaiwan.com,PROXY
 DOMAIN-SUFFIX,idarkdoll.com,PROXY
 DOMAIN-SUFFIX,idcflare.com,PROXY
@@ -13193,7 +13060,6 @@ DOMAIN-SUFFIX,ieeeusa.org,PROXY
 DOMAIN-SUFFIX,ienergy1.com,PROXY
 DOMAIN-SUFFIX,ietf.org,PROXY
 DOMAIN-SUFFIX,if.ttt,PROXY
-DOMAIN-SUFFIX,ifan.cz.cc,PROXY
 DOMAIN-SUFFIX,ifanqiang.com,PROXY
 DOMAIN-SUFFIX,ifastcapital.com.my,PROXY
 DOMAIN-SUFFIX,ifastcorp.com,PROXY
@@ -13208,7 +13074,6 @@ DOMAIN-SUFFIX,ifcss.org,PROXY
 DOMAIN-SUFFIX,ifjc.org,PROXY
 DOMAIN-SUFFIX,ifontcloud.com,PROXY
 DOMAIN-SUFFIX,iframejav.com,PROXY
-DOMAIN-SUFFIX,ifreechina.wordpress.com,PROXY
 DOMAIN-SUFFIX,ifreewares.com,PROXY
 DOMAIN-SUFFIX,ift.tt,PROXY
 DOMAIN-SUFFIX,ifttt.com,PROXY
@@ -13401,7 +13266,6 @@ DOMAIN-SUFFIX,imagemodeler.com,PROXY
 DOMAIN-SUFFIX,imagepost.com,PROXY
 DOMAIN-SUFFIX,images-amazon.com,PROXY
 DOMAIN-SUFFIX,images-gaytube.com,PROXY
-DOMAIN-SUFFIX,images.prismic.io,PROXY
 DOMAIN-SUFFIX,imageshack.com,PROXY
 DOMAIN-SUFFIX,imageshack.us,PROXY
 DOMAIN-SUFFIX,imagetwist.com,PROXY
@@ -13417,9 +13281,7 @@ DOMAIN-SUFFIX,imb.org,PROXY
 DOMAIN-SUFFIX,imdb.com,PROXY
 DOMAIN-SUFFIX,imdb.to,PROXY
 DOMAIN-SUFFIX,imessage.tv,PROXY
-DOMAIN-SUFFIX,img.dlsite.jp,PROXY
 DOMAIN-SUFFIX,img.ly,PROXY
-DOMAIN-SUFFIX,img.picgo.net,PROXY
 DOMAIN-SUFFIX,imgasd.com,PROXY
 DOMAIN-SUFFIX,imgbb.com,PROXY
 DOMAIN-SUFFIX,imgchili.net,PROXY
@@ -13510,7 +13372,6 @@ DOMAIN-SUFFIX,indies-av.co.jp,PROXY
 DOMAIN-SUFFIX,indonesiaporn.name,PROXY
 DOMAIN-SUFFIX,indsr.org.tw,PROXY
 DOMAIN-SUFFIX,industrialtoys.com,PROXY
-DOMAIN-SUFFIX,inews-api.tvb.com,PROXY
 DOMAIN-SUFFIX,inf.news,PROXY
 DOMAIN-SUFFIX,infinitetoons.com,PROXY
 DOMAIN-SUFFIX,infinitetube.com,PROXY
@@ -13883,7 +13744,6 @@ DOMAIN-SUFFIX,inventor-certified.com,PROXY
 DOMAIN-SUFFIX,inventorfusion.com,PROXY
 DOMAIN-SUFFIX,inventorseries.com,PROXY
 DOMAIN-SUFFIX,inventorship.com.au,PROXY
-DOMAIN-SUFFIX,investigating.wordpress.com,PROXY
 DOMAIN-SUFFIX,investing.com,PROXY
 DOMAIN-SUFFIX,investorschronicle.co.uk,PROXY
 DOMAIN-SUFFIX,investpay.ru,PROXY
@@ -13932,7 +13792,6 @@ DOMAIN-SUFFIX,ipalter.com,PROXY
 DOMAIN-SUFFIX,ipdefenseforum.com,PROXY
 DOMAIN-SUFFIX,ipfire.org,PROXY
 DOMAIN-SUFFIX,ipfs-gateway.cloud,PROXY
-DOMAIN-SUFFIX,ipfs.4everland.io,PROXY
 DOMAIN-SUFFIX,ipfs.anonymize.com,PROXY
 DOMAIN-SUFFIX,ipfs.best-practice.se,PROXY
 DOMAIN-SUFFIX,ipfs.eternum.io,PROXY
@@ -14083,7 +13942,6 @@ DOMAIN-SUFFIX,isaacmao.com,PROXY
 DOMAIN-SUFFIX,isafepal.com,PROXY
 DOMAIN-SUFFIX,isasecret.com,PROXY
 DOMAIN-SUFFIX,isbgpsafeyet.com,PROXY
-DOMAIN-SUFFIX,isc.sans.edu,PROXY
 DOMAIN-SUFFIX,isca-speech.org,PROXY
 DOMAIN-SUFFIX,ischool.com,PROXY
 DOMAIN-SUFFIX,isexlove.tw,PROXY
@@ -14113,7 +13971,6 @@ DOMAIN-SUFFIX,iss138.com,PROXY
 DOMAIN-SUFFIX,issitedownrightnow.com,PROXY
 DOMAIN-SUFFIX,issquaredown.com,PROXY
 DOMAIN-SUFFIX,issquareup.com,PROXY
-DOMAIN-SUFFIX,issues.chromium.org,PROXY
 DOMAIN-SUFFIX,issuu.com,PROXY
 DOMAIN-SUFFIX,istars.co.nz,PROXY
 DOMAIN-SUFFIX,istarshine.com,PROXY
@@ -14491,7 +14348,6 @@ DOMAIN-SUFFIX,jetfuelapp.com,PROXY
 DOMAIN-SUFFIX,jetfuelapps.com,PROXY
 DOMAIN-SUFFIX,jetos.com,PROXY
 DOMAIN-SUFFIX,jex.com,PROXY
-DOMAIN-SUFFIX,jfc.go.jp,PROXY
 DOMAIN-SUFFIX,jfengtime.com,PROXY
 DOMAIN-SUFFIX,jfn.su,PROXY
 DOMAIN-SUFFIX,jfqu36.club,PROXY
@@ -14577,7 +14433,6 @@ DOMAIN-SUFFIX,jm18c-uoi.net,PROXY
 DOMAIN-SUFFIX,jm365.work,PROXY
 DOMAIN-SUFFIX,jm365.xyz,PROXY
 DOMAIN-SUFFIX,jm98.cc,PROXY
-DOMAIN-SUFFIX,jma.go.jp,PROXY
 DOMAIN-SUFFIX,jmapibranch1.cc,PROXY
 DOMAIN-SUFFIX,jmapibranch2.cc,PROXY
 DOMAIN-SUFFIX,jmapibranch3.cc,PROXY
@@ -14610,14 +14465,12 @@ DOMAIN-SUFFIX,jmcomic1.mobi,PROXY
 DOMAIN-SUFFIX,jmcomic1.rocks,PROXY
 DOMAIN-SUFFIX,jmcomic2.moe,PROXY
 DOMAIN-SUFFIX,jmlr.org,PROXY
-DOMAIN-SUFFIX,jmsc.hku.hk,PROXY
 DOMAIN-SUFFIX,jmscult.com,PROXY
 DOMAIN-SUFFIX,jmvbt.com,PROXY
 DOMAIN-SUFFIX,jneurosci.org,PROXY
 DOMAIN-SUFFIX,joachims.org,PROXY
 DOMAIN-SUFFIX,joanabliss.com,PROXY
 DOMAIN-SUFFIX,jobmarket.com.hk,PROXY
-DOMAIN-SUFFIX,jobnewera.wordpress.com,PROXY
 DOMAIN-SUFFIX,jobso.tv,PROXY
 DOMAIN-SUFFIX,jodic-forum.org,PROXY
 DOMAIN-SUFFIX,joeswall.com,PROXY
@@ -14675,7 +14528,6 @@ DOMAIN-SUFFIX,jsdelivr.com,PROXY
 DOMAIN-SUFFIX,jsdelivr.net,PROXY
 DOMAIN-SUFFIX,jshell.net,PROXY
 DOMAIN-SUFFIX,jshint.com,PROXY
-DOMAIN-SUFFIX,jstage.jst.go.jp,PROXY
 DOMAIN-SUFFIX,jstor.org,PROXY
 DOMAIN-SUFFIX,jstv51.com,PROXY
 DOMAIN-SUFFIX,jstv52.com,PROXY
@@ -14881,7 +14733,6 @@ DOMAIN-SUFFIX,kavkazr.com,PROXY
 DOMAIN-SUFFIX,kawaiikawaii.jp,PROXY
 DOMAIN-SUFFIX,kawase.com,PROXY
 DOMAIN-SUFFIX,kaydara.com,PROXY
-DOMAIN-SUFFIX,kb.monitorware.com,PROXY
 DOMAIN-SUFFIX,kba-tx.org,PROXY
 DOMAIN-SUFFIX,kbb.ru,PROXY
 DOMAIN-SUFFIX,kbzbank.com,PROXY
@@ -15190,7 +15041,6 @@ DOMAIN-SUFFIX,l-0005.dc-msedge.net,PROXY
 DOMAIN-SUFFIX,l-msedge.net,PROXY
 DOMAIN-SUFFIX,la-forum.org,PROXY
 DOMAIN-SUFFIX,la-mama.ru,PROXY
-DOMAIN-SUFFIX,lab.skk.moe,PROXY
 DOMAIN-SUFFIX,labiennale.org,PROXY
 DOMAIN-SUFFIX,labo.wovs.tk,PROXY
 DOMAIN-SUFFIX,lacomics.org,PROXY
@@ -15396,7 +15246,6 @@ DOMAIN-SUFFIX,libgen.st,PROXY
 DOMAIN-SUFFIX,liboggirls.net,PROXY
 DOMAIN-SUFFIX,library-access.sk,PROXY
 DOMAIN-SUFFIX,library.lol,PROXY
-DOMAIN-SUFFIX,library.usc.cuhk.edu.hk,PROXY
 DOMAIN-SUFFIX,libraryinformationtechnology.com,PROXY
 DOMAIN-SUFFIX,librarylovefest.com,PROXY
 DOMAIN-SUFFIX,libraryofthumbs.com,PROXY
@@ -15465,8 +15314,6 @@ DOMAIN-SUFFIX,line-cdn.net,PROXY
 DOMAIN-SUFFIX,line-scdn.net,PROXY
 DOMAIN-SUFFIX,line.biz,PROXY
 DOMAIN-SUFFIX,line.me,PROXY
-DOMAIN-SUFFIX,line.naver.jp,PROXY
-DOMAIN-SUFFIX,linear-abematv.akamaized.net,PROXY
 DOMAIN-SUFFIX,linearcollider.org,PROXY
 DOMAIN-SUFFIX,linecorp.com,PROXY
 DOMAIN-SUFFIX,linefriends.com,PROXY
@@ -15566,7 +15413,6 @@ DOMAIN-SUFFIX,livestation.com,PROXY
 DOMAIN-SUFFIX,livestream.com,PROXY
 DOMAIN-SUFFIX,livevideo.com,PROXY
 DOMAIN-SUFFIX,livexxx.me,PROXY
-DOMAIN-SUFFIX,livingatlas.arcgis.com,PROXY
 DOMAIN-SUFFIX,livingonline.us,PROXY
 DOMAIN-SUFFIX,livingstream.com,PROXY
 DOMAIN-SUFFIX,livingyourambition.com,PROXY
@@ -15624,8 +15470,6 @@ DOMAIN-SUFFIX,logicoolg.com,PROXY
 DOMAIN-SUFFIX,login-account.net,PROXY
 DOMAIN-SUFFIX,login-paypal.com,PROXY
 DOMAIN-SUFFIX,login-paypal.info,PROXY
-DOMAIN-SUFFIX,login.microsoftonline.com,PROXY
-DOMAIN-SUFFIX,login.target.com,PROXY
 DOMAIN-SUFFIX,logiqx.com,PROXY
 DOMAIN-SUFFIX,logitech.biz,PROXY
 DOMAIN-SUFFIX,logitech.com,PROXY
@@ -15748,7 +15592,6 @@ DOMAIN-SUFFIX,lsmwebcast.com,PROXY
 DOMAIN-SUFFIX,lspimg.com,PROXY
 DOMAIN-SUFFIX,lss55.com,PROXY
 DOMAIN-SUFFIX,lsxszzg.com,PROXY
-DOMAIN-SUFFIX,lt.sntp.uk,PROXY
 DOMAIN-SUFFIX,lthgav.buzz,PROXY
 DOMAIN-SUFFIX,ltn.com.tw,PROXY
 DOMAIN-SUFFIX,ltsports.com.tw,PROXY
@@ -15808,7 +15651,6 @@ DOMAIN-SUFFIX,lzmtnews.org,PROXY
 DOMAIN-SUFFIX,m-power.com,PROXY
 DOMAIN-SUFFIX,m-sport.co.uk,PROXY
 DOMAIN-SUFFIX,m.me,PROXY
-DOMAIN-SUFFIX,m.moegirl.org,PROXY
 DOMAIN-SUFFIX,m.plixi.com,PROXY
 DOMAIN-SUFFIX,m.slandr.net,PROXY
 DOMAIN-SUFFIX,m12.vc,PROXY
@@ -15937,7 +15779,6 @@ DOMAIN-SUFFIX,mailonline.co.uk,PROXY
 DOMAIN-SUFFIX,mailonline.com,PROXY
 DOMAIN-SUFFIX,mailonsunday.co.uk,PROXY
 DOMAIN-SUFFIX,mailonsunday.ie,PROXY
-DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com,PROXY
 DOMAIN-SUFFIX,mainichi-athletepartners.jp,PROXY
 DOMAIN-SUFFIX,mainichi.jp,PROXY
 DOMAIN-SUFFIX,mainichibooks.com,PROXY
@@ -16221,7 +16062,6 @@ DOMAIN-SUFFIX,matters.news,PROXY
 DOMAIN-SUFFIX,matters.one,PROXY
 DOMAIN-SUFFIX,matters.town,PROXY
 DOMAIN-SUFFIX,mattersprotocol.io,PROXY
-DOMAIN-SUFFIX,matthewdgreen.wordpress.com,PROXY
 DOMAIN-SUFFIX,mattwilcox.net,PROXY
 DOMAIN-SUFFIX,mature-amateur-sex.com,PROXY
 DOMAIN-SUFFIX,mature-nl.eu,PROXY
@@ -16274,7 +16114,6 @@ DOMAIN-SUFFIX,mayijiejie.com,PROXY
 DOMAIN-SUFFIX,mayimayi.com,PROXY
 DOMAIN-SUFFIX,maying.co,PROXY
 DOMAIN-SUFFIX,mbeats-tech.com,PROXY
-DOMAIN-SUFFIX,mc.yandex.ru,PROXY
 DOMAIN-SUFFIX,mcadforums.com,PROXY
 DOMAIN-SUFFIX,mcaf.ee,PROXY
 DOMAIN-SUFFIX,mcafee.com,PROXY
@@ -16342,7 +16181,6 @@ DOMAIN-SUFFIX,mdyy.de,PROXY
 DOMAIN-SUFFIX,me-gay.com,PROXY
 DOMAIN-SUFFIX,me.com,PROXY
 DOMAIN-SUFFIX,me.me,PROXY
-DOMAIN-SUFFIX,me.ns.ci,PROXY
 DOMAIN-SUFFIX,meadjohnson.com,PROXY
 DOMAIN-SUFFIX,meadjohnson.com.hk,PROXY
 DOMAIN-SUFFIX,meadjohnson.com.tw,PROXY
@@ -16356,7 +16194,6 @@ DOMAIN-SUFFIX,meccontroller.com,PROXY
 DOMAIN-SUFFIX,mecha-mozilla.org,PROXY
 DOMAIN-SUFFIX,media-amazon.com,PROXY
 DOMAIN-SUFFIX,media-imdb.com,PROXY
-DOMAIN-SUFFIX,media.nu.nl,PROXY
 DOMAIN-SUFFIX,media.org.hk,PROXY
 DOMAIN-SUFFIX,mediachinese.com,PROXY
 DOMAIN-SUFFIX,mediaclip.jp,PROXY
@@ -16666,7 +16503,6 @@ DOMAIN-SUFFIX,miitomo.com,PROXY
 DOMAIN-SUFFIX,miiverse.com,PROXY
 DOMAIN-SUFFIX,mij.rip,PROXY
 DOMAIN-SUFFIX,mikanani.me,PROXY
-DOMAIN-SUFFIX,mike.cz.cc,PROXY
 DOMAIN-SUFFIX,mikesoltys.com,PROXY
 DOMAIN-SUFFIX,mikocon.com,PROXY
 DOMAIN-SUFFIX,mikrotik.com,PROXY
@@ -16738,7 +16574,6 @@ DOMAIN-SUFFIX,minghui-b.org,PROXY
 DOMAIN-SUFFIX,minghui-school.org,PROXY
 DOMAIN-SUFFIX,minghui.or.kr,PROXY
 DOMAIN-SUFFIX,minghui.org,PROXY
-DOMAIN-SUFFIX,minghuiyw.wordpress.com,PROXY
 DOMAIN-SUFFIX,mingjinglishi.com,PROXY
 DOMAIN-SUFFIX,mingjingnews.com,PROXY
 DOMAIN-SUFFIX,mingjingtimes.com,PROXY
@@ -17075,7 +16910,6 @@ DOMAIN-SUFFIX,mizzmona.com,PROXY
 DOMAIN-SUFFIX,mji.rip,PROXY
 DOMAIN-SUFFIX,mjj.rip,PROXY
 DOMAIN-SUFFIX,mjj.today,PROXY
-DOMAIN-SUFFIX,mjlsh.usc.cuhk.edu.hk,PROXY
 DOMAIN-SUFFIX,mjv-art.org,PROXY
 DOMAIN-SUFFIX,mk.shrimpia.network,PROXY
 DOMAIN-SUFFIX,mk.yopo.work,PROXY
@@ -17109,7 +16943,6 @@ DOMAIN-SUFFIX,mmtv.life,PROXY
 DOMAIN-SUFFIX,mmwxl27.top,PROXY
 DOMAIN-SUFFIX,mnewstv.com,PROXY
 DOMAIN-SUFFIX,mo.co,PROXY
-DOMAIN-SUFFIX,mo.nightlife141.com,PROXY
 DOMAIN-SUFFIX,mobatek.net,PROXY
 DOMAIN-SUFFIX,mobile-icq.com,PROXY
 DOMAIN-SUFFIX,mobile.de,PROXY
@@ -17378,7 +17211,6 @@ DOMAIN-SUFFIX,movidius.com,PROXY
 DOMAIN-SUFFIX,movidius.net,PROXY
 DOMAIN-SUFFIX,movidius.org,PROXY
 DOMAIN-SUFFIX,movie-erog.com,PROXY
-DOMAIN-SUFFIX,movie.eroterest.net,PROXY
 DOMAIN-SUFFIX,movie1000.xyz,PROXY
 DOMAIN-SUFFIX,moviefap.com,PROXY
 DOMAIN-SUFFIX,moviepost.com,PROXY
@@ -17563,7 +17395,6 @@ DOMAIN-SUFFIX,musclegirlflix.com,PROXY
 DOMAIN-SUFFIX,muse.ai,PROXY
 DOMAIN-SUFFIX,mushroomtrack.com,PROXY
 DOMAIN-SUFFIX,mushymush.tv,PROXY
-DOMAIN-SUFFIX,music.amazon.com,PROXY
 DOMAIN-SUFFIX,musicade.net,PROXY
 DOMAIN-SUFFIX,musical.ly,PROXY
 DOMAIN-SUFFIX,musicbay.net,PROXY
@@ -17606,7 +17437,6 @@ DOMAIN-SUFFIX,my-proxy.com,PROXY
 DOMAIN-SUFFIX,my-tbank.ru,PROXY
 DOMAIN-SUFFIX,my.com,PROXY
 DOMAIN-SUFFIX,my.games,PROXY
-DOMAIN-SUFFIX,my.pcloud.com,PROXY
 DOMAIN-SUFFIX,my03.com,PROXY
 DOMAIN-SUFFIX,my13la.com,PROXY
 DOMAIN-SUFFIX,my1stflame.com,PROXY
@@ -17869,7 +17699,6 @@ DOMAIN-SUFFIX,nakedgirlpic.com,PROXY
 DOMAIN-SUFFIX,nakedgirls.biz,PROXY
 DOMAIN-SUFFIX,nakedmodelsxxx.com,PROXY
 DOMAIN-SUFFIX,nakednews.com,PROXY
-DOMAIN-SUFFIX,nakedsecurity.sophos.com,PROXY
 DOMAIN-SUFFIX,nakido.com,PROXY
 DOMAIN-SUFFIX,nakuz.com,PROXY
 DOMAIN-SUFFIX,nalandabodhi.org,PROXY
@@ -18125,13 +17954,8 @@ DOMAIN-SUFFIX,newpipe.net,PROXY
 DOMAIN-SUFFIX,newpppp.com,PROXY
 DOMAIN-SUFFIX,news.co.uk,PROXY
 DOMAIN-SUFFIX,news.com.au,PROXY
-DOMAIN-SUFFIX,news.ebc.net.tw,PROXY
-DOMAIN-SUFFIX,news.mt.co.kr,PROXY
 DOMAIN-SUFFIX,news.net.au,PROXY
 DOMAIN-SUFFIX,news.omy.sg,PROXY
-DOMAIN-SUFFIX,news.seehua.com,PROXY
-DOMAIN-SUFFIX,news.tvbs.com.tw,PROXY
-DOMAIN-SUFFIX,news.ycombinator.com,PROXY
 DOMAIN-SUFFIX,news1.kr,PROXY
 DOMAIN-SUFFIX,news100.com.tw,PROXY
 DOMAIN-SUFFIX,news18.com,PROXY
@@ -18269,7 +18093,6 @@ DOMAIN-SUFFIX,nhk.or.jp,PROXY
 DOMAIN-SUFFIX,nhkworld.jp,PROXY
 DOMAIN-SUFFIX,nhncorp.jp,PROXY
 DOMAIN-SUFFIX,nianticlabs.com,PROXY
-DOMAIN-SUFFIX,nic.cz.cc,PROXY
 DOMAIN-SUFFIX,nic.ru,PROXY
 DOMAIN-SUFFIX,niceanimegames.com,PROXY
 DOMAIN-SUFFIX,nicegram.app,PROXY
@@ -18450,7 +18273,6 @@ DOMAIN-SUFFIX,nikke-fr.com,PROXY
 DOMAIN-SUFFIX,nikke-jp.com,PROXY
 DOMAIN-SUFFIX,nikke-kr.com,PROXY
 DOMAIN-SUFFIX,nikke-sea.com,PROXY
-DOMAIN-SUFFIX,nikke.hotcool.tw,PROXY
 DOMAIN-SUFFIX,nikkei-cnbc.co.jp,PROXY
 DOMAIN-SUFFIX,nikkei.co.jp,PROXY
 DOMAIN-SUFFIX,nikkei.com,PROXY
@@ -18631,7 +18453,6 @@ DOMAIN-SUFFIX,noxinfluencer.com,PROXY
 DOMAIN-SUFFIX,noxygames.com,PROXY
 DOMAIN-SUFFIX,noypf.com,PROXY
 DOMAIN-SUFFIX,nozomi.la,PROXY
-DOMAIN-SUFFIX,npa.go.jp,PROXY
 DOMAIN-SUFFIX,npm.community,PROXY
 DOMAIN-SUFFIX,npmjs.com,PROXY
 DOMAIN-SUFFIX,npmjs.org,PROXY
@@ -18897,7 +18718,6 @@ DOMAIN-SUFFIX,nytcn.me,PROXY
 DOMAIN-SUFFIX,nytco.com,PROXY
 DOMAIN-SUFFIX,nyti.ms,PROXY
 DOMAIN-SUFFIX,nytimes.com,PROXY
-DOMAIN-SUFFIX,nytimes.map.fastly.net,PROXY
 DOMAIN-SUFFIX,nytimg.com,PROXY
 DOMAIN-SUFFIX,nytstyle.com,PROXY
 DOMAIN-SUFFIX,nzchinese.com,PROXY
@@ -18941,7 +18761,6 @@ DOMAIN-SUFFIX,ocreampies.com,PROXY
 DOMAIN-SUFFIX,ocry.com,PROXY
 DOMAIN-SUFFIX,ocsp-certum.com,PROXY
 DOMAIN-SUFFIX,ocsp-responder.com,PROXY
-DOMAIN-SUFFIX,ocsp.int-x3.letsencrypt.org,PROXY
 DOMAIN-SUFFIX,october-review.org,PROXY
 DOMAIN-SUFFIX,octocaptcha.com,PROXY
 DOMAIN-SUFFIX,ocul.us,PROXY
@@ -19040,7 +18859,6 @@ DOMAIN-SUFFIX,okx.ac,PROXY
 DOMAIN-SUFFIX,okx.cab,PROXY
 DOMAIN-SUFFIX,okx.com,PROXY
 DOMAIN-SUFFIX,old-cat.net,PROXY
-DOMAIN-SUFFIX,old.honeynet.org,PROXY
 DOMAIN-SUFFIX,older-women-movies.com,PROXY
 DOMAIN-SUFFIX,older-women-porn.com,PROXY
 DOMAIN-SUFFIX,older.tube,PROXY
@@ -19096,8 +18914,6 @@ DOMAIN-SUFFIX,onbeatsbydresale.com,PROXY
 DOMAIN-SUFFIX,oncars.in,PROXY
 DOMAIN-SUFFIX,ondigitalocean.com,PROXY
 DOMAIN-SUFFIX,one.one,PROXY
-DOMAIN-SUFFIX,one.one.one,PROXY
-DOMAIN-SUFFIX,one.one.one.one,PROXY
 DOMAIN-SUFFIX,one889.app,PROXY
 DOMAIN-SUFFIX,oneapi.com,PROXY
 DOMAIN-SUFFIX,oneapi.io,PROXY
@@ -19106,7 +18922,6 @@ DOMAIN-SUFFIX,onedrive.co,PROXY
 DOMAIN-SUFFIX,onedrive.co.uk,PROXY
 DOMAIN-SUFFIX,onedrive.com,PROXY
 DOMAIN-SUFFIX,onedrive.eu,PROXY
-DOMAIN-SUFFIX,onedrive.live.com,PROXY
 DOMAIN-SUFFIX,onedrive.net,PROXY
 DOMAIN-SUFFIX,onedrive.org,PROXY
 DOMAIN-SUFFIX,onedumb.com,PROXY
@@ -19142,7 +18957,6 @@ DOMAIN-SUFFIX,onkakao.net,PROXY
 DOMAIN-SUFFIX,onlime.ru,PROXY
 DOMAIN-SUFFIX,online-deals.net,PROXY
 DOMAIN-SUFFIX,online-instagram.com,PROXY
-DOMAIN-SUFFIX,online.recoveryversion.org,PROXY
 DOMAIN-SUFFIX,onlineapplestore.com,PROXY
 DOMAIN-SUFFIX,onlinecha.com,PROXY
 DOMAIN-SUFFIX,onlinefucktube.com,PROXY
@@ -19200,15 +19014,11 @@ DOMAIN-SUFFIX,op.gg,PROXY
 DOMAIN-SUFFIX,op7979.com,PROXY
 DOMAIN-SUFFIX,opac-project.eu,PROXY
 DOMAIN-SUFFIX,open.com.hk,PROXY
-DOMAIN-SUFFIX,open.firstory.me,PROXY
 DOMAIN-SUFFIX,openai.com,PROXY
 DOMAIN-SUFFIX,openai.org,PROXY
 DOMAIN-SUFFIX,openaimerge.com,PROXY
 DOMAIN-SUFFIX,openallweb.com,PROXY
 DOMAIN-SUFFIX,openamt.com,PROXY
-DOMAIN-SUFFIX,openapi-quote.longbridge.cn,PROXY
-DOMAIN-SUFFIX,openapi-trade.longbridge.cn,PROXY
-DOMAIN-SUFFIX,openapi.longbridge.cn,PROXY
 DOMAIN-SUFFIX,openapiplatform.com,PROXY
 DOMAIN-SUFFIX,openapiservice.com,PROXY
 DOMAIN-SUFFIX,openart.ai,PROXY
@@ -19284,7 +19094,6 @@ DOMAIN-SUFFIX,oracleinfinity.io,PROXY
 DOMAIN-SUFFIX,oranum.com,PROXY
 DOMAIN-SUFFIX,orbank.ru,PROXY
 DOMAIN-SUFFIX,orbitera.com,PROXY
-DOMAIN-SUFFIX,ordns.he.net,PROXY
 DOMAIN-SUFFIX,oreil.ly,PROXY
 DOMAIN-SUFFIX,oreilly.com,PROXY
 DOMAIN-SUFFIX,oreilly.review,PROXY
@@ -19374,7 +19183,6 @@ DOMAIN-SUFFIX,overdaily.org,PROXY
 DOMAIN-SUFFIX,overdrive.com,PROXY
 DOMAIN-SUFFIX,overleaf.com,PROXY
 DOMAIN-SUFFIX,overplay.net,PROXY
-DOMAIN-SUFFIX,oversea.istarshine.com,PROXY
 DOMAIN-SUFFIX,overthumbs.com,PROXY
 DOMAIN-SUFFIX,ovi.com,PROXY
 DOMAIN-SUFFIX,ovid.com,PROXY
@@ -19583,7 +19391,6 @@ DOMAIN-SUFFIX,paygonline.com,PROXY
 DOMAIN-SUFFIX,payhulu.com,PROXY
 DOMAIN-SUFFIX,paylike.com,PROXY
 DOMAIN-SUFFIX,payment.ru,PROXY
-DOMAIN-SUFFIX,payments-jp.amazon.com,PROXY
 DOMAIN-SUFFIX,paypa1.com,PROXY
 DOMAIN-SUFFIX,paypa1.org,PROXY
 DOMAIN-SUFFIX,paypaal.com,PROXY
@@ -19915,7 +19722,6 @@ DOMAIN-SUFFIX,phmsociety.org,PROXY
 DOMAIN-SUFFIX,phncdn.com,PROXY
 DOMAIN-SUFFIX,phoenix-ca.ru,PROXY
 DOMAIN-SUFFIX,phonegap.com,PROXY
-DOMAIN-SUFFIX,phosphation13.rssing.com,PROXY
 DOMAIN-SUFFIX,photo-image.monster,PROXY
 DOMAIN-SUFFIX,photodharma.net,PROXY
 DOMAIN-SUFFIX,photofocus.com,PROXY
@@ -20635,7 +20441,6 @@ DOMAIN-SUFFIX,postimg.cc,PROXY
 DOMAIN-SUFFIX,postimg.org,PROXY
 DOMAIN-SUFFIX,postini.com,PROXY
 DOMAIN-SUFFIX,postman.com,PROXY
-DOMAIN-SUFFIX,posts.careerengine.us,PROXY
 DOMAIN-SUFFIX,posty.kr,PROXY
 DOMAIN-SUFFIX,postyourgirls.ws,PROXY
 DOMAIN-SUFFIX,potato.im,PROXY
@@ -20924,7 +20729,6 @@ DOMAIN-SUFFIX,purevpn.com,PROXY
 DOMAIN-SUFFIX,purextc.com,PROXY
 DOMAIN-SUFFIX,puripuriunkomura.com,PROXY
 DOMAIN-SUFFIX,purplelotus.org,PROXY
-DOMAIN-SUFFIX,purpose.nike.com,PROXY
 DOMAIN-SUFFIX,pursuestar.com,PROXY
 DOMAIN-SUFFIX,pururin.to,PROXY
 DOMAIN-SUFFIX,pushbullet.com,PROXY
@@ -21113,7 +20917,6 @@ DOMAIN-SUFFIX,qumingwz.com,PROXY
 DOMAIN-SUFFIX,quora.com,PROXY
 DOMAIN-SUFFIX,quoracdn.net,PROXY
 DOMAIN-SUFFIX,quotable.com,PROXY
-DOMAIN-SUFFIX,quote.longbridge.global,PROXY
 DOMAIN-SUFFIX,quovadisglobal.com,PROXY
 DOMAIN-SUFFIX,quran.com,PROXY
 DOMAIN-SUFFIX,quranexplorer.com,PROXY
@@ -21244,7 +21047,6 @@ DOMAIN-SUFFIX,rateyourmusic.com,PROXY
 DOMAIN-SUFFIX,rationalwiki.org,PROXY
 DOMAIN-SUFFIX,ravensoftware.com,PROXY
 DOMAIN-SUFFIX,ravm.tv,PROXY
-DOMAIN-SUFFIX,raw.githack.com,PROXY
 DOMAIN-SUFFIX,rawgit.com,PROXY
 DOMAIN-SUFFIX,rawgithub.com,PROXY
 DOMAIN-SUFFIX,rawstory.com,PROXY
@@ -21287,7 +21089,6 @@ DOMAIN-SUFFIX,rbxcdn.com,PROXY
 DOMAIN-SUFFIX,rbxinfra.net,PROXY
 DOMAIN-SUFFIX,rbxlabs.com,PROXY
 DOMAIN-SUFFIX,rbxtrk.com,PROXY
-DOMAIN-SUFFIX,rcam.target.com,PROXY
 DOMAIN-SUFFIX,rcinet.ca,PROXY
 DOMAIN-SUFFIX,rcl07.xyz,PROXY
 DOMAIN-SUFFIX,rclon.com,PROXY
@@ -21463,7 +21264,6 @@ DOMAIN-SUFFIX,reiporno.com,PROXY
 DOMAIN-SUFFIX,relateiq.com,PROXY
 DOMAIN-SUFFIX,relaxbbs.com,PROXY
 DOMAIN-SUFFIX,relay.com.tw,PROXY
-DOMAIN-SUFFIX,relay.firefox.com,PROXY
 DOMAIN-SUFFIX,releaseinternational.org,PROXY
 DOMAIN-SUFFIX,religionnews.com,PROXY
 DOMAIN-SUFFIX,religioustolerance.org,PROXY
@@ -21773,7 +21573,6 @@ DOMAIN-SUFFIX,rthk.org.hk,PROXY
 DOMAIN-SUFFIX,rti.org.tw,PROXY
 DOMAIN-SUFFIX,rti.tw,PROXY
 DOMAIN-SUFFIX,rtings.com,PROXY
-DOMAIN-SUFFIX,rtm.tnt-ea.com,PROXY
 DOMAIN-SUFFIX,rtnewsde.com,PROXY
 DOMAIN-SUFFIX,rtnewsde.online,PROXY
 DOMAIN-SUFFIX,rtnewsde.pro,PROXY
@@ -21877,13 +21676,10 @@ DOMAIN-SUFFIX,s-nbcnews.com,PROXY
 DOMAIN-SUFFIX,s-rewards.hk,PROXY
 DOMAIN-SUFFIX,s-xoom.com,PROXY
 DOMAIN-SUFFIX,s.team,PROXY
-DOMAIN-SUFFIX,s.yimg.com,PROXY
 DOMAIN-SUFFIX,s1heng.com,PROXY
 DOMAIN-SUFFIX,s1s1s1.com,PROXY
 DOMAIN-SUFFIX,s2csntp.miz.nao.ac.jp,PROXY
 DOMAIN-SUFFIX,s2stagehance.com,PROXY
-DOMAIN-SUFFIX,s3-ap-northeast-1.amazonaws.com,PROXY
-DOMAIN-SUFFIX,s3.dualstack.us-west-2.amazonaws.com,PROXY
 DOMAIN-SUFFIX,s4miniarchive.com,PROXY
 DOMAIN-SUFFIX,s81c.com,PROXY
 DOMAIN-SUFFIX,s8ds5gfm.xyz,PROXY
@@ -22134,7 +21930,6 @@ DOMAIN-SUFFIX,scpdb.org,PROXY
 DOMAIN-SUFFIX,scpic.net,PROXY
 DOMAIN-SUFFIX,scpwiki.com,PROXY
 DOMAIN-SUFFIX,scramble.io,PROXY
-DOMAIN-SUFFIX,scratch.mit.edu,PROXY
 DOMAIN-SUFFIX,screens-lab.jp,PROXY
 DOMAIN-SUFFIX,screenwisetrends.com,PROXY
 DOMAIN-SUFFIX,screenwisetrendspanel.com,PROXY
@@ -22155,10 +21950,8 @@ DOMAIN-SUFFIX,seancody.com,PROXY
 DOMAIN-SUFFIX,seaofsolitude.com,PROXY
 DOMAIN-SUFFIX,seaporn.org,PROXY
 DOMAIN-SUFFIX,seapuff.com,PROXY
-DOMAIN-SUFFIX,search.aol.com,PROXY
 DOMAIN-SUFFIX,search.com,PROXY
 DOMAIN-SUFFIX,search.xxx,PROXY
-DOMAIN-SUFFIX,search.yahoo.co.jp,PROXY
 DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,searchlightpictures.com,PROXY
 DOMAIN-SUFFIX,searchtruth.com,PROXY
@@ -22181,10 +21974,7 @@ DOMAIN-SUFFIX,secretsline.biz,PROXY
 DOMAIN-SUFFIX,secretubes.com,PROXY
 DOMAIN-SUFFIX,sectigo.com,PROXY
 DOMAIN-SUFFIX,secure-paypal.info,PROXY
-DOMAIN-SUFFIX,secure.hustler.com,PROXY
-DOMAIN-SUFFIX,secure.logmein.com,PROXY
 DOMAIN-SUFFIX,secure.raxcdn.com,PROXY
-DOMAIN-SUFFIX,secure.shadowsocks.nu,PROXY
 DOMAIN-SUFFIX,securecloudtransformation.com,PROXY
 DOMAIN-SUFFIX,securepaypal.info,PROXY
 DOMAIN-SUFFIX,secureservercdn.net,PROXY
@@ -22277,7 +22067,6 @@ DOMAIN-SUFFIX,serveuser.com,PROXY
 DOMAIN-SUFFIX,serveusers.com,PROXY
 DOMAIN-SUFFIX,services-apple.net,PROXY
 DOMAIN-SUFFIX,services-exchange.com,PROXY
-DOMAIN-SUFFIX,services.googleapis.cn,PROXY
 DOMAIN-SUFFIX,serviceshp.com,PROXY
 DOMAIN-SUFFIX,servicetalk.io,PROXY
 DOMAIN-SUFFIX,serviporno.com,PROXY
@@ -22678,7 +22467,6 @@ DOMAIN-SUFFIX,shopminiusa.com,PROXY
 DOMAIN-SUFFIX,shopmonsterbeats.com,PROXY
 DOMAIN-SUFFIX,shoppercentre.com,PROXY
 DOMAIN-SUFFIX,shopping.com,PROXY
-DOMAIN-SUFFIX,shopping.yahoo.co.jp,PROXY
 DOMAIN-SUFFIX,shops-disney.com,PROXY
 DOMAIN-SUFFIX,shopspeedtv.com,PROXY
 DOMAIN-SUFFIX,shoptraivip.com,PROXY
@@ -22785,7 +22573,6 @@ DOMAIN-SUFFIX,sinara.ru,PROXY
 DOMAIN-SUFFIX,sinchew.com.my,PROXY
 DOMAIN-SUFFIX,sinchew.my,PROXY
 DOMAIN-SUFFIX,sing-box.app,PROXY
-DOMAIN-SUFFIX,sing-box.sagernet.org,PROXY
 DOMAIN-SUFFIX,sing4.lat,PROXY
 DOMAIN-SUFFIX,sing68.com,PROXY
 DOMAIN-SUFFIX,singaporepools.com.sg,PROXY
@@ -23037,7 +22824,6 @@ DOMAIN-SUFFIX,soccerfanz.com.my,PROXY
 DOMAIN-SUFFIX,soccerfinancier.ca,PROXY
 DOMAIN-SUFFIX,soccermatchpass.com,PROXY
 DOMAIN-SUFFIX,social.com,PROXY
-DOMAIN-SUFFIX,social.datalabour.com,PROXY
 DOMAIN-SUFFIX,social.edu.ci,PROXY
 DOMAIN-SUFFIX,socialblade.com,PROXY
 DOMAIN-SUFFIX,socialcam.com,PROXY
@@ -23077,7 +22863,6 @@ DOMAIN-SUFFIX,softlayer.net,PROXY
 DOMAIN-SUFFIX,softmodels.net,PROXY
 DOMAIN-SUFFIX,softsmirror.cf,PROXY
 DOMAIN-SUFFIX,softwarebychuck.com,PROXY
-DOMAIN-SUFFIX,softwaredownload.gitbooks.io,PROXY
 DOMAIN-SUFFIX,sogclub.com,PROXY
 DOMAIN-SUFFIX,sogoo.org,PROXY
 DOMAIN-SUFFIX,sogrady.me,PROXY
@@ -23259,7 +23044,6 @@ DOMAIN-SUFFIX,south-plus.org,PROXY
 DOMAIN-SUFFIX,southfloridamini.com,PROXY
 DOMAIN-SUFFIX,southmongolia.org,PROXY
 DOMAIN-SUFFIX,southnews.com.tw,PROXY
-DOMAIN-SUFFIX,southpark.cc.com,PROXY
 DOMAIN-SUFFIX,sovcombank.ru,PROXY
 DOMAIN-SUFFIX,sovec.net,PROXY
 DOMAIN-SUFFIX,sowers.org.hk,PROXY
@@ -23274,7 +23058,6 @@ DOMAIN-SUFFIX,spacedesk.net,PROXY
 DOMAIN-SUFFIX,spaceexplored.com,PROXY
 DOMAIN-SUFFIX,spacely.com.au,PROXY
 DOMAIN-SUFFIX,spacemail.com,PROXY
-DOMAIN-SUFFIX,spaces.hightail.com,PROXY
 DOMAIN-SUFFIX,spaceship.com,PROXY
 DOMAIN-SUFFIX,spacex.com,PROXY
 DOMAIN-SUFFIX,spaindisney.com,PROXY
@@ -23337,7 +23120,6 @@ DOMAIN-SUFFIX,spo-msedge.net,PROXY
 DOMAIN-SUFFIX,sponichi.co.jp,PROXY
 DOMAIN-SUFFIX,spore.com,PROXY
 DOMAIN-SUFFIX,sportmail.ru,PROXY
-DOMAIN-SUFFIX,sports.williamhill.com,PROXY
 DOMAIN-SUFFIX,sportsfacebook.com,PROXY
 DOMAIN-SUFFIX,sportstream.com,PROXY
 DOMAIN-SUFFIX,sportswomanoftheyear.co.uk,PROXY
@@ -23419,7 +23201,6 @@ DOMAIN-SUFFIX,sshs.xyz,PROXY
 DOMAIN-SUFFIX,ssl-certificate.ch,PROXY
 DOMAIN-SUFFIX,ssl-images-amazon.com,PROXY
 DOMAIN-SUFFIX,ssl.com,PROXY
-DOMAIN-SUFFIX,ssl.webpack.de,PROXY
 DOMAIN-SUFFIX,ssl443.org,PROXY
 DOMAIN-SUFFIX,sslpaypal.org,PROXY
 DOMAIN-SUFFIX,sspanel.net,PROXY
@@ -23579,8 +23360,6 @@ DOMAIN-SUFFIX,static-nike.com,PROXY
 DOMAIN-SUFFIX,static-storage.net,PROXY
 DOMAIN-SUFFIX,static-verizon.com,PROXY
 DOMAIN-SUFFIX,static.fun,PROXY
-DOMAIN-SUFFIX,static.pocketcasts.com,PROXY
-DOMAIN-SUFFIX,static.shemalez.com,PROXY
 DOMAIN-SUFFIX,static9.net.au,PROXY
 DOMAIN-SUFFIX,statically.io,PROXY
 DOMAIN-SUFFIX,staticflickr.com,PROXY
@@ -23657,12 +23436,10 @@ DOMAIN-SUFFIX,stonefoxlingerie.com,PROXY
 DOMAIN-SUFFIX,stonefoxproductions.com,PROXY
 DOMAIN-SUFFIX,stoporganharvesting.org,PROXY
 DOMAIN-SUFFIX,stoptibetcrisis.net,PROXY
-DOMAIN-SUFFIX,storage.yandex.net,PROXY
 DOMAIN-SUFFIX,storageclassmemory.io,PROXY
 DOMAIN-SUFFIX,storageclassmemory.org,PROXY
 DOMAIN-SUFFIX,storagenewsletter.com,PROXY
 DOMAIN-SUFFIX,store-bridgestonesports.com,PROXY
-DOMAIN-SUFFIX,store.steampowered.com,PROXY
 DOMAIN-SUFFIX,storesense.com,PROXY
 DOMAIN-SUFFIX,storiesonline.net,PROXY
 DOMAIN-SUFFIX,storify.com,PROXY
@@ -23771,14 +23548,12 @@ DOMAIN-SUFFIX,subscene.com,PROXY
 DOMAIN-SUFFIX,substack.com,PROXY
 DOMAIN-SUFFIX,successfn.com,PROXY
 DOMAIN-SUFFIX,successwithteams.com,PROXY
-DOMAIN-SUFFIX,suche.gmx.net,PROXY
 DOMAIN-SUFFIX,sucksex.com,PROXY
 DOMAIN-SUFFIX,sueddeutsche.de,PROXY
 DOMAIN-SUFFIX,sugarsync.com,PROXY
 DOMAIN-SUFFIX,sugobbs.com,PROXY
 DOMAIN-SUFFIX,sugumiru18.com,PROXY
 DOMAIN-SUFFIX,suissl.com,PROXY
-DOMAIN-SUFFIX,sujiatun.wordpress.com,PROXY
 DOMAIN-SUFFIX,sukafeti.jp,PROXY
 DOMAIN-SUFFIX,sukebelinks.com,PROXY
 DOMAIN-SUFFIX,sulian.me,PROXY
@@ -23940,7 +23715,6 @@ DOMAIN-SUFFIX,sxshentai.com,PROXY
 DOMAIN-SUFFIX,sxyprn.com,PROXY
 DOMAIN-SUFFIX,sybj91.one,PROXY
 DOMAIN-SUFFIX,sybjav.online,PROXY
-DOMAIN-SUFFIX,sydney.bing.com,PROXY
 DOMAIN-SUFFIX,sydneytoday.com,PROXY
 DOMAIN-SUFFIX,syfor.click,PROXY
 DOMAIN-SUFFIX,syhacked.com,PROXY
@@ -24305,7 +24079,6 @@ DOMAIN-SUFFIX,tesla.services,PROXY
 DOMAIN-SUFFIX,teslaenergy.services,PROXY
 DOMAIN-SUFFIX,teslamotors.com,PROXY
 DOMAIN-SUFFIX,teslazta.net,PROXY
-DOMAIN-SUFFIX,testflight.apple.com,PROXY
 DOMAIN-SUFFIX,testonfox.com,PROXY
 DOMAIN-SUFFIX,tetrika-school.ru,PROXY
 DOMAIN-SUFFIX,tettediferro.it,PROXY
@@ -24376,7 +24149,6 @@ DOMAIN-SUFFIX,thebondagefiles.com,PROXY
 DOMAIN-SUFFIX,thecamdude.com,PROXY
 DOMAIN-SUFFIX,thecandidbay.com,PROXY
 DOMAIN-SUFFIX,thecandidforum-voyeur.ru,PROXY
-DOMAIN-SUFFIX,thecenter.mit.edu,PROXY
 DOMAIN-SUFFIX,thechasernews.co.uk,PROXY
 DOMAIN-SUFFIX,thechinabeat.org,PROXY
 DOMAIN-SUFFIX,thechinacollection.org,PROXY
@@ -24753,7 +24525,6 @@ DOMAIN-SUFFIX,timelinestoryteller.com,PROXY
 DOMAIN-SUFFIX,timerbank.ru,PROXY
 DOMAIN-SUFFIX,timesmembership.com,PROXY
 DOMAIN-SUFFIX,timesnownews.com,PROXY
-DOMAIN-SUFFIX,timesofindia.indiatimes.com,PROXY
 DOMAIN-SUFFIX,timestalks.com,PROXY
 DOMAIN-SUFFIX,timeweb.cloud,PROXY
 DOMAIN-SUFFIX,timeweb.com,PROXY
@@ -24823,9 +24594,6 @@ DOMAIN-SUFFIX,tmiaf.ru,PROXY
 DOMAIN-SUFFIX,tmimgcdn.com,PROXY
 DOMAIN-SUFFIX,tmpp.org,PROXY
 DOMAIN-SUFFIX,tmsnrt.rs,PROXY
-DOMAIN-SUFFIX,tn1.shemalez.com,PROXY
-DOMAIN-SUFFIX,tn2.shemalez.com,PROXY
-DOMAIN-SUFFIX,tn3.shemalez.com,PROXY
 DOMAIN-SUFFIX,tnaflix.com,PROXY
 DOMAIN-SUFFIX,tnatryouts.com,PROXY
 DOMAIN-SUFFIX,tngrnow.com,PROXY
@@ -24935,7 +24703,6 @@ DOMAIN-SUFFIX,toptoonsites.com,PROXY
 DOMAIN-SUFFIX,topvids.net,PROXY
 DOMAIN-SUFFIX,topxxxpornvids.com,PROXY
 DOMAIN-SUFFIX,topyoungporn.com,PROXY
-DOMAIN-SUFFIX,tor.eff.org,PROXY
 DOMAIN-SUFFIX,tora.to,PROXY
 DOMAIN-SUFFIX,torcidadeouro.com,PROXY
 DOMAIN-SUFFIX,torcn.com,PROXY
@@ -24956,7 +24723,6 @@ DOMAIN-SUFFIX,torrindex.net,PROXY
 DOMAIN-SUFFIX,tortoisegit.org,PROXY
 DOMAIN-SUFFIX,tortoisesvn.net,PROXY
 DOMAIN-SUFFIX,torvpn.com,PROXY
-DOMAIN-SUFFIX,tosh.comedycentral.com,PROXY
 DOMAIN-SUFFIX,tospo-keiba.jp,PROXY
 DOMAIN-SUFFIX,tospotify.com,PROXY
 DOMAIN-SUFFIX,totalmateria.com,PROXY
@@ -25238,7 +25004,6 @@ DOMAIN-SUFFIX,tumutanzi.com,PROXY
 DOMAIN-SUFFIX,tumview.com,PROXY
 DOMAIN-SUFFIX,tuncommercialbank.com,PROXY
 DOMAIN-SUFFIX,tunein.com,PROXY
-DOMAIN-SUFFIX,tunein.streamguys1.com,PROXY
 DOMAIN-SUFFIX,tunnelbear.com,PROXY
 DOMAIN-SUFFIX,tunnelblick.net,PROXY
 DOMAIN-SUFFIX,tunnelr.com,PROXY
@@ -25278,7 +25043,6 @@ DOMAIN-SUFFIX,tutanota.de,PROXY
 DOMAIN-SUFFIX,tuvpn.com,PROXY
 DOMAIN-SUFFIX,tuzaijidi.com,PROXY
 DOMAIN-SUFFIX,tv.com,PROXY
-DOMAIN-SUFFIX,tv.jtbc.joins.com,PROXY
 DOMAIN-SUFFIX,tvants.com,PROXY
 DOMAIN-SUFFIX,tvappstore.net,PROXY
 DOMAIN-SUFFIX,tvb.com,PROXY
@@ -25304,7 +25068,6 @@ DOMAIN-SUFFIX,tvpromise.com,PROXY
 DOMAIN-SUFFIX,tvunetworks.com,PROXY
 DOMAIN-SUFFIX,tw-blog.com,PROXY
 DOMAIN-SUFFIX,tw-npo.org,PROXY
-DOMAIN-SUFFIX,tw.jiepang.com,PROXY
 DOMAIN-SUFFIX,tw01.org,PROXY
 DOMAIN-SUFFIX,tw985.com,PROXY
 DOMAIN-SUFFIX,twaitter.com,PROXY
@@ -25371,7 +25134,6 @@ DOMAIN-SUFFIX,twilog.org,PROXY
 DOMAIN-SUFFIX,twimbow.com,PROXY
 DOMAIN-SUFFIX,twimg.co,PROXY
 DOMAIN-SUFFIX,twimg.com,PROXY
-DOMAIN-SUFFIX,twimg.edgesuite.net,PROXY
 DOMAIN-SUFFIX,twimg.org,PROXY
 DOMAIN-SUFFIX,twindexx.com,PROXY
 DOMAIN-SUFFIX,twinkboyfriends.tv,PROXY
@@ -25685,7 +25447,6 @@ DOMAIN-SUFFIX,uoherald.com,PROXY
 DOMAIN-SUFFIX,up.audio,PROXY
 DOMAIN-SUFFIX,up01.cc,PROXY
 DOMAIN-SUFFIX,upbit.com,PROXY
-DOMAIN-SUFFIX,updates.tdesktop.com,PROXY
 DOMAIN-SUFFIX,updatestar.com,PROXY
 DOMAIN-SUFFIX,updatetube.com,PROXY
 DOMAIN-SUFFIX,upfrontcfd.com,PROXY
@@ -25738,8 +25499,6 @@ DOMAIN-SUFFIX,usatoday.com,PROXY
 DOMAIN-SUFFIX,usatodaynetworkservice.com,PROXY
 DOMAIN-SUFFIX,uscardforum.com,PROXY
 DOMAIN-SUFFIX,uscnpm.org,PROXY
-DOMAIN-SUFFIX,use.fontawesome.com,PROXY
-DOMAIN-SUFFIX,use.typekit.net,PROXY
 DOMAIN-SUFFIX,usefreevpn.com,PROXY
 DOMAIN-SUFFIX,uselessjunk.com,PROXY
 DOMAIN-SUFFIX,usenix.org,PROXY
@@ -25814,7 +25573,6 @@ DOMAIN-SUFFIX,uyghurpen.org,PROXY
 DOMAIN-SUFFIX,uyghurpress.com,PROXY
 DOMAIN-SUFFIX,uyghurstudies.org,PROXY
 DOMAIN-SUFFIX,uyghurtribunal.com,PROXY
-DOMAIN-SUFFIX,uygur.fc2web.com,PROXY
 DOMAIN-SUFFIX,uygur.org,PROXY
 DOMAIN-SUFFIX,uymaarip.com,PROXY
 DOMAIN-SUFFIX,v-av.com,PROXY
@@ -25977,7 +25735,6 @@ DOMAIN-SUFFIX,veetarabia.com,PROXY
 DOMAIN-SUFFIX,veetbangladesh.com,PROXY
 DOMAIN-SUFFIX,veetcentroamerica.com,PROXY
 DOMAIN-SUFFIX,veetclub.it,PROXY
-DOMAIN-SUFFIX,vegas.williamhill.com,PROXY
 DOMAIN-SUFFIX,vegasred.com,PROXY
 DOMAIN-SUFFIX,velaserver.com,PROXY
 DOMAIN-SUFFIX,velastaging.com,PROXY
@@ -26143,7 +25900,6 @@ DOMAIN-SUFFIX,vid.me,PROXY
 DOMAIN-SUFFIX,vidble.com,PROXY
 DOMAIN-SUFFIX,video-jav.net,PROXY
 DOMAIN-SUFFIX,video-one.com,PROXY
-DOMAIN-SUFFIX,video.aol.com,PROXY
 DOMAIN-SUFFIX,video01.org,PROXY
 DOMAIN-SUFFIX,videobam.com,PROXY
 DOMAIN-SUFFIX,videobreakdown.com,PROXY
@@ -26545,8 +26301,6 @@ DOMAIN-SUFFIX,vocaroo.com,PROXY
 DOMAIN-SUFFIX,vocativ.com,PROXY
 DOMAIN-SUFFIX,vocn.tv,PROXY
 DOMAIN-SUFFIX,vocus.cc,PROXY
-DOMAIN-SUFFIX,vod-abematv.akamaized.net,PROXY
-DOMAIN-SUFFIX,vod.wwe.com,PROXY
 DOMAIN-SUFFIX,vod360.net,PROXY
 DOMAIN-SUFFIX,vodafone.co.uk,PROXY
 DOMAIN-SUFFIX,vodafone.com,PROXY
@@ -26741,12 +26495,9 @@ DOMAIN-SUFFIX,voyeurpapa.com,PROXY
 DOMAIN-SUFFIX,voyeurporntapes.com,PROXY
 DOMAIN-SUFFIX,voyeurstyle.com,PROXY
 DOMAIN-SUFFIX,voyeurweb.com,PROXY
-DOMAIN-SUFFIX,vpl.bibliocommons.com,PROXY
 DOMAIN-SUFFIX,vpn.ac,PROXY
 DOMAIN-SUFFIX,vpn.cjb.net,PROXY
-DOMAIN-SUFFIX,vpn.cmu.edu,PROXY
 DOMAIN-SUFFIX,vpn.net,PROXY
-DOMAIN-SUFFIX,vpn.sv.cmu.edu,PROXY
 DOMAIN-SUFFIX,vpn4all.com,PROXY
 DOMAIN-SUFFIX,vpnaccount.org,PROXY
 DOMAIN-SUFFIX,vpnaccounts.com,PROXY
@@ -27100,7 +26851,6 @@ DOMAIN-SUFFIX,weeklytimesnow.com.au,PROXY
 DOMAIN-SUFFIX,weekmag.info,PROXY
 DOMAIN-SUFFIX,wefightcensorship.org,PROXY
 DOMAIN-SUFFIX,wefong.com,PROXY
-DOMAIN-SUFFIX,wego.here.com,PROXY
 DOMAIN-SUFFIX,weiboleak.com,PROXY
 DOMAIN-SUFFIX,weights.com,PROXY
 DOMAIN-SUFFIX,weihuo.org,PROXY
@@ -27257,13 +27007,8 @@ DOMAIN-SUFFIX,wiivc.net,PROXY
 DOMAIN-SUFFIX,wikaba.com,PROXY
 DOMAIN-SUFFIX,wikawika.xyz,PROXY
 DOMAIN-SUFFIX,wiki.esu.im,PROXY
-DOMAIN-SUFFIX,wiki.gamerp.jp,PROXY
 DOMAIN-SUFFIX,wiki.gg,PROXY
-DOMAIN-SUFFIX,wiki.jqueryui.com,PROXY
 DOMAIN-SUFFIX,wiki.kfd.me,PROXY
-DOMAIN-SUFFIX,wiki.metacubex.one,PROXY
-DOMAIN-SUFFIX,wiki.oauth.net,PROXY
-DOMAIN-SUFFIX,wiki.phonegap.com,PROXY
 DOMAIN-SUFFIX,wikia.com,PROXY
 DOMAIN-SUFFIX,wikia.nocookie.net,PROXY
 DOMAIN-SUFFIX,wikia.org,PROXY
@@ -27282,7 +27027,6 @@ DOMAIN-SUFFIX,wikileaks.info,PROXY
 DOMAIN-SUFFIX,wikileaks.lu,PROXY
 DOMAIN-SUFFIX,wikileaks.org,PROXY
 DOMAIN-SUFFIX,wikileaks.pl,PROXY
-DOMAIN-SUFFIX,wikiless.funami.tech,PROXY
 DOMAIN-SUFFIX,wikilivres.info,PROXY
 DOMAIN-SUFFIX,wikimapia.org,PROXY
 DOMAIN-SUFFIX,wikimedia.org,PROXY
@@ -27434,7 +27178,6 @@ DOMAIN-SUFFIX,wnacg.link,PROXY
 DOMAIN-SUFFIX,wnacg.org,PROXY
 DOMAIN-SUFFIX,wnoaissulli1.com,PROXY
 DOMAIN-SUFFIX,wo.tc,PROXY
-DOMAIN-SUFFIX,wo3ttt.wordpress.com,PROXY
 DOMAIN-SUFFIX,woeser.com,PROXY
 DOMAIN-SUFFIX,wofl.tv,PROXY
 DOMAIN-SUFFIX,woflthenewsstation.com,PROXY
@@ -27535,7 +27278,6 @@ DOMAIN-SUFFIX,wpmailsmtp.com,PROXY
 DOMAIN-SUFFIX,wpoforum.com,PROXY
 DOMAIN-SUFFIX,wpvip.com,PROXY
 DOMAIN-SUFFIX,wqyd.org,PROXY
-DOMAIN-SUFFIX,wr.pvp.net,PROXY
 DOMAIN-SUFFIX,wrchina.org,PROXY
 DOMAIN-SUFFIX,wrenchead.com,PROXY
 DOMAIN-SUFFIX,wretch.cc,PROXY
@@ -27586,41 +27328,12 @@ DOMAIN-SUFFIX,www-facebook.com,PROXY
 DOMAIN-SUFFIX,www-paypal.info,PROXY
 DOMAIN-SUFFIX,www-paypal.us,PROXY
 DOMAIN-SUFFIX,www-sms-apple.com,PROXY
-DOMAIN-SUFFIX,www.ajsands.com,PROXY
-DOMAIN-SUFFIX,www.antd.org,PROXY
-DOMAIN-SUFFIX,www.aolnews.com,PROXY
-DOMAIN-SUFFIX,www.bing.com,PROXY
-DOMAIN-SUFFIX,www.cmoinc.org,PROXY
 DOMAIN-SUFFIX,www.destinationurl.com,PROXY
-DOMAIN-SUFFIX,www.dmm.com,PROXY
-DOMAIN-SUFFIX,www.eastturkistan.net,PROXY
-DOMAIN-SUFFIX,www.gmiddle.com,PROXY
-DOMAIN-SUFFIX,www.gmiddle.net,PROXY
-DOMAIN-SUFFIX,www.hoyolab.com,PROXY
-DOMAIN-SUFFIX,www.hustlercash.com,PROXY
-DOMAIN-SUFFIX,www.idlcoyote.com,PROXY
-DOMAIN-SUFFIX,www.kindleren.com,PROXY
 DOMAIN-SUFFIX,www.lamenhu.com,PROXY
-DOMAIN-SUFFIX,www.lorenzetti.com.br,PROXY
-DOMAIN-SUFFIX,www.m-sport.co.uk,PROXY
-DOMAIN-SUFFIX,www.monlamit.org,PROXY
-DOMAIN-SUFFIX,www.moztw.org,PROXY
-DOMAIN-SUFFIX,www.msn.com,PROXY
 DOMAIN-SUFFIX,www.orchidbbs.com,PROXY
-DOMAIN-SUFFIX,www.oxid.it,PROXY
-DOMAIN-SUFFIX,www.powerpointninja.com,PROXY
 DOMAIN-SUFFIX,www.pxcc.com,PROXY
-DOMAIN-SUFFIX,www.s4miniarchive.com,PROXY
 DOMAIN-SUFFIX,www.sb,PROXY
-DOMAIN-SUFFIX,www.shadowsocks.com,PROXY
-DOMAIN-SUFFIX,www.skype.com,PROXY
-DOMAIN-SUFFIX,www.tablesgenerator.com,PROXY
-DOMAIN-SUFFIX,www.taiwanonline.cc,PROXY
 DOMAIN-SUFFIX,www.taup.org.tw,PROXY
-DOMAIN-SUFFIX,www.wan-press.org,PROXY
-DOMAIN-SUFFIX,www.websnapr.com,PROXY
-DOMAIN-SUFFIX,www.xicons.org,PROXY
-DOMAIN-SUFFIX,www.zensur.freerk.com,PROXY
 DOMAIN-SUFFIX,www1.biz,PROXY
 DOMAIN-SUFFIX,www8-hp.com,PROXY
 DOMAIN-SUFFIX,wwwapple.com,PROXY
@@ -27813,7 +27526,6 @@ DOMAIN-SUFFIX,xicons.org,PROXY
 DOMAIN-SUFFIX,xie56.xyz,PROXY
 DOMAIN-SUFFIX,xiezhua.com,PROXY
 DOMAIN-SUFFIX,xihua.es,PROXY
-DOMAIN-SUFFIX,xijie.wordpress.com,PROXY
 DOMAIN-SUFFIX,xin21.xyz,PROXY
 DOMAIN-SUFFIX,xinaia-av.buzz,PROXY
 DOMAIN-SUFFIX,xinbao.de,PROXY
@@ -28929,7 +28641,6 @@ DOMAIN-SUFFIX,yuenuge113.xyz,PROXY
 DOMAIN-SUFFIX,yuenuge18.cc,PROXY
 DOMAIN-SUFFIX,yugioh-card.com,PROXY
 DOMAIN-SUFFIX,yulghun.com,PROXY
-DOMAIN-SUFFIX,yuming.qxbbs.org,PROXY
 DOMAIN-SUFFIX,yunchao.net,PROXY
 DOMAIN-SUFFIX,yunlaopo.cc,PROXY
 DOMAIN-SUFFIX,yunlaopo.com,PROXY
@@ -29047,10 +28758,6 @@ DOMAIN-SUFFIX,zeutch.com,PROXY
 DOMAIN-SUFFIX,zfreet.com,PROXY
 DOMAIN-SUFFIX,zgsddh.com,PROXY
 DOMAIN-SUFFIX,zgzcjj.net,PROXY
-DOMAIN-SUFFIX,zh-hans.cfsh99.com,PROXY
-DOMAIN-SUFFIX,zh.ecdm.wikia.com,PROXY
-DOMAIN-SUFFIX,zh.pokerstrategy.com,PROXY
-DOMAIN-SUFFIX,zh.wikiquote.org,PROXY
 DOMAIN-SUFFIX,zh99.net,PROXY
 DOMAIN-SUFFIX,zhaimankan.com,PROXY
 DOMAIN-SUFFIX,zhainanjidi.xyz,PROXY
@@ -29061,7 +28768,6 @@ DOMAIN-SUFFIX,zhangboz1.xyz,PROXY
 DOMAIN-SUFFIX,zhangtianliang.com,PROXY
 DOMAIN-SUFFIX,zhangzhehan.net,PROXY
 DOMAIN-SUFFIX,zhanlve.org,PROXY
-DOMAIN-SUFFIX,zhao.1984.city,PROXY
 DOMAIN-SUFFIX,zhenghui.org,PROXY
 DOMAIN-SUFFIX,zhengjian.org,PROXY
 DOMAIN-SUFFIX,zhengwunet.org,PROXY
