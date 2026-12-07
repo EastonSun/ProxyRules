@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-07 08:03:20 (北京时间)
-#!rule_count = 44396
+#!update = 2026-12-07 11:26:17 (北京时间)
+#!rule_count = 44391
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -5847,7 +5847,6 @@ DOMAIN-SUFFIX,analytics.matchbin.com,REJECT
 DOMAIN-SUFFIX,analytics.maxroll.gg,REJECT
 DOMAIN-SUFFIX,analytics.mc500.info,REJECT
 DOMAIN-SUFFIX,analytics.media-proweb.de,REJECT
-DOMAIN-SUFFIX,analytics.meituan.net,REJECT
 DOMAIN-SUFFIX,analytics.mercadolibre.com,REJECT
 DOMAIN-SUFFIX,analytics.metriko.app,REJECT
 DOMAIN-SUFFIX,analytics.metro-cc.ru,REJECT
@@ -10690,7 +10689,6 @@ DOMAIN-SUFFIX,data-events.uniplaces.com,REJECT
 DOMAIN-SUFFIX,data-ingest.xtralife.com,REJECT
 DOMAIN-SUFFIX,data-logdelivery.wconcept.co.kr,REJECT
 DOMAIN-SUFFIX,data-optout-service.uca.cloud.unity3d.com,REJECT
-DOMAIN-SUFFIX,data-sdk-uuid-log.d.meituan.net,REJECT
 DOMAIN-SUFFIX,data-ssl.pnet.co.za,REJECT
 DOMAIN-SUFFIX,data-ssl.stepstone.at,REJECT
 DOMAIN-SUFFIX,data-ssl.stepstone.be,REJECT
@@ -12118,7 +12116,6 @@ DOMAIN-SUFFIX,dtr-onsite-feed.datarize.ai,REJECT
 DOMAIN-SUFFIX,dttrk.com,REJECT
 DOMAIN-SUFFIX,dtzrrz.green-japan.com,REJECT
 DOMAIN-SUFFIX,du-app.cn-hangzhou.log.aliyuncs.com,REJECT
-DOMAIN-SUFFIX,dualstack-logs.amap.com,REJECT
 DOMAIN-SUFFIX,dujgiq.trendhim.pl,REJECT
 DOMAIN-SUFFIX,dumedia.ru,REJECT
 DOMAIN-SUFFIX,dumpster.cam4.com,REJECT
@@ -20420,7 +20417,6 @@ DOMAIN-SUFFIX,logs-bigdata.yeehaw.com.cn,REJECT
 DOMAIN-SUFFIX,logs-partners.coupang.com,REJECT
 DOMAIN-SUFFIX,logs.51cto.com,REJECT
 DOMAIN-SUFFIX,logs.adplay.ru,REJECT
-DOMAIN-SUFFIX,logs.amap.com,REJECT
 DOMAIN-SUFFIX,logs.animaapp.com,REJECT
 DOMAIN-SUFFIX,logs.betterstack.com,REJECT
 DOMAIN-SUFFIX,logs.chatboost-cv.algoage.co.jp,REJECT
@@ -28229,7 +28225,6 @@ DOMAIN-SUFFIX,report.23video.com,REJECT
 DOMAIN-SUFFIX,report.appmetrica.yandex.net.iberostar.com,REJECT
 DOMAIN-SUFFIX,report.dxunion.cn,REJECT
 DOMAIN-SUFFIX,report.iko-yo.net##.c-ad--container,REJECT
-DOMAIN-SUFFIX,report.meituan.com,REJECT
 DOMAIN-SUFFIX,report.tencentmusic.com,REJECT
 DOMAIN-SUFFIX,report.tv.kohesport.qq.com,REJECT
 DOMAIN-SUFFIX,reportic.app,REJECT

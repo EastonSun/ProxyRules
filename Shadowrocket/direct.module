@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-07 08:03:20 (北京时间)
-#!rule_count = 136301
+#!update = 2026-12-07 11:26:17 (北京时间)
+#!rule_count = 136303
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -31165,6 +31165,7 @@ DOMAIN-SUFFIX,du8.com,DIRECT
 DOMAIN-SUFFIX,dualaid.com,DIRECT
 DOMAIN-SUFFIX,dualspace.com,DIRECT
 DOMAIN-SUFFIX,dualspacetech.com,DIRECT
+DOMAIN-SUFFIX,dualstack-logs.amap.com,DIRECT
 DOMAIN-SUFFIX,duan.red,DIRECT
 DOMAIN-SUFFIX,duangks.com,DIRECT
 DOMAIN-SUFFIX,duanju.com,DIRECT
@@ -63676,6 +63677,7 @@ DOMAIN-SUFFIX,logosj.com,DIRECT
 DOMAIN-SUFFIX,logovps.com,DIRECT
 DOMAIN-SUFFIX,logowk.com,DIRECT
 DOMAIN-SUFFIX,logozhizuowang.com,DIRECT
+DOMAIN-SUFFIX,logs.amap.com,DIRECT
 DOMAIN-SUFFIX,logwing.com,DIRECT
 DOMAIN-SUFFIX,logwirecloud.com,DIRECT
 DOMAIN-SUFFIX,lohaa.com,DIRECT
