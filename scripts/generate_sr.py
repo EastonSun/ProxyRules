@@ -90,15 +90,21 @@ def classify_and_format(entry: str, rule_type: str, policy: str) -> str:
       +.example.com → DOMAIN-SUFFIX,example.com,POLICY  (strip +. prefix)
 
     IP 规则:
-      1.0.1.0/24 → IP-CIDR,1.0.1.0/24,POLICY
+      1.0.1.0/24 → IP-CIDR,1.0.1.0/24,POLICY[,no-resolve]
+      2400::/12  → IP-CIDR6,2400::/12,POLICY[,no-resolve]
     """
     if rule_type == "ip":
-        # IP-CIDR 格式：确保前缀
-        if not entry.upper().startswith("IP-CIDR"):
-            return f"IP-CIDR,{entry},{policy}"
-        else:
-            # 已有前缀，替换策略
-            return f"{entry.split(',')[0]},{entry.split(',')[1]},{policy}"
+        cidr = entry
+        prefix = "IP-CIDR6" if ":" in entry else "IP-CIDR"
+        if entry.upper().startswith("IP-CIDR6,") or entry.upper().startswith("IP-CIDR,"):
+            parts = entry.split(",")
+            prefix = parts[0].strip().upper()
+            cidr = parts[1].strip()
+
+        # 对于 DIRECT 策略的 IP 规则追加 no-resolve，避免在域名未命中时强制触发慢速 DNS 解析
+        if policy == "DIRECT":
+            return f"{prefix},{cidr},{policy},no-resolve"
+        return f"{prefix},{cidr},{policy}"
 
     # --- 域名规则 ---
     domain = entry

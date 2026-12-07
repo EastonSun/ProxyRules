@@ -19,6 +19,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from collections import OrderedDict
 from typing import Optional
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import yaml
 import requests
@@ -92,7 +93,11 @@ def build_session(global_cfg: dict) -> requests.Session:
         backoff_factor=0.5,
         status_forcelist=[429, 500, 502, 503, 504],
     )
-    adapter = HTTPAdapter(max_retries=retries)
+    adapter = HTTPAdapter(
+        max_retries=retries,
+        pool_connections=global_cfg.get("pool_connections", 32),
+        pool_maxsize=global_cfg.get("pool_maxsize", 32),
+    )
     session.mount("https://", adapter)
     session.mount("http://", adapter)
     session.headers.update({
@@ -531,11 +536,22 @@ class FormatParser:
 # ============================================================
 
 def is_private_ip(cidr: str) -> bool:
-    """判断一个 IP-CIDR 是否为私有/保留地址"""
+    """判断一个 IP-CIDR 是否为私有/保留/CGNAT 地址"""
     import ipaddress
+    clean = cidr.strip()
+    if clean.upper().startswith("IP-CIDR,") or clean.upper().startswith("IP-CIDR6,"):
+        clean = clean.split(",")[1].strip()
     try:
-        net = ipaddress.ip_network(cidr, strict=False)
-        return net.is_private or net.is_loopback or net.is_link_local or net.is_multicast or net.is_reserved
+        net = ipaddress.ip_network(clean, strict=False)
+        if net.is_private or net.is_loopback or net.is_link_local or net.is_multicast or net.is_reserved:
+            return True
+        # RFC 6598 CGNAT (100.64.0.0/10)
+        if net.version == 4 and net.subnet_of(ipaddress.ip_network("100.64.0.0/10")):
+            return True
+        # 0.0.0.0/8 (当前网络)
+        if net.version == 4 and net.subnet_of(ipaddress.ip_network("0.0.0.0/8")):
+            return True
+        return False
     except ValueError:
         return False
 
@@ -717,25 +733,148 @@ def filter_ip_set(
 
 
 # ============================================================
-# CIDR 去冗余
+# CIDR 与域名去冗余
 # ============================================================
 
 def compact_cidr_set(cidrs: set) -> set:
     """
-    对 CIDR 集合做压缩：如果一组更具体的 CIDR 完全覆盖一个超网，
-    则移除超网保留具体 CIDR。
-    例如：224.0.0.0/3 被 224.0.0.0/4 + 240.0.0.0/4 完全覆盖，移除 /3。
+    对 CIDR 集合进行彻底的聚合压缩：
+    1. 区分 IPv4 和 IPv6 网络
+    2. 利用 ipaddress.collapse_addresses() 合并相邻与重叠子网 (超网包含与连续网段化简)
+    3. 特殊处理：移除已知冗余超网 (如 224.0.0.0/3)
     """
     import ipaddress
 
-    result = set(cidrs)
+    v4_nets = []
+    v6_nets = []
+    invalid_cidrs = set()
 
-    # 对于 private_ip 的特殊处理：移除已知冗余超网
-    # 224.0.0.0/3 == 224.0.0.0/4 (组播) + 240.0.0.0/4 (保留/E类)
-    if "224.0.0.0/3" in result and "224.0.0.0/4" in result and "240.0.0.0/4" in result:
+    for item in cidrs:
+        cidr_str = item.strip()
+        if not cidr_str:
+            continue
+        if cidr_str.upper().startswith("IP-CIDR,"):
+            cidr_str = cidr_str.split(",")[1].strip()
+        elif cidr_str.upper().startswith("IP-CIDR6,"):
+            cidr_str = cidr_str.split(",")[1].strip()
+        try:
+            net = ipaddress.ip_network(cidr_str, strict=False)
+            if net.version == 4:
+                v4_nets.append(net)
+            else:
+                v6_nets.append(net)
+        except ValueError:
+            invalid_cidrs.add(item)
+
+    collapsed_v4 = ipaddress.collapse_addresses(v4_nets)
+    collapsed_v6 = ipaddress.collapse_addresses(v6_nets)
+
+    result = {str(net) for net in collapsed_v4} | {str(net) for net in collapsed_v6} | invalid_cidrs
+
+    # 特殊处理：如果合并出了 224.0.0.0/3，因其跨越组播(D类)与保留(E类)，许多系统不认 /3 超网
+    # 将其规范化分解为标准 224.0.0.0/4 和 240.0.0.0/4
+    if "224.0.0.0/3" in result:
         result.discard("224.0.0.0/3")
+        result.add("224.0.0.0/4")
+        result.add("240.0.0.0/4")
 
     return result
+
+
+def deduplicate_subdomains(domains: set) -> set:
+    """
+    同分类子域名冗余消除 (Intra-category Subdomain Deduplication)：
+    当集合中已存在父域（如 +.example.com 或 +.cn）时，
+    其所有的子域（如 +.sub.example.com 或 +.test.cn）均已被通配符规则完全覆盖，属于冗余规则，直接剔除。
+    """
+    if not domains:
+        return set()
+
+    body_map = {}
+    for item in domains:
+        body = item[2:] if item.startswith("+.") else (item[2:] if item.startswith("*.") else item)
+        body = body.lstrip(".").lower()
+        if body:
+            body_map[body] = item
+
+    all_bodies = set(body_map.keys())
+    redundant_bodies = set()
+
+    for body in all_bodies:
+        parts = body.split(".")
+        # 遍历所有父级后缀：例如 a.b.example.com 遍历 b.example.com, example.com, com
+        for i in range(1, len(parts)):
+            parent = ".".join(parts[i:])
+            if parent in all_bodies:
+                redundant_bodies.add(body)
+                break
+
+    kept_bodies = all_bodies - redundant_bodies
+    return {body_map[b] for b in kept_bodies}
+
+
+def sort_cidr_key(cidr_str: str):
+    """用于 IP-CIDR 列表排序的 key 函数（IPv4 在前，IPv6 在后，按数值严格递增）"""
+    import ipaddress
+    clean = cidr_str.strip()
+    if clean.upper().startswith("IP-CIDR,") or clean.upper().startswith("IP-CIDR6,"):
+        clean = clean.split(",")[1].strip()
+    try:
+        net = ipaddress.ip_network(clean, strict=False)
+        return (net.version, int(net.network_address), net.prefixlen)
+    except ValueError:
+        return (99, 0, clean)
+
+
+def fetch_single_task(task: dict, session: requests.Session, timeout: int, cat_configs: dict):
+    """单个抓取与解析任务，供多线程并发执行"""
+    url = task["url"]
+    fmt = task["format"]
+    cats_val = task["category"]
+    src_name = task["source"]
+
+    cats = [cats_val] if isinstance(cats_val, str) else list(cats_val)
+    cat_for_cfg = cats[0]
+
+    text = fetch_url(session, url, timeout)
+    if text is None:
+        return False, src_name, url, cats, set(), set(), "抓取失败 (HTTP错误或超时)"
+
+    parser = FormatParser()
+    cat_cfg = cat_configs.get(cat_for_cfg, {})
+    prefixes = cat_cfg.get("extract_prefixes", ["DOMAIN-SUFFIX,", "DOMAIN,", "+.", "."])
+
+    try:
+        if fmt == "domain-list":
+            result = parser.parse_domain_list(text, prefixes)
+        elif fmt == "bare-domain":
+            result = parser.parse_bare_domain(text)
+        elif fmt == "ip-cidr":
+            result = parser.parse_ip_cidr(text)
+        elif fmt == "clash-rule-set":
+            result = parser.parse_clash_rule_set(text)
+        elif fmt == "surge-list":
+            result = parser.parse_surge_list(text)
+        elif fmt == "adguard-list":
+            result = parser.parse_adguard_list(text)
+        elif fmt == "hosts-list":
+            result = parser.parse_hosts_list(text)
+        elif fmt == "dnsmasq-conf":
+            result = parser.parse_dnsmasq_conf(text)
+        elif fmt == "v2fly-dsl":
+            result = parser.parse_v2fly_dsl(url, session, timeout)
+        else:
+            return False, src_name, url, cats, set(), set(), f"未知格式: {fmt}"
+
+        extra_ip = set()
+        if any(c == "reject_domain" for c in cats):
+            ip_result = parser.parse_ip_cidr(text)
+            if ip_result:
+                extra_ip = ip_result
+
+        return True, src_name, url, cats, result, extra_ip, None
+    except Exception as e:
+        return False, src_name, url, cats, set(), set(), str(e)
 
 
 # ============================================================
@@ -815,69 +954,34 @@ def main():
     print(f"  可用源: {enabled_count}, 待抓取文件: {len(fetch_tasks)}")
 
     # ---- 抓取所有上游 ----
-    print("\n[3/6] 抓取上游规则...")
+    max_workers = global_cfg.get("max_workers", 16)
+    print(f"\n[3/6] 并发抓取上游规则 (并发线程数: {max_workers})...")
     raw_buckets = {cat: set() for cat in CATEGORIES}
     success_count = 0
     fail_count = 0
 
-    for i, task in enumerate(fetch_tasks, 1):
-        url      = task["url"]
-        fmt      = task["format"]
-        cats_val = task["category"]
-        src_name = task["source"]
-
-        # 统一处理为 category 列表
-        cats = [cats_val] if isinstance(cats_val, str) else list(cats_val)
-        cat_for_cfg = cats[0]
-
-        print(f"  [{i}/{len(fetch_tasks)}] {src_name} → {', '.join(cats)}")
-        text = fetch_url(session, url, fetch_timeout)
-
-        if text is None:
-            fail_count += 1
-            continue
-
-        # 按格式解析
-        parser = FormatParser()
-        cat_cfg = cat_configs.get(cat_for_cfg, {})
-        prefixes = cat_cfg.get("extract_prefixes", ["DOMAIN-SUFFIX,", "DOMAIN,", "+.", "."])
-
-        try:
-            if fmt == "domain-list":
-                result = parser.parse_domain_list(text, prefixes)
-            elif fmt == "bare-domain":
-                result = parser.parse_bare_domain(text)
-            elif fmt == "ip-cidr":
-                result = parser.parse_ip_cidr(text)
-            elif fmt == "clash-rule-set":
-                result = parser.parse_clash_rule_set(text)
-            elif fmt == "surge-list":
-                result = parser.parse_surge_list(text)
-            elif fmt == "adguard-list":
-                result = parser.parse_adguard_list(text)
-            elif fmt == "hosts-list":
-                result = parser.parse_hosts_list(text)
-            elif fmt == "dnsmasq-conf":
-                result = parser.parse_dnsmasq_conf(text)
-            elif fmt == "v2fly-dsl":
-                result = parser.parse_v2fly_dsl(url, session, fetch_timeout)
-
-            for cat in cats:
-                raw_buckets[cat] |= result
-            success_count += 1
-            print(f"    → 解析到 {len(result)} 条")
-
-            # 双重提取：reject_domain 源可能同时包含 IP-CIDR 规则
-            # (如 zqzess AdBlock.list 有 429 条 IP-CIDR, BlockHttpDNS.yaml 有 43 条)
-            # 对每个 reject_domain 源额外跑 parse_ip_cidr() 提取 IP-CIDR 到 reject_ip
-            if any(c == "reject_domain" for c in cats):
-                ip_result = parser.parse_ip_cidr(text)
-                if ip_result:
-                    raw_buckets["reject_ip"] |= ip_result
-                    print(f"    → 额外提取 IP-CIDR {len(ip_result)} 条 → reject_ip")
-        except Exception as e:
-            print(f"    [ERROR] 解析失败: {e}")
-            fail_count += 1
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        future_to_task = {
+            executor.submit(fetch_single_task, task, session, fetch_timeout, cat_configs): (idx, task)
+            for idx, task in enumerate(fetch_tasks, 1)
+        }
+        for future in as_completed(future_to_task):
+            idx, task = future_to_task[future]
+            try:
+                ok, src_name, url, cats, result, extra_ip, err = future.result()
+                if ok:
+                    success_count += 1
+                    for cat in cats:
+                        raw_buckets[cat] |= result
+                    if extra_ip:
+                        raw_buckets["reject_ip"] |= extra_ip
+                    print(f"  [{success_count + fail_count}/{len(fetch_tasks)}] {src_name} → {', '.join(cats)} (解析到 {len(result)} 条)")
+                else:
+                    fail_count += 1
+                    print(f"  [{success_count + fail_count}/{len(fetch_tasks)}] [ERROR] {src_name} ({url}): {err}")
+            except Exception as exc:
+                fail_count += 1
+                print(f"  [{success_count + fail_count}/{len(fetch_tasks)}] [ERROR] 任务异常 {task['url']}: {exc}")
 
     print(f"\n  抓取结果: 成功 {success_count}, 失败 {fail_count}")
 
@@ -980,15 +1084,22 @@ def main():
 
     for cat_name in CATEGORIES:
         items = final_buckets[cat_name]
-        # CIDR 去冗余（仅对 IP 类别）
+        # CIDR 聚合压缩（仅对 IP 类别）
         if cat_name in ("direct_ip", "private_ip", "reject_ip"):
             before = len(items)
             items = compact_cidr_set(items)
             if len(items) != before:
-                print(f"  [{cat_name}] CIDR 压缩: {before} → {len(items)} (移除 {before - len(items)} 条冗余)")
-        # 后处理: 排序
-        sorted_items = sorted(items, key=lambda x: (x.lstrip("."), x))
+                print(f"  [{cat_name}] CIDR 聚合压缩: {before} → {len(items)} (移除 {before - len(items)} 条冗余)")
+            sorted_items = sorted(items, key=sort_cidr_key)
+        else:
+            # 域名子域去冗余（已有父域匹配时移除冗余子域）
+            before = len(items)
+            items = deduplicate_subdomains(items)
+            if len(items) != before:
+                print(f"  [{cat_name}] 子域折叠压缩: {before} → {len(items)} (移除 {before - len(items)} 条冗余子域)")
+            sorted_items = sorted(items, key=lambda x: (x.lstrip("."), x))
 
+        final_buckets[cat_name] = items
         output_file = OUTPUT_DIR / f"{cat_name}.txt"
         header_tpl = post_cfg.get("headers", {}).get(cat_name, f"# ProxyRules — {cat_name}")
 

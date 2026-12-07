@@ -142,13 +142,13 @@ def main():
                 skip_count -= 1
                 continue
 
-            # 检测当前所处数据源的名称
-            source_match = re.search(r'-\s+name:\s*([^\s#]+)', line)
+            # 检测当前所处数据源的名称 (支持含空格的数据源名称)
+            source_match = re.search(r'-\s+name:\s*([^#\r\n]+)', line)
             if source_match:
                 current_source = source_match.group(1).strip()
 
-            # 检测 path
-            path_match = re.search(r'-\s+path:\s*([^\s#]+)', line)
+            # 检测 path (支持包含注释或特殊字符的路径)
+            path_match = re.search(r'-\s+path:\s*([^#\r\n]+)', line)
             if path_match:
                 path_val = path_match.group(1).strip()
                 # 如果当前 (数据源名称, path_val) 在失效集合中

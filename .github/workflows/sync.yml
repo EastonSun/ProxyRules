@@ -123,11 +123,6 @@ jobs:
       - name: 编译 Mihomo MRS
         run: |
           python scripts/compile_mihomo.py
-          # 为每个 .mrs 文件追加时间戳注释 (Zstandard 尾部兼容)
-          SYNC_TS=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S (北京时间)')
-          for mrs in build/mihomo/*.mrs; do
-            printf '\n# synced: %s\n' "$SYNC_TS" >> "$mrs"
-          done
           echo ""
           echo "📦 MRS 产物:"
           ls -lh build/mihomo/*.mrs
