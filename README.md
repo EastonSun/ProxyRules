@@ -26,10 +26,10 @@
 | `Shadowrocket/reject.module` | 拦截分流 | Shadowrocket 广告/追踪拦截模块 | Surge 模块 |
 | `Shadowrocket/proxy.module` | 代理分流 | Shadowrocket 代理域名与国外服务模块 | Surge 模块 |
 
-- 最后更新时间：2026-12-07 08:03:03
-- DIRECT_DOMAIN 规则数：114715，update -19
-- DIRECT_IP 规则数：21586，update -3
-- REJECT_DOMAIN 规则数：44340，update +0
+- 最后更新时间：2026-12-07 11:25:54
+- DIRECT_DOMAIN 规则数：114717，update +2
+- DIRECT_IP 规则数：21586，update +0
+- REJECT_DOMAIN 规则数：44335，update -5
 - REJECT_IP 规则数：56，update +0
 - NO_CN_DOMAIN 规则数：29212，update +0
 
