@@ -8,3 +8,18 @@
 # ============================================================
 yndyt.net
 ynhdkc.com
+
+# 美团业务主域与底层支付/骑行资产
+meituan.com
+meituan.net
+sankuai.com
+dianping.com
+dpfile.com
+maoyan.com
+mtyun.com
+neixin.cn
+mobike.com
+qiandai.com
+
+# 高德地图服务主域
+amap.com

@@ -31,7 +31,8 @@ BIG_COMPANY_DOMAINS = {
     "google.com", "microsoft.com", "bilibili.com", "weixin.qq.com",
     "alicdn.com", "tencent.com", "qq.com", "163.com", "weibo.com",
     "sina.com.cn", "xiaomi.com", "huawei.com", "meituan.com",
-    "douyin.com", "toutiao.com", "bytedance.com"
+    "douyin.com", "toutiao.com", "bytedance.com",
+    "meituan.net", "dianping.com", "amap.com", "sankuai.com", "qiandai.com"
 }
 
 

@@ -681,8 +681,12 @@ def filter_domain_set(
     for rm in manual_remove:
         if rm.startswith("*.") or rm.startswith("."):
             result = {d for d in result if not match_pattern(d, [rm])}
+        elif rm.startswith("+."):
+            clean = rm[2:]
+            result = {d for d in result if not match_pattern(d, [f"*.{clean}"])}
         else:
             result.discard(rm)
+            result.discard("+." + rm)
 
     # --- 5. 手动添加 ---
     for add in manual_add:

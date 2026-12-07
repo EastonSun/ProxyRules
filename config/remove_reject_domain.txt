@@ -10,3 +10,35 @@
 # ============================================================
 126.net
 t.co
+
+# 美团 (Meituan) — 数据中枢、设备指纹、APM 监控与移动端网关 (防收银台结账与模块卡死)
+d.meituan.net
+*.d.meituan.net
+catfront.dianping.com
+*.catfront.dianping.com
+analytics.meituan.net
+*.analytics.meituan.net
+dreport.meituan.net
+*.dreport.meituan.net
+report.meituan.com
+*.report.meituan.com
+data-sdk-uuid-log.d.meituan.net
+*.data-sdk-uuid-log.d.meituan.net
+httpdns.meituan.com
+*.httpdns.meituan.com
+httpdnsvip.meituan.com
+*.httpdnsvip.meituan.com
+flowplus.meituan.net
+*.flowplus.meituan.net
+
+# 高德地图 (AMap) — 基站/Wi-Fi网络辅助定位与逆地理编码服务 (防美团单车还车定位失败/严重超时)
+apsrgeo.amap.com
+*.apsrgeo.amap.com
+cgicol.amap.com
+*.cgicol.amap.com
+dualstack-cgicol.amap.com
+*.dualstack-cgicol.amap.com
+dualstack-logs.amap.com
+*.dualstack-logs.amap.com
+logs.amap.com
+*.logs.amap.com
