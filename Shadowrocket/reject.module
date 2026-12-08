@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-07 13:10:39 (北京时间)
-#!rule_count = 44252
+#!update = 2026-12-08 08:01:33 (北京时间)
+#!rule_count = 44254
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -12583,6 +12583,7 @@ DOMAIN-SUFFIX,electronics.sony-latin.com,REJECT
 DOMAIN-SUFFIX,electronics.tradeshow.globalsources.com,REJECT
 DOMAIN-SUFFIX,elespanol.com###homemobileadvertising2,REJECT
 DOMAIN-SUFFIX,elespanol.com###sticky_container,REJECT
+DOMAIN-SUFFIX,elespanol.com##.exco-lazy-slot,REJECT
 DOMAIN-SUFFIX,elgas.actonservice.com,REJECT
 DOMAIN-SUFFIX,elgranonan.com##.tnv-sticky,REJECT
 DOMAIN-SUFFIX,elgreco.openapp.link,REJECT
@@ -42602,6 +42603,7 @@ DOMAIN-SUFFIX,winfuture.de###div-divrecund,REJECT
 DOMAIN-SUFFIX,winfuture.de###g_content_recommendation,REJECT
 DOMAIN-SUFFIX,winfuture.de###ob_mb1,REJECT
 DOMAIN-SUFFIX,winfuture.de##.rutschdiv,REJECT
+DOMAIN-SUFFIX,winfuture.de##.sx-k--anz,REJECT
 DOMAIN-SUFFIX,winfuture.de##.ue-werbung,REJECT
 DOMAIN-SUFFIX,winfuture.de##.wf-wp,REJECT
 DOMAIN-SUFFIX,wired.com##.ad--footer,REJECT
