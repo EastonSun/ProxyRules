@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-08 08:01:33 (北京时间)
-#!rule_count = 44254
+#!update = 2026-12-09 08:01:57 (北京时间)
+#!rule_count = 44256
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -7930,6 +7930,7 @@ DOMAIN-SUFFIX,ballymoregroup.actonservice.com,REJECT
 DOMAIN-SUFFIX,bambee.actonservice.com,REJECT
 DOMAIN-SUFFIX,banana.le.com,REJECT
 DOMAIN-SUFFIX,bancopostapremia.bancoposta.it,REJECT
+DOMAIN-SUFFIX,bandaancha.eu##.admbrclw,REJECT
 DOMAIN-SUFFIX,banglachotikahinii.com##.mt_banner,REJECT
 DOMAIN-SUFFIX,banglatribune.com##.sticky_banner,REJECT
 DOMAIN-SUFFIX,bangumi.org###mobile_ad_area,REJECT
@@ -25650,6 +25651,7 @@ DOMAIN-SUFFIX,nxhqso.nordicnest.se,REJECT
 DOMAIN-SUFFIX,nxnszu.ettoday.net,REJECT
 DOMAIN-SUFFIX,nxovay.fo-online.jp,REJECT
 DOMAIN-SUFFIX,nxwniq.aboutyou.ie,REJECT
+DOMAIN-SUFFIX,nyahentai.*###video_inst_area,REJECT
 DOMAIN-SUFFIX,nyahentai.*##.__isboostoverlay,REJECT
 DOMAIN-SUFFIX,nycp-hlb.dvgtm.akadns.net,REJECT
 DOMAIN-SUFFIX,nycwfz.kigili.com,REJECT
