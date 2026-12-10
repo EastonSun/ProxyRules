@@ -2,7 +2,7 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-09 08:01:57 (北京时间)
+#!update = 2026-12-10 08:02:08 (北京时间)
 #!rule_count = 44256
 
 [Rule]
@@ -26322,6 +26322,7 @@ DOMAIN-SUFFIX,othanasis.openapp.link,REJECT
 DOMAIN-SUFFIX,other.appcpi.net,REJECT
 DOMAIN-SUFFIX,otheve.play.aiseet.atianqi.com,REJECT
 DOMAIN-SUFFIX,othisf.tagomago.pl,REJECT
+DOMAIN-SUFFIX,otidapi.com,REJECT
 DOMAIN-SUFFIX,otisxx.sullyn.com,REJECT
 DOMAIN-SUFFIX,otkhyc.bueromarkt-ag.de,REJECT
 DOMAIN-SUFFIX,otona-life.com##.ad_minh_sp,REJECT
@@ -40848,7 +40849,6 @@ DOMAIN-SUFFIX,tuvevx.agent-sana.com,REJECT
 DOMAIN-SUFFIX,tuwroclaw.com##.aa_box-wide,REJECT
 DOMAIN-SUFFIX,tv-test.esvdigital.com,REJECT
 DOMAIN-SUFFIX,tv.totaljobs.com,REJECT
-DOMAIN-SUFFIX,tv.yahoo.co.jp##.admmon,REJECT
 DOMAIN-SUFFIX,tvapp.hpplay.cn,REJECT
 DOMAIN-SUFFIX,tvblog.it##.engageya-widget,REJECT
 DOMAIN-SUFFIX,tvbox.one##.entry-img-300,REJECT

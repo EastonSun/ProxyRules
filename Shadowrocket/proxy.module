@@ -2,7 +2,7 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-09 08:01:57 (北京时间)
+#!update = 2026-12-10 08:02:08 (北京时间)
 #!rule_count = 28918
 
 [Rule]
@@ -18525,7 +18525,6 @@ DOMAIN-SUFFIX,ntp.se,PROXY
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp,PROXY
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp,PROXY
 DOMAIN-SUFFIX,ntp.tut.ac.jp,PROXY
-DOMAIN-SUFFIX,ntp.ufe.cz,PROXY
 DOMAIN-SUFFIX,ntp0.ring.gr.jp,PROXY
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp,PROXY
 DOMAIN-SUFFIX,ntp1.plala.or.jp,PROXY
@@ -20927,6 +20926,8 @@ DOMAIN-SUFFIX,qwant.com,PROXY
 DOMAIN-SUFFIX,qwant.de,PROXY
 DOMAIN-SUFFIX,qwant.fr,PROXY
 DOMAIN-SUFFIX,qwant.it,PROXY
+DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,qx.net,PROXY
 DOMAIN-SUFFIX,qxbbs.org,PROXY
 DOMAIN-SUFFIX,qysg.cc,PROXY
@@ -24518,7 +24519,6 @@ DOMAIN-SUFFIX,tiltbrush.com,PROXY
 DOMAIN-SUFFIX,timdir.com,PROXY
 DOMAIN-SUFFIX,time-messenger.ru,PROXY
 DOMAIN-SUFFIX,time.com,PROXY
-DOMAIN-SUFFIX,time.nrc.ca,PROXY
 DOMAIN-SUFFIX,timefxapp.com,PROXY
 DOMAIN-SUFFIX,timeinc.net,PROXY
 DOMAIN-SUFFIX,timelinestoryteller.com,PROXY
