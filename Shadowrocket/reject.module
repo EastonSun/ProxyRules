@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-10 08:02:08 (北京时间)
-#!rule_count = 44256
+#!update = 2026-12-11 08:01:50 (北京时间)
+#!rule_count = 44258
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -13840,6 +13840,7 @@ DOMAIN-SUFFIX,fanzha.org.cn,REJECT
 DOMAIN-SUFFIX,faokwl.sklepogrodniczy.pl,REJECT
 DOMAIN-SUFFIX,fapality.com##.had,REJECT
 DOMAIN-SUFFIX,fapcat.com##.spot-underplayer,REJECT
+DOMAIN-SUFFIX,fapgoat.com##.fgb-ticket,REJECT
 DOMAIN-SUFFIX,faps.club##.above_header_section,REJECT
 DOMAIN-SUFFIX,faqtjp.redley.com.br,REJECT
 DOMAIN-SUFFIX,farahatco.actonservice.com,REJECT
@@ -16438,6 +16439,7 @@ DOMAIN-SUFFIX,iko-yo.net##.ad--rectangle,REJECT
 DOMAIN-SUFFIX,iko-yo.net##.ad--rectangle--expand,REJECT
 DOMAIN-SUFFIX,iko-yo.net##.ad--rectangle--list,REJECT
 DOMAIN-SUFFIX,ikvjvw.pharma.mynavi.jp,REJECT
+DOMAIN-SUFFIX,ilan.gov.tr##.banner-top-mobile,REJECT
 DOMAIN-SUFFIX,ilepwo.bonprix.at,REJECT
 DOMAIN-SUFFIX,ilfattoquotidiano.it###adk-interstitial-list,REJECT
 DOMAIN-SUFFIX,ilfmju.right-on.co.jp,REJECT
