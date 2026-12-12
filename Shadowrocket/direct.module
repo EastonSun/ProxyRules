@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-11 08:01:50 (北京时间)
-#!rule_count = 123860
+#!update = 2026-12-12 08:02:04 (北京时间)
+#!rule_count = 123863
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -16433,6 +16433,7 @@ DOMAIN-SUFFIX,bjxyjy.com,DIRECT
 DOMAIN-SUFFIX,bjxzlou.com,DIRECT
 DOMAIN-SUFFIX,bjyah.com,DIRECT
 DOMAIN-SUFFIX,bjyald.com,DIRECT
+DOMAIN-SUFFIX,bjybzjx.com,DIRECT
 DOMAIN-SUFFIX,bjyc.online,DIRECT
 DOMAIN-SUFFIX,bjycwa.com,DIRECT
 DOMAIN-SUFFIX,bjycxh.com,DIRECT
@@ -16701,6 +16702,7 @@ DOMAIN-SUFFIX,bluetime.com,DIRECT
 DOMAIN-SUFFIX,bluetowngroup.com,DIRECT
 DOMAIN-SUFFIX,bluetrum.com,DIRECT
 DOMAIN-SUFFIX,bluewhaleremote.com,DIRECT
+DOMAIN-SUFFIX,blueyeeeee.xyz,DIRECT
 DOMAIN-SUFFIX,bluezz.net,DIRECT
 DOMAIN-SUFFIX,blurdev.com,DIRECT
 DOMAIN-SUFFIX,blw.moe,DIRECT
@@ -86833,6 +86835,7 @@ DOMAIN-SUFFIX,sztaijier.com,DIRECT
 DOMAIN-SUFFIX,sztalent.org,DIRECT
 DOMAIN-SUFFIX,sztanzo.com,DIRECT
 DOMAIN-SUFFIX,sztara.com,DIRECT
+DOMAIN-SUFFIX,sztbkj.com,DIRECT
 DOMAIN-SUFFIX,sztc.com,DIRECT
 DOMAIN-SUFFIX,sztcg.com,DIRECT
 DOMAIN-SUFFIX,sztd123.com,DIRECT
