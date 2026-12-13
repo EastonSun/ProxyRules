@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-12 08:02:04 (北京时间)
-#!rule_count = 28919
+#!update = 2026-12-13 08:01:46 (北京时间)
+#!rule_count = 28920
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -20928,6 +20928,7 @@ DOMAIN-SUFFIX,qwant.de,PROXY
 DOMAIN-SUFFIX,qwant.fr,PROXY
 DOMAIN-SUFFIX,qwant.it,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwen.com,PROXY
 DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,qx.net,PROXY
 DOMAIN-SUFFIX,qxbbs.org,PROXY
