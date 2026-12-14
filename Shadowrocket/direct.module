@@ -2,7 +2,7 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-13 08:01:46 (北京时间)
+#!update = 2026-12-14 08:01:53 (北京时间)
 #!rule_count = 123864
 
 [Rule]
@@ -15126,7 +15126,6 @@ DOMAIN-SUFFIX,betaenv.com,DIRECT
 DOMAIN-SUFFIX,betaflare.com,DIRECT
 DOMAIN-SUFFIX,betahub.tech,DIRECT
 DOMAIN-SUFFIX,betaidc.com,DIRECT
-DOMAIN-SUFFIX,betaints.com,DIRECT
 DOMAIN-SUFFIX,betamao.me,DIRECT
 DOMAIN-SUFFIX,betaquantity.com,DIRECT
 DOMAIN-SUFFIX,betasmart.tech,DIRECT
@@ -88611,6 +88610,7 @@ DOMAIN-SUFFIX,the9.com,DIRECT
 DOMAIN-SUFFIX,theantiagingshow.com,DIRECT
 DOMAIN-SUFFIX,thearenacapital.com,DIRECT
 DOMAIN-SUFFIX,theateliercouture.com,DIRECT
+DOMAIN-SUFFIX,theatomdata.com,DIRECT
 DOMAIN-SUFFIX,thebeastshop.com,DIRECT
 DOMAIN-SUFFIX,thebeijinger.com,DIRECT
 DOMAIN-SUFFIX,thebeijingnews.com,DIRECT
