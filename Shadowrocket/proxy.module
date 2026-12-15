@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-14 08:01:53 (北京时间)
-#!rule_count = 28920
+#!update = 2026-12-15 08:02:01 (北京时间)
+#!rule_count = 28923
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -1425,6 +1425,7 @@ DOMAIN-SUFFIX,alexanderstreet.com,PROXY
 DOMAIN-SUFFIX,alexlur.org,PROXY
 DOMAIN-SUFFIX,alfa.me,PROXY
 DOMAIN-SUFFIX,alfabank.ru,PROXY
+DOMAIN-SUFFIX,alfabank.sale,PROXY
 DOMAIN-SUFFIX,alfabank.st,PROXY
 DOMAIN-SUFFIX,alfadirect.ru,PROXY
 DOMAIN-SUFFIX,alfera.com.hk,PROXY
@@ -23767,6 +23768,7 @@ DOMAIN-SUFFIX,t-msedge.net,PROXY
 DOMAIN-SUFFIX,t-ofp.ru,PROXY
 DOMAIN-SUFFIX,t-pulse.ru,PROXY
 DOMAIN-SUFFIX,t-splines.com,PROXY
+DOMAIN-SUFFIX,t-static-wv.ru,PROXY
 DOMAIN-SUFFIX,t-static.ru,PROXY
 DOMAIN-SUFFIX,t-stekovka.ru,PROXY
 DOMAIN-SUFFIX,t-tech.dev,PROXY
@@ -23909,6 +23911,7 @@ DOMAIN-SUFFIX,taylorandfrancis.com,PROXY
 DOMAIN-SUFFIX,taylorfrancis.com,PROXY
 DOMAIN-SUFFIX,tb-esim.ru,PROXY
 DOMAIN-SUFFIX,tb.pro,PROXY
+DOMAIN-SUFFIX,tb.ru,PROXY
 DOMAIN-SUFFIX,tbank-online.com,PROXY
 DOMAIN-SUFFIX,tbank.ru,PROXY
 DOMAIN-SUFFIX,tbcollege.org,PROXY

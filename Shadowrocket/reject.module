@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-14 08:01:53 (北京时间)
-#!rule_count = 44258
+#!update = 2026-12-15 08:02:01 (北京时间)
+#!rule_count = 44260
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -13320,6 +13320,7 @@ DOMAIN-SUFFIX,eroar.lionsclubs.org,REJECT
 DOMAIN-SUFFIX,erobanach.com##.apad,REJECT
 DOMAIN-SUFFIX,erobanach.com##.shiny-btn1,REJECT
 DOMAIN-SUFFIX,erodaizensyu.com###enhancedtextwidget-14,REJECT
+DOMAIN-SUFFIX,erogamescape.org##.mobile-ad-slot,REJECT
 DOMAIN-SUFFIX,eroido.jp##.adv_dmm,REJECT
 DOMAIN-SUFFIX,eroita.net##.spadv,REJECT
 DOMAIN-SUFFIX,erokan.net##.dfad,REJECT
@@ -24554,6 +24555,7 @@ DOMAIN-SUFFIX,mikelperaia.openapp.link,REJECT
 DOMAIN-SUFFIX,milesplit.com#@#.sticky-ad,REJECT
 DOMAIN-SUFFIX,milffox.com###spon_click_mobile,REJECT
 DOMAIN-SUFFIX,milffox.com##.mobile_top_ads,REJECT
+DOMAIN-SUFFIX,milfnut-com.nproxy.org##.rtsc-sponsored-card,REJECT
 DOMAIN-SUFFIX,milk-key.com##.ams-place,REJECT
 DOMAIN-SUFFIX,milk-key.com##.rectanglebox,REJECT
 DOMAIN-SUFFIX,milk-key.com#@#.header-ads-area,REJECT
