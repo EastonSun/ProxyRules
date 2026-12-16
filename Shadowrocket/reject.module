@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-15 08:02:01 (北京时间)
-#!rule_count = 44260
+#!update = 2026-12-16 08:01:56 (北京时间)
+#!rule_count = 44263
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -14566,6 +14566,8 @@ DOMAIN-SUFFIX,gamewith.jp##.c-rectangle-ad-placeholder,REJECT
 DOMAIN-SUFFIX,gamewith.jp##.c-sp-leaderboard-ad-overlay,REJECT
 DOMAIN-SUFFIX,gamewith.jp##.js-jack-ad,REJECT
 DOMAIN-SUFFIX,gamewith.jp##.overlay-creative-ad,REJECT
+DOMAIN-SUFFIX,gamewith.net##.home-most-popular_ad,REJECT
+DOMAIN-SUFFIX,gamewith.net##.home-tools_ad,REJECT
 DOMAIN-SUFFIX,gaming-city.com##.m-top-banner,REJECT
 DOMAIN-SUFFIX,gaming-city.com##.mobile-footer-ad,REJECT
 DOMAIN-SUFFIX,garvum.julesb.co.uk,REJECT
@@ -27422,6 +27424,7 @@ DOMAIN-SUFFIX,promo.cafexapp.com,REJECT
 DOMAIN-SUFFIX,promo.ewellix.com,REJECT
 DOMAIN-SUFFIX,promo.fiat.com,REJECT
 DOMAIN-SUFFIX,promo.gogo.org.ua,REJECT
+DOMAIN-SUFFIX,promo.psvgamestudio.com,REJECT
 DOMAIN-SUFFIX,promo.reborncabinets.com,REJECT
 DOMAIN-SUFFIX,promo.rmidirect.com,REJECT
 DOMAIN-SUFFIX,promo.roadie.com,REJECT

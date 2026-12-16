@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-15 08:02:01 (北京时间)
-#!rule_count = 123864
+#!update = 2026-12-16 08:01:56 (北京时间)
+#!rule_count = 123869
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -9999,6 +9999,7 @@ DOMAIN-SUFFIX,adyun.com,DIRECT
 DOMAIN-SUFFIX,adzhp.cc,DIRECT
 DOMAIN-SUFFIX,adzhp.net,DIRECT
 DOMAIN-SUFFIX,adzhp.site,DIRECT
+DOMAIN-SUFFIX,adzhp.xyz,DIRECT
 DOMAIN-SUFFIX,adznb.com,DIRECT
 DOMAIN-SUFFIX,adzshd.com,DIRECT
 DOMAIN-SUFFIX,ae-inbr.xin,DIRECT
@@ -25784,6 +25785,7 @@ DOMAIN-SUFFIX,csgjhzzx.com,DIRECT
 DOMAIN-SUFFIX,csgjjt.com,DIRECT
 DOMAIN-SUFFIX,csgkjt.com,DIRECT
 DOMAIN-SUFFIX,csgky.net,DIRECT
+DOMAIN-SUFFIX,csgo2.wiki,DIRECT
 DOMAIN-SUFFIX,csgocn.net,DIRECT
 DOMAIN-SUFFIX,csgongshui.com,DIRECT
 DOMAIN-SUFFIX,csgozbt.com,DIRECT
@@ -29335,7 +29337,6 @@ DOMAIN-SUFFIX,dnsbubu.com,DIRECT
 DOMAIN-SUFFIX,dnscdn004.com,DIRECT
 DOMAIN-SUFFIX,dnsce.com,DIRECT
 DOMAIN-SUFFIX,dnscnc.com,DIRECT
-DOMAIN-SUFFIX,dnscourse.xyz,DIRECT
 DOMAIN-SUFFIX,dnsdaquan.com,DIRECT
 DOMAIN-SUFFIX,dnsddos.com,DIRECT
 DOMAIN-SUFFIX,dnsdizhi.com,DIRECT
@@ -46646,6 +46647,7 @@ DOMAIN-SUFFIX,hopebook.net,DIRECT
 DOMAIN-SUFFIX,hopechart.com,DIRECT
 DOMAIN-SUFFIX,hopecool.com,DIRECT
 DOMAIN-SUFFIX,hopeda.com,DIRECT
+DOMAIN-SUFFIX,hopegoo.com,DIRECT
 DOMAIN-SUFFIX,hopegoocdn.com,DIRECT
 DOMAIN-SUFFIX,hopemedinc.com,DIRECT
 DOMAIN-SUFFIX,hopenoah.com,DIRECT
@@ -47895,7 +47897,6 @@ DOMAIN-SUFFIX,hubeiyanjiusheng.com,DIRECT
 DOMAIN-SUFFIX,hubeiyongtai.com,DIRECT
 DOMAIN-SUFFIX,hubeizhengao.com,DIRECT
 DOMAIN-SUFFIX,hubiao168.com,DIRECT
-DOMAIN-SUFFIX,hubiazhi.com,DIRECT
 DOMAIN-SUFFIX,hubing.online,DIRECT
 DOMAIN-SUFFIX,hubpd.com,DIRECT
 DOMAIN-SUFFIX,hubsound.com,DIRECT
@@ -58636,6 +58637,7 @@ DOMAIN-SUFFIX,kr-tencentclb.work,DIRECT
 DOMAIN-SUFFIX,kr126.com,DIRECT
 DOMAIN-SUFFIX,krahag.com,DIRECT
 DOMAIN-SUFFIX,krd168.com,DIRECT
+DOMAIN-SUFFIX,krene.com,DIRECT
 DOMAIN-SUFFIX,krenzheng.com,DIRECT
 DOMAIN-SUFFIX,kridol.com,DIRECT
 DOMAIN-SUFFIX,krioqxi.com,DIRECT
@@ -73410,6 +73412,7 @@ DOMAIN-SUFFIX,prcfe.com,DIRECT
 DOMAIN-SUFFIX,prcvalve.com,DIRECT
 DOMAIN-SUFFIX,precision-biotech.com,DIRECT
 DOMAIN-SUFFIX,precision-biz.com,DIRECT
+DOMAIN-SUFFIX,prelookvision.com,DIRECT
 DOMAIN-SUFFIX,preludeid.com,DIRECT
 DOMAIN-SUFFIX,premedglobal.com,DIRECT
 DOMAIN-SUFFIX,presenceall.com,DIRECT
@@ -100953,6 +100956,7 @@ DOMAIN-SUFFIX,xn--p5t28ylet56a.com,DIRECT
 DOMAIN-SUFFIX,xn--pss89e6xl72g.com,DIRECT
 DOMAIN-SUFFIX,xn--ptua509t.com,DIRECT
 DOMAIN-SUFFIX,xn--q20av2y36ac54a.com,DIRECT
+DOMAIN-SUFFIX,xn--q2yz96cd1c.com,DIRECT
 DOMAIN-SUFFIX,xn--qzwx3ij21azka.com,DIRECT
 DOMAIN-SUFFIX,xn--r8s65df7admf92a.com,DIRECT
 DOMAIN-SUFFIX,xn--rhqr3ykwbm05aegjqxb.com,DIRECT
@@ -100969,6 +100973,7 @@ DOMAIN-SUFFIX,xn--ruqz9zcojm5sf19a.com,DIRECT
 DOMAIN-SUFFIX,xn--s4t325g.com,DIRECT
 DOMAIN-SUFFIX,xn--ses554g,DIRECT
 DOMAIN-SUFFIX,xn--sosw2ge0bs10aoq0a.com,DIRECT
+DOMAIN-SUFFIX,xn--sss604efuw.cc,DIRECT
 DOMAIN-SUFFIX,xn--sss604efuw.com,DIRECT
 DOMAIN-SUFFIX,xn--swts8irvtrtr.com,DIRECT
 DOMAIN-SUFFIX,xn--tfr181fg2az43a.com,DIRECT
