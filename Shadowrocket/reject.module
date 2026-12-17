@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-16 08:01:56 (北京时间)
-#!rule_count = 44263
+#!update = 2026-12-17 08:02:04 (北京时间)
+#!rule_count = 44265
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -15576,6 +15576,7 @@ DOMAIN-SUFFIX,governmentcloud.avaya.com,REJECT
 DOMAIN-SUFFIX,govirtualoffice.actonservice.com,REJECT
 DOMAIN-SUFFIX,gowestgroup.actonservice.com,REJECT
 DOMAIN-SUFFIX,gowhiteowl.actonservice.com,REJECT
+DOMAIN-SUFFIX,goxfile.net##.ad-preview-slide,REJECT
 DOMAIN-SUFFIX,gozendata.com,REJECT
 DOMAIN-SUFFIX,gozncj.stealthangelsurvival.com,REJECT
 DOMAIN-SUFFIX,gp.oddo-bhf.com,REJECT
@@ -18677,6 +18678,7 @@ DOMAIN-SUFFIX,kdtbpt.brogsitter.de,REJECT
 DOMAIN-SUFFIX,kebpln.darngoodyarn.com,REJECT
 DOMAIN-SUFFIX,keisan.casio.jp###adv_middle,REJECT
 DOMAIN-SUFFIX,kennisdomein.pqr.com,REJECT
+DOMAIN-SUFFIX,kentei.ne.jp###sp_side_pub,REJECT
 DOMAIN-SUFFIX,keoofp.gulfnews.com,REJECT
 DOMAIN-SUFFIX,kep6.destinia.ie,REJECT
 DOMAIN-SUFFIX,kepler.jd.com,REJECT
