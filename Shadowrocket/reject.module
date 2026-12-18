@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-17 08:02:04 (北京时间)
-#!rule_count = 44265
+#!update = 2026-12-18 08:01:40 (北京时间)
+#!rule_count = 44269
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -6300,6 +6300,7 @@ DOMAIN-SUFFIX,api.elliehuxtable.com,REJECT
 DOMAIN-SUFFIX,api.fu.xcultur.com,REJECT
 DOMAIN-SUFFIX,api.fuck.education,REJECT
 DOMAIN-SUFFIX,api.fusepowered.com,REJECT
+DOMAIN-SUFFIX,api.haobird.site,REJECT
 DOMAIN-SUFFIX,api.htp.hubcloud.com.cn,REJECT
 DOMAIN-SUFFIX,api.hzsanjiaomao.com,REJECT
 DOMAIN-SUFFIX,api.installer.xiaomi.com,REJECT
@@ -8322,8 +8323,6 @@ DOMAIN-SUFFIX,bnsmoi.valx.jp,REJECT
 DOMAIN-SUFFIX,bnutnr.landandfarm.com,REJECT
 DOMAIN-SUFFIX,bnvsjg.hometogo.de,REJECT
 DOMAIN-SUFFIX,bnzkua.trussardi.com.br,REJECT
-DOMAIN-SUFFIX,bo3.gg##.c-baaanners-custom,REJECT
-DOMAIN-SUFFIX,bo3.gg##.c-banner-limited-offer,REJECT
 DOMAIN-SUFFIX,bob-a1at.mno.link,REJECT
 DOMAIN-SUFFIX,bob.gitclear.com,REJECT
 DOMAIN-SUFFIX,boba.ettoday.net##.recirculation,REJECT
@@ -9202,6 +9201,7 @@ DOMAIN-SUFFIX,ci.intuit.com,REJECT
 DOMAIN-SUFFIX,ci.quickbooks.com,REJECT
 DOMAIN-SUFFIX,ci42.rgp.com,REJECT
 DOMAIN-SUFFIX,cian.ru###banner-block,REJECT
+DOMAIN-SUFFIX,ciberseguridad.blog##.ad-zone,REJECT
 DOMAIN-SUFFIX,cihac.ubmmexico.com,REJECT
 DOMAIN-SUFFIX,cikvwv.dsdamat.com,REJECT
 DOMAIN-SUFFIX,cikxuh.iciformation.fr,REJECT
@@ -15943,6 +15943,7 @@ DOMAIN-SUFFIX,himindtech.com,REJECT
 DOMAIN-SUFFIX,hindustantimes.com##.bottomfixad,REJECT
 DOMAIN-SUFFIX,hindustantimes.com##.bottomstickyads,REJECT
 DOMAIN-SUFFIX,hindustantimes.com##.firstad,REJECT
+DOMAIN-SUFFIX,hindustantimes.com##.inarticleadcarouselwrapper,REJECT
 DOMAIN-SUFFIX,hindustantimes.com##.m_ads_unit,REJECT
 DOMAIN-SUFFIX,hindustantimes.com##.mwebtopadsticky,REJECT
 DOMAIN-SUFFIX,hines.actonservice.com,REJECT
@@ -19240,6 +19241,7 @@ DOMAIN-SUFFIX,lhzulh.tribeamrapali.com,REJECT
 DOMAIN-SUFFIX,li.rtl2.de,REJECT
 DOMAIN-SUFFIX,li3k4d70ig52.resourceya.com,REJECT
 DOMAIN-SUFFIX,liadm.com,REJECT
+DOMAIN-SUFFIX,libero.it##.video-player-cont,REJECT
 DOMAIN-SUFFIX,libertyhomeequity.actonservice.com,REJECT
 DOMAIN-SUFFIX,library.acspubs.org,REJECT
 DOMAIN-SUFFIX,library.daptiv.com,REJECT
@@ -22992,6 +22994,7 @@ DOMAIN-SUFFIX,met.sewell.com,REJECT
 DOMAIN-SUFFIX,met.vgwort.de,REJECT
 DOMAIN-SUFFIX,met1.hp.com,REJECT
 DOMAIN-SUFFIX,met2.hp.com,REJECT
+DOMAIN-SUFFIX,meta.rtb.hurelax.com,REJECT
 DOMAIN-SUFFIX,metacritic.com##.mobile_nav_ad_space,REJECT
 DOMAIN-SUFFIX,metallic.actonservice.com,REJECT
 DOMAIN-SUFFIX,metamx.com,REJECT
@@ -41272,6 +41275,7 @@ DOMAIN-SUFFIX,us.ricoh-usa.com,REJECT
 DOMAIN-SUFFIX,usage.centsdonations.com,REJECT
 DOMAIN-SUFFIX,usaoptimizedby.increasingly.co,REJECT
 DOMAIN-SUFFIX,usaprogrip.actonservice.com,REJECT
+DOMAIN-SUFFIX,usatoday.com##.gnt_x__c.gnt_xmst,REJECT
 DOMAIN-SUFFIX,usb-vna.coppermountaintech.com,REJECT
 DOMAIN-SUFFIX,usdbbx.mmartan.com.br,REJECT
 DOMAIN-SUFFIX,use.fvr.to,REJECT
