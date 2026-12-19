@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-18 08:01:40 (北京时间)
-#!rule_count = 124109
+#!update = 2026-12-19 08:04:06 (北京时间)
+#!rule_count = 124113
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -37475,6 +37475,7 @@ DOMAIN-SUFFIX,geohey.com,DIRECT
 DOMAIN-SUFFIX,geoidc.com,DIRECT
 DOMAIN-SUFFIX,geolong.com,DIRECT
 DOMAIN-SUFFIX,geometryauto.com,DIRECT
+DOMAIN-SUFFIX,geometryworkshopgames.com,DIRECT
 DOMAIN-SUFFIX,geons.host,DIRECT
 DOMAIN-SUFFIX,geosheen.com,DIRECT
 DOMAIN-SUFFIX,geospatialsmart.com,DIRECT
@@ -76828,6 +76829,7 @@ DOMAIN-SUFFIX,radius-america.com,DIRECT
 DOMAIN-SUFFIX,radleybagssaleuk.org,DIRECT
 DOMAIN-SUFFIX,radnova.com,DIRECT
 DOMAIN-SUFFIX,rafflesmedicalchina.com,DIRECT
+DOMAIN-SUFFIX,ragbear.com,DIRECT
 DOMAIN-SUFFIX,ragdgs.com,DIRECT
 DOMAIN-SUFFIX,rahisystems-cn.com,DIRECT
 DOMAIN-SUFFIX,raidc.com,DIRECT
@@ -95999,6 +96001,7 @@ DOMAIN-SUFFIX,whmvc.net,DIRECT
 DOMAIN-SUFFIX,whmxrj.com,DIRECT
 DOMAIN-SUFFIX,whmylike.cc,DIRECT
 DOMAIN-SUFFIX,whmzkf.com,DIRECT
+DOMAIN-SUFFIX,whmzwltech.com,DIRECT
 DOMAIN-SUFFIX,whnewcando.com,DIRECT
 DOMAIN-SUFFIX,whnfc.com,DIRECT
 DOMAIN-SUFFIX,whnyd.com,DIRECT
@@ -111260,6 +111263,7 @@ DOMAIN-SUFFIX,zp365.com,DIRECT
 DOMAIN-SUFFIX,zp515.com,DIRECT
 DOMAIN-SUFFIX,zparking-tech.com,DIRECT
 DOMAIN-SUFFIX,zpascal.net,DIRECT
+DOMAIN-SUFFIX,zpath.vip,DIRECT
 DOMAIN-SUFFIX,zpb365.com,DIRECT
 DOMAIN-SUFFIX,zpc-cn.com,DIRECT
 DOMAIN-SUFFIX,zpcdi.com,DIRECT

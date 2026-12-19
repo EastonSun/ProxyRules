@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-18 08:01:40 (北京时间)
-#!rule_count = 44269
+#!update = 2026-12-19 08:04:06 (北京时间)
+#!rule_count = 44280
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -6297,6 +6297,7 @@ DOMAIN-SUFFIX,api.cloudmobi.net,REJECT
 DOMAIN-SUFFIX,api.digitalpiloten.org,REJECT
 DOMAIN-SUFFIX,api.e.kuaishou.com,REJECT
 DOMAIN-SUFFIX,api.elliehuxtable.com,REJECT
+DOMAIN-SUFFIX,api.fanzz.tech,REJECT
 DOMAIN-SUFFIX,api.fu.xcultur.com,REJECT
 DOMAIN-SUFFIX,api.fuck.education,REJECT
 DOMAIN-SUFFIX,api.fusepowered.com,REJECT
@@ -8572,6 +8573,7 @@ DOMAIN-SUFFIX,brhimobility.eccocar.com,REJECT
 DOMAIN-SUFFIX,brhwsg.makingnew.co.kr,REJECT
 DOMAIN-SUFFIX,brice-test.nawar.io,REJECT
 DOMAIN-SUFFIX,brickworks.viessmann.sg,REJECT
+DOMAIN-SUFFIX,bridge.beteen.tech,REJECT
 DOMAIN-SUFFIX,briefing.actonservice.com,REJECT
 DOMAIN-SUFFIX,bringg.actonservice.com,REJECT
 DOMAIN-SUFFIX,bringmethehats.com,REJECT
@@ -15612,6 +15614,7 @@ DOMAIN-SUFFIX,graylog.prod.cams.run,REJECT
 DOMAIN-SUFFIX,grc.openapp.link,REJECT
 DOMAIN-SUFFIX,grc2.secureforms.mcafee.com,REJECT
 DOMAIN-SUFFIX,greatandhra.com##.mob-ad,REJECT
+DOMAIN-SUFFIX,greatandhra.com##.mob-slot,REJECT
 DOMAIN-SUFFIX,green-griffin-860.appspot.com,REJECT
 DOMAIN-SUFFIX,greenbeacon.actonservice.com,REJECT
 DOMAIN-SUFFIX,greencharge.actonservice.com,REJECT
@@ -21110,6 +21113,7 @@ DOMAIN-SUFFIX,manage.com,REJECT
 DOMAIN-SUFFIX,managedaccounts.nvenergy.com,REJECT
 DOMAIN-SUFFIX,managedaccounts.pacificpower.net,REJECT
 DOMAIN-SUFFIX,managedaccounts.rockymountainpower.net,REJECT
+DOMAIN-SUFFIX,manartrol.online,REJECT
 DOMAIN-SUFFIX,manba.co.jp##.manba-advertisements-partial,REJECT
 DOMAIN-SUFFIX,mandant.net.anwalt.de,REJECT
 DOMAIN-SUFFIX,mandrillapp.zola.com,REJECT
@@ -25643,10 +25647,12 @@ DOMAIN-SUFFIX,nurture.mylivingvoice.com,REJECT
 DOMAIN-SUFFIX,nutraceuticalsworld.com###inscroll-banner,REJECT
 DOMAIN-SUFFIX,nuvi.actonservice.com,REJECT
 DOMAIN-SUFFIX,nuyibu.pieper.de,REJECT
+DOMAIN-SUFFIX,nuyila-nvp.maraz.tech,REJECT
 DOMAIN-SUFFIX,nuyujp.barstoolsports.com,REJECT
 DOMAIN-SUFFIX,nv.inhaabit.com,REJECT
 DOMAIN-SUFFIX,nv.ua##.mobile-top-branding,REJECT
 DOMAIN-SUFFIX,nvpdaa.brightcellars.com,REJECT
+DOMAIN-SUFFIX,nvskydaro.run,REJECT
 DOMAIN-SUFFIX,nvumcv.standoil.kr,REJECT
 DOMAIN-SUFFIX,nvxlag.liligo.fr,REJECT
 DOMAIN-SUFFIX,nwajdf.zakzak.co.jp,REJECT
@@ -26137,6 +26143,7 @@ DOMAIN-SUFFIX,onlyporn.tube###i-header,REJECT
 DOMAIN-SUFFIX,onmanorama.com##.promotionblocks,REJECT
 DOMAIN-SUFFIX,onmlkjiion.carte-gr.total.fr,REJECT
 DOMAIN-SUFFIX,onoztg.ultimate-guitar.com,REJECT
+DOMAIN-SUFFIX,ontontors.com,REJECT
 DOMAIN-SUFFIX,ontxgr.hofer-reisen.at,REJECT
 DOMAIN-SUFFIX,oo.ooshop.com,REJECT
 DOMAIN-SUFFIX,oocrzh.byojet.com,REJECT
@@ -26644,6 +26651,7 @@ DOMAIN-SUFFIX,paster-cmp.hismarttv.com,REJECT
 DOMAIN-SUFFIX,patientpay.actonservice.com,REJECT
 DOMAIN-SUFFIX,patrikios.openapp.link,REJECT
 DOMAIN-SUFFIX,paupud.meillandrichardier.com,REJECT
+DOMAIN-SUFFIX,pavirobe.run,REJECT
 DOMAIN-SUFFIX,pavoshare.com,REJECT
 DOMAIN-SUFFIX,pawsplus.actonservice.com,REJECT
 DOMAIN-SUFFIX,pay.sboot.cn,REJECT
@@ -28180,6 +28188,7 @@ DOMAIN-SUFFIX,res.paruvendu.fr,REJECT
 DOMAIN-SUFFIX,res.programme-television.org,REJECT
 DOMAIN-SUFFIX,res.public.fr,REJECT
 DOMAIN-SUFFIX,res.rbl.ms,REJECT
+DOMAIN-SUFFIX,res.xmoky.tech,REJECT
 DOMAIN-SUFFIX,res1.hubcloud.com.cn,REJECT
 DOMAIN-SUFFIX,res2.hubcloud.com.cn,REJECT
 DOMAIN-SUFFIX,res3.hubcloud.com.cn,REJECT
@@ -33739,6 +33748,7 @@ DOMAIN-SUFFIX,so8.hyatt.com,REJECT
 DOMAIN-SUFFIX,soahu1wnmt6l.www.replai.io,REJECT
 DOMAIN-SUFFIX,soapfighters.com,REJECT
 DOMAIN-SUFFIX,sobaka.ru##.b-sync-banner,REJECT
+DOMAIN-SUFFIX,sober.hely.tech,REJECT
 DOMAIN-SUFFIX,soccajoeys.actonservice.com,REJECT
 DOMAIN-SUFFIX,soccer.yahoo.co.jp##.sc-modad,REJECT
 DOMAIN-SUFFIX,socdm.com,REJECT
@@ -36117,6 +36127,7 @@ DOMAIN-SUFFIX,stream.spongead.com,REJECT
 DOMAIN-SUFFIX,streams.cablecar.sph.com.sg,REJECT
 DOMAIN-SUFFIX,streamstats.prd.dlive.tv,REJECT
 DOMAIN-SUFFIX,strikenurse.usnursing.com,REJECT
+DOMAIN-SUFFIX,stroyobzor.ua##.bnr-section,REJECT
 DOMAIN-SUFFIX,sts.authramp.com,REJECT
 DOMAIN-SUFFIX,sts.eccmp.com,REJECT
 DOMAIN-SUFFIX,sts.eliasjarzombek.com,REJECT

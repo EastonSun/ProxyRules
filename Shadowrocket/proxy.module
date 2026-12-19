@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-18 08:01:40 (北京时间)
-#!rule_count = 28979
+#!update = 2026-12-19 08:04:06 (北京时间)
+#!rule_count = 28980
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -14043,6 +14043,7 @@ DOMAIN-SUFFIX,itmedia.co.jp,PROXY
 DOMAIN-SUFFIX,itnel.com,PROXY
 DOMAIN-SUFFIX,itools.info,PROXY
 DOMAIN-SUFFIX,itripto.com,PROXY
+DOMAIN-SUFFIX,itsacg.com,PROXY
 DOMAIN-SUFFIX,itsaol.com,PROXY
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com,PROXY
 DOMAIN-SUFFIX,itsfuck.com,PROXY
