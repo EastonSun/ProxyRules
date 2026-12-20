@@ -23,3 +23,6 @@ Thumbs.db
 
 # 临时文件
 /tmp/
+
+# AI 助手本地规则
+GEMINI.md
