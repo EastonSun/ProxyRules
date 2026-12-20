@@ -249,9 +249,9 @@ class FormatParser:
             - '+.example.com'
         """
         result = set()
-        prefixes = ["DOMAIN-SUFFIX,", "DOMAIN,", "DOMAIN-KEYWORD,",
-                     "IP-CIDR,", "IP-CIDR6,", "PROCESS-NAME,",
-                     "+.", ".", "GEOSITE,", "GEOIP,"]
+        prefixes = ["DOMAIN-SUFFIX,", "DOMAIN,",
+                     "IP-CIDR,", "IP-CIDR6,",
+                     "+.", "."]
         in_payload = False
         for line in text.splitlines():
             stripped = line.strip()
@@ -301,8 +301,8 @@ class FormatParser:
           IP-CIDR,1.0.1.0/24,no-resolve
         """
         result = set()
-        prefixes = ["DOMAIN-SUFFIX,", "DOMAIN,", "DOMAIN-KEYWORD,",
-                     "IP-CIDR,", "IP-CIDR6,", "HOST-SUFFIX,", "HOST-KEYWORD,"]
+        prefixes = ["DOMAIN-SUFFIX,", "DOMAIN,",
+                     "IP-CIDR,", "IP-CIDR6,", "HOST-SUFFIX,"]
         for line in text.splitlines():
             if cls._is_comment(line, ["#", "//", "!", ";"]):
                 continue
@@ -334,13 +334,8 @@ class FormatParser:
 
     @classmethod
     def parse_adguard_list(cls, text: str) -> set:
-        """解析 AdGuard 格式 (||domain^)"""
+        """解析 AdGuard DNS/拦截格式 (仅提取纯域名规则，过滤 CSS 元素隐藏/路径/通配/修饰符规则)"""
         result = set()
-        # 去除修饰符
-        modifiers = ["$important", "$badfilter", "$all", "$document",
-                     "$popup", "$third-party", "$script", "$image",
-                     "$stylesheet", "$object", "$xmlhttprequest",
-                     "$subdocument", "$ping", "$websocket", "$webrtc"]
         for line in text.splitlines():
             if cls._is_comment(line, ["#", "!"]):
                 continue
@@ -351,29 +346,40 @@ class FormatParser:
             # 忽略带有限定/高级修饰符的规则 (防止降级误杀)
             if "$" in stripped:
                 continue
+            # 忽略浏览器 CSS 元素隐藏/扩展语法规则 (##, #@#, #?#, #$#, #%#)
+            if "#" in stripped:
+                continue
+            # 忽略正则规则 (/regex/)、通配规则 (*) 与路径规则 (包含 /)
+            if "/" in stripped or "*" in stripped or "~" in stripped:
+                continue
+
             # 格式: ||example.com^
-            # 格式: 0.0.0.0 example.com
-            # 格式: 127.0.0.1 example.com
-            # 格式: example.com
-            # 去除开头的 ||
             if stripped.startswith("||"):
                 stripped = stripped[2:]
-            # 去除 ^ 及之后
-            if "^" in stripped:
-                stripped = stripped.split("^")[0]
-            # 去除 IP 前缀
-            if stripped.startswith("0.0.0.0 "):
+                if "^" in stripped:
+                    domain, rest = stripped.split("^", 1)
+                    # ^ 后面若还有路径或额外内容，跳过以防整站误杀
+                    if rest.strip():
+                        continue
+                    stripped = domain
+            # 格式: 0.0.0.0 example.com / 127.0.0.1 example.com
+            elif stripped.startswith("0.0.0.0 "):
                 stripped = stripped[8:]
             elif stripped.startswith("127.0.0.1 "):
                 stripped = stripped[10:]
-            # 去除修饰符
-            for mod in modifiers:
-                if mod in stripped:
-                    stripped = stripped.split(mod)[0]
-            # 验证是否为有效域名
-            stripped = stripped.strip()
-            if "." in stripped and not stripped.startswith("/"):
-                result.add(stripped.lower())
+            else:
+                # 裸域名形式，若含 ^ 则仅取 ^ 之前且不允许尾部残余
+                if "^" in stripped:
+                    domain, rest = stripped.split("^", 1)
+                    if rest.strip():
+                        continue
+                    stripped = domain
+
+            stripped = stripped.strip().lower()
+            if "." in stripped and not stripped.startswith(".") and not stripped.endswith("."):
+                # 排除含端口或其他非法字符的条目
+                if not any(c in stripped for c in (" ", ":", "@", "!", "?", "=", "|", "^")):
+                    result.add(stripped)
         return result
 
     @classmethod
@@ -497,6 +503,10 @@ class FormatParser:
                 if p.startswith("@"):
                     attrs.add(p[1:])  # e.g. "cn", "!cn", "ads"
 
+            # --- 丢弃 @ads 广告域名 (不应出现在直连列表中) ---
+            if "ads" in attrs:
+                continue
+
             # --- 应用属性过滤 (include 级别的过滤) ---
             if _attr_filter is not None:
                 if _attr_filter.startswith("-"):
@@ -588,20 +598,20 @@ def match_any_pattern(domain: str, patterns: list) -> bool:
 def clean_domain_set(items: set) -> set:
     """
     清理域名集合中的无效条目：
-    - 排除 */ 开头（上游标记为"仅路径"的条目）
-    - 排除 - 开头（部分上游的特殊标记，如 -tracker.xxx）
+    - 仅允许符合 RFC 规范的域名标签字符 ([a-z0-9-])，彻底拦截 CSS/路径/通配等脏规则
     - 排除纯 IP/CIDR
-    - 排除含非法字符的行
-    - 排除无有效 TLD 的条目（单标签、纯数字+IDN后缀等解析残片）
+    - 排除无有效 TLD 的条目（非通配符单标签、纯数字+IDN后缀等解析残片）
     - 输出统一使用 Mihomo +. 通配符格式
     """
     import re as _re
     cleaned = set()
     ip_re = _re.compile(r'^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}(?:/\d{1,2})?$')
-    # 提取通配符域名的 body 部分
     wildcard_body_re = _re.compile(r'^(?:\*|\+)\.(.+)$')
+    valid_domain_re = _re.compile(
+        r'^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*$'
+    )
     for item in items:
-        item = item.strip()
+        item = item.strip().lower()
         if not item:
             continue
         # 去掉 *. 或 +. 前缀，统一转为裸域名后再加 +. 前缀
@@ -615,24 +625,12 @@ def clean_domain_set(items: set) -> set:
                     continue
                 is_wildcard = True
             else:
-                body = item
-        # 排除以 . 开头 (如 .engage.3m.) 或单点开头的残缺条目
-        if body.startswith('.'):
-            continue
-        # 排除以 . 结尾的残缺条目 (如 analytics-cdn.)
-        if body.endswith('.'):
-            continue
-        # 排除 */ — 标记为仅路径匹配
-        if body.startswith('*/'):
-            continue
-        # 排除 - 开头（如 -tracker.xxx）
-        if body.startswith('-'):
-            continue
+                continue
         # 排除纯 IP/CIDR
         if ip_re.match(body):
             continue
-        # 排除明显不是域名的内容（含空格/括号/斜杠/问号等）
-        if any(c in body for c in (' ', ',', '(', ')', '{', '}', '[', ']', '<', '>', ';', '"', "'", '/', '?', '=', '%')):
+        # 严格 RFC 域名白名单校验（同时排除空格、#、*、/、前后点号、连字符开头等所有非法字符）
+        if not valid_domain_re.match(body):
             continue
         # --- 域名结构校验 ---
         # 1. 非通配符条目须至少有一个点号（至少两段标签）
@@ -645,11 +643,10 @@ def clean_domain_set(items: set) -> set:
         tld = parts[-1]
         if tld.startswith('xn--'):
             second = parts[-2] if len(parts) >= 2 else ''
-            # 纯数字标签不属于合法注册域名
             if second.isdigit():
                 continue
         # 统一输出 +. 前缀格式 (Mihomo DOMAIN-SUFFIX 等价)
-        cleaned.add('+.' + body.lower())
+        cleaned.add('+.' + body)
     return cleaned
 
 
@@ -811,6 +808,63 @@ def deduplicate_subdomains(domains: set) -> set:
 
     kept_bodies = all_bodies - redundant_bodies
     return {body_map[b] for b in kept_bodies}
+
+
+def resolve_cross_category_conflicts(final_buckets: dict) -> dict:
+    """
+    跨分类排他冲突检测与去重：
+    1. no_cn_domain 排除 reject_domain（父域后缀排除）
+    2. direct_domain 排除 reject_domain 与 private_domain（父域后缀排除）
+    3. direct_domain 排除 no_cn_domain（仅精确域名排除，避免泛代理根域如 +.apple.com /
+       +.microsoft.com 清空 direct_domain 中的大厂 @cn 国内 CDN 子域）
+    """
+    rejects = final_buckets.get("reject_domain", set())
+    proxies = final_buckets.get("no_cn_domain", set())
+    privates = final_buckets.get("private_domain", set())
+
+    def _strip_prefix(pat: str) -> str:
+        return pat[2:] if pat.startswith("+.") else pat
+
+    def _is_suffix_matched(body: str, exclude_bodies: set) -> bool:
+        parts = body.split(".")
+        for j in range(len(parts)):
+            if ".".join(parts[j:]) in exclude_bodies:
+                return True
+        return False
+
+    # 1. 代理排除拦截 (PROXY 排除 REJECT)
+    if proxies and rejects:
+        before_proxies = len(proxies)
+        reject_bodies = {_strip_prefix(pat) for pat in rejects}
+        filtered_proxies = {
+            d for d in proxies if not _is_suffix_matched(_strip_prefix(d), reject_bodies)
+        }
+        final_buckets["no_cn_domain"] = filtered_proxies
+        proxies = filtered_proxies
+        if len(filtered_proxies) != before_proxies:
+            print(f"  * 代理分流 (no_cn_domain) 压缩: {before_proxies} → {len(filtered_proxies)} (移除了已被拦截的 {before_proxies - len(filtered_proxies)} 个冲突域名)")
+
+    # 2. 直连排除拦截/局域网（父域后缀排除）+ 排除代理（仅精确域名排除，保护大厂 @cn 子域）
+    directs = final_buckets.get("direct_domain", set())
+    if directs:
+        before_directs = len(directs)
+        suffix_exclude_bodies = {_strip_prefix(pat) for pat in (rejects | privates)}
+        exact_proxy_bodies = {_strip_prefix(pat) for pat in proxies}
+
+        filtered_directs = set()
+        for d in directs:
+            body = _strip_prefix(d)
+            if _is_suffix_matched(body, suffix_exclude_bodies):
+                continue
+            if body in exact_proxy_bodies:
+                continue
+            filtered_directs.add(d)
+
+        final_buckets["direct_domain"] = filtered_directs
+        if len(filtered_directs) != before_directs:
+            print(f"  * 直连分流 (direct_domain) 冲突清理: {before_directs} → {len(filtered_directs)} (移除了在拦截/局域网/精确代理中冲突的 {before_directs - len(filtered_directs)} 个域名)")
+
+    return final_buckets
 
 
 def sort_cidr_key(cidr_str: str):
@@ -985,6 +1039,15 @@ def main():
 
     print(f"\n  抓取结果: 成功 {success_count}, 失败 {fail_count}")
 
+    # 抓取失败熔断保护：防止上游异常时产出空/残缺规则覆盖线上 release
+    max_fail_ratio = float(global_cfg.get("max_fail_ratio", 0.2))
+    if fetch_tasks and (success_count == 0 or (fail_count / len(fetch_tasks)) > max_fail_ratio):
+        print(
+            f"[ERROR] 抓取失败率过高 ({fail_count}/{len(fetch_tasks)} > {max_fail_ratio:.0%})，"
+            "触发熔断保护，中止后续构建！"
+        )
+        return 1
+
     # ---- 注入内置规则 ----
     print("\n[4/6] 注入内置规则...")
     for cat_name in CATEGORIES:
@@ -1004,74 +1067,33 @@ def main():
         cat_cfg = cat_configs.get(cat_name, {})
         ma = manual.get(cat_name, {"add": [], "remove": []})
 
-        if cat_name in ("direct_ip", "private_ip", "reject_ip"):
+        if cat_name == "private_ip":
+            # 只保留私有/保留 IP
+            filtered = {c for c in raw_set if is_private_ip(c)}
+            for rm in ma["remove"]:
+                filtered.discard(rm)
+            filtered |= set(ma["add"])
+        elif cat_name in ("direct_ip", "reject_ip"):
             # IP 类型分类
             exclude_private = cat_cfg.get("exclude_private_ranges", False)
             filtered = filter_ip_set(raw_set, exclude_private, ma["add"], ma["remove"])
-        elif cat_name == "private_ip":
-            # 只保留私有 IP
-            filtered = {c for c in raw_set if is_private_ip(c)}
-            filtered |= set(ma["add"])
-            for rm in ma["remove"]:
-                filtered.discard(rm)
         else:
-            # 域名类型分类
-            filtered = filter_domain_set(raw_set, cat_cfg, global_excl, ma["add"], ma["remove"])
-            # 后清洗：移除无效/脏域名
+            # 域名类型分类：先应用过滤与清洗，manual_add 延迟至跨分类排他之后注入以保证最高优先级
+            filtered = filter_domain_set(raw_set, cat_cfg, global_excl, [], ma["remove"])
             filtered = clean_domain_set(filtered)
 
         final_buckets[cat_name] = filtered
 
     # ---- 跨分类排他冲突检测与去重 ----
     print("\n[5.5/6] 跨分类排他冲突检测与去重...")
-    rejects = final_buckets.get("reject_domain", set())
-    proxies = final_buckets.get("no_cn_domain", set())
-    privates = final_buckets.get("private_domain", set())
+    final_buckets = resolve_cross_category_conflicts(final_buckets)
 
-    # 1. 代理排除拦截 (PROXY 排除 REJECT)
-    if proxies and rejects:
-        before_proxies = len(proxies)
-        exclude_bodies = {pat[2:] if pat.startswith("+.") else pat for pat in rejects}
-        filtered_proxies = set()
-        for d in proxies:
-            body = d[2:] if d.startswith("+.") else d
-            parts = body.split(".")
-            is_excluded = False
-            for j in range(len(parts)):
-                parent = ".".join(parts[j:])
-                if parent in exclude_bodies:
-                    is_excluded = True
-                    break
-            if not is_excluded:
-                filtered_proxies.add(d)
-        final_buckets["no_cn_domain"] = filtered_proxies
-        if len(filtered_proxies) != before_proxies:
-            print(f"  * 代理分流 (no_cn_domain) 压缩: {before_proxies} → {len(filtered_proxies)} (移除了已被拦截的 {before_proxies - len(filtered_proxies)} 个冲突域名)")
-
-    # 2. 直连排除拦截/代理/局域网 (DIRECT 排除 REJECT, PROXY, PRIVATE)
-    directs = final_buckets.get("direct_domain", set())
-    if directs:
-        before_directs = len(directs)
-        exclude_bodies = set()
-        for pat in (rejects | proxies | privates):
-            body = pat[2:] if pat.startswith("+.") else pat
-            exclude_bodies.add(body)
-            
-        filtered_directs = set()
-        for d in directs:
-            body = d[2:] if d.startswith("+.") else d
-            parts = body.split(".")
-            is_excluded = False
-            for j in range(len(parts)):
-                parent = ".".join(parts[j:])
-                if parent in exclude_bodies:
-                    is_excluded = True
-                    break
-            if not is_excluded:
-                filtered_directs.add(d)
-        final_buckets["direct_domain"] = filtered_directs
-        if len(filtered_directs) != before_directs:
-            print(f"  * 直连分流 (direct_domain) 极限压缩: {before_directs} → {len(filtered_directs)} (移除了在拦截/代理/局域网中已覆盖的 {before_directs - len(filtered_directs)} 个冲突域名)")
+    # ---- 注入手动添加的域名规则（最高优先级，不受跨分类排他覆盖）----
+    for cat_name in ("direct_domain", "private_domain", "reject_domain", "no_cn_domain"):
+        ma_add = manual.get(cat_name, {}).get("add", [])
+        if ma_add:
+            cleaned_add = clean_domain_set(set(ma_add))
+            final_buckets[cat_name] |= cleaned_add
 
     # ---- 生成报告 ----
     source_list = ", ".join(

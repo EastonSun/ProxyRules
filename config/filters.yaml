@@ -55,9 +55,7 @@ categories:
     extract_prefixes:
       - "DOMAIN-SUFFIX,"
       - "DOMAIN,"
-      - "DOMAIN-KEYWORD,"
       - "host-suffix,"
-      - "host-keyword,"
       - "host-wildcard,"
       - "."
       - "+."
@@ -67,23 +65,10 @@ categories:
   # ==========================================================
   direct_ip:
     description: 中国大陆公网 IPv4/IPv6 CIDR
-    # --- 排除模式 (非大陆 IP 或不应出现在直连列表中的 IP) ---
-    exclude_keywords:
-      - "Telegram"
-      - "Facebook"
-      - "Twitter"
-      - "Google"
-      - "Cloudflare"      # Cloudflare 非大陆节点
-      - "AWS"
-      - "Azure"
-      - "Linode"
-      - "DigitalOcean"
-      - "Vultr"
     # --- 保留前缀 ---
     extract_prefixes:
       - "IP-CIDR,"
       - "IP-CIDR6,"
-      - "IP-ASN,"
     # --- 必须排除的保留地址段 (这些归 private_ip) ---
     exclude_private_ranges: true
 
@@ -155,9 +140,7 @@ categories:
     extract_prefixes:
       - "DOMAIN-SUFFIX,"
       - "DOMAIN,"
-      - "DOMAIN-KEYWORD,"
       - "host-suffix,"
-      - "host-keyword,"
       - "."
       - "+."
     # AdGuard 格式
@@ -188,9 +171,7 @@ categories:
     extract_prefixes:
       - "DOMAIN-SUFFIX,"
       - "DOMAIN,"
-      - "DOMAIN-KEYWORD,"
       - "host-suffix,"
-      - "host-keyword,"
       - "."
       - "+."
 
@@ -214,60 +195,6 @@ global_exclude:
     - ".mil"
     - ".army"
     - ".navy"
-
-
-# ============================================================
-# 格式解析器配置
-# ============================================================
-# 定义每种 format 如何解析出纯域名或 IP-CIDR
-# regex 中的 named group "rule" 即为提取目标
-# ============================================================
-format_parsers:
-
-  domain-list:
-    description: 一行一个域名，可带前缀
-    # 提取逻辑: 按 extract_prefixes 匹配，去掉前缀/后缀空格
-    # 暂不需要额外正则，由 category.extract_prefixes 处理
-    comment_chars: ["#", "//", "!", ";"]
-    strip_prefixes: true
-
-  ip-cidr:
-    description: IP-CIDR 格式
-    comment_chars: ["#", "//", "!", ";"]
-    # 匹配: IP-CIDR,1.0.1.0/24 或裸 1.0.1.0/24
-    regex: '(?:IP-CIDR6?,)?(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}(?:\/\d{1,2})?)'
-
-  clash-rule-set:
-    description: Clash YAML rule-provider 格式
-    # 从 payload: 列表中提取
-    #   payload:
-    #     - 'DOMAIN-SUFFIX,example.com'
-    #     - 'example.com'
-    comment_chars: ["#"]
-
-  surge-list:
-    description: Surge 规则格式 (DOMAIN-SUFFIX,xxx,POLICY)
-    comment_chars: ["#", "//", "!", ";"]
-    # 第1列: 规则类型; 第2列: 域名/IP; 第3列: 策略
-    csv_delimiter: ","
-
-  adguard-list:
-    description: AdGuard Home 格式 (||domain^)
-    comment_chars: ["#", "!"]
-    # 匹配: ||example.com^ 或 0.0.0.0 example.com
-    regex: '(?:\|\|)?([a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}'
-    strip_modifiers: true
-
-  hosts-list:
-    description: hosts 文件格式 (0.0.0.0 domain 或 127.0.0.1 domain)
-    comment_chars: ["#"]
-    # 逐行分割，提取第2列（域名），跳过注释和空行
-
-  dnsmasq-conf:
-    description: dnsmasq 配置格式 (server=/domain/114.114.114.114)
-    comment_chars: ["#"]
-    # 匹配: server=/example.com/114.114.114.114
-    regex: 'server=\/([a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}\/'
 
 
 # ============================================================

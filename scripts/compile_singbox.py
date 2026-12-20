@@ -43,7 +43,8 @@ TEMP_DIR   = CACHE_DIR / "singbox_json"
 
 # Sing-box release URL
 SINGBOX_REPO = "https://github.com/SagerNet/sing-box/releases"
-SINGBOX_VERSION = "1.10.1"
+SINGBOX_LATEST_API = "https://api.github.com/repos/SagerNet/sing-box/releases/latest"
+SINGBOX_FALLBACK_VERSION = "1.11.4"
 
 # 架构 → sing-box release asset 后缀
 ARCH_MAP = {
@@ -79,11 +80,38 @@ def detect_platform() -> tuple:
     return sys_name, arch
 
 
+def _github_headers() -> dict:
+    """构造 GitHub API 请求头（若配置了 GITHUB_TOKEN 则自动携带防限流）"""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "ProxyRules-Compiler/1.0",
+    }
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
+
+
+def get_latest_singbox_version() -> str:
+    """动态获取 Sing-box 最新稳定 Release 版本号，失败时回退至默认版本"""
+    try:
+        resp = requests.get(SINGBOX_LATEST_API, headers=_github_headers(), timeout=15)
+        resp.raise_for_status()
+        tag = resp.json().get("tag_name", "").strip()
+        if tag:
+            version = tag.lstrip("v")
+            print(f"  检测到 Sing-box 最新稳定版: v{version}")
+            return version
+    except Exception as e:
+        print(f"  [WARN] 获取 Sing-box 最新版本失败，回退至 v{SINGBOX_FALLBACK_VERSION}: {e}")
+    return SINGBOX_FALLBACK_VERSION
+
+
 def get_singbox_path() -> Optional[Path]:
     """
     获取 Sing-box 二进制路径
     1. 检查系统 PATH 中的 sing-box
-    2. 检查缓存目录
+    2. 动态获取最新稳定 Release 版本号并检查缓存目录
     3. 下载并解压到缓存目录
     """
     # 1. PATH 中查找
@@ -94,9 +122,10 @@ def get_singbox_path() -> Optional[Path]:
             print(f"  使用系统 sing-box: {path}")
             return path
 
-    # 2. 缓存目录
+    # 2. 获取最新稳定版并检查缓存目录
+    version = get_latest_singbox_version()
     sys_name, arch = detect_platform()
-    cache_key = f"{sys_name}-{arch}-{SINGBOX_VERSION}"
+    cache_key = f"{sys_name}-{arch}-{version}"
     cached_bin = CACHE_DIR / f"sing-box-{cache_key}"
 
     if cached_bin.exists():
@@ -104,10 +133,10 @@ def get_singbox_path() -> Optional[Path]:
         return cached_bin
 
     # 3. 下载
-    return download_singbox(sys_name, arch, cached_bin)
+    return download_singbox(sys_name, arch, cached_bin, version)
 
 
-def download_singbox(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
+def download_singbox(sys_name: str, arch: str, dest: Path, version: str) -> Optional[Path]:
     """下载并解压 Sing-box 二进制到缓存目录"""
     key = (sys_name, arch)
     if key not in ARCH_MAP:
@@ -115,10 +144,10 @@ def download_singbox(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
         print(f"  支持的平台: {list(ARCH_MAP.keys())}")
         return None
 
-    asset_pattern = ARCH_MAP[key].format(version=SINGBOX_VERSION)
-    download_url = f"{SINGBOX_REPO}/download/v{SINGBOX_VERSION}/{asset_pattern}"
+    asset_pattern = ARCH_MAP[key].format(version=version)
+    download_url = f"{SINGBOX_REPO}/download/v{version}/{asset_pattern}"
 
-    print(f"  下载 sing-box {SINGBOX_VERSION}: {download_url}")
+    print(f"  下载 sing-box v{version}: {download_url}")
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     tar_path = CACHE_DIR / asset_pattern
@@ -212,7 +241,7 @@ def convert_txt_to_singbox_json(input_path: Path, rule_type: str, output_json_pa
         rules_block["ip_cidr"] = ip_cidrs
 
     payload = {
-        "version": 1,
+        "version": 2,
         "rules": [
             rules_block
         ]

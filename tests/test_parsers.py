@@ -76,21 +76,51 @@ class TestFormatParser(unittest.TestCase):
         self.assertEqual(len(res), 3)
 
     def test_parse_adguard_list(self):
-        """测试 AdGuard 规则格式（验证带 $ 修饰符的限定规则被安全跳过以防误杀）"""
+        """测试 AdGuard 规则格式（过滤修饰符、CSS 元素隐藏、路径、通配符以防脏数据与误杀）"""
         text = """
         ! AdGuard rules
         ||ads.example.com^
         ||tracker.org^$important,third-party
+        ||example.com/ads/banner.js^
+        ||*.wildcard.com^
+        01tube.com##.__inst-container
+        1000mg.jp###custom_html-5
+        example.org#@#.ad-box
+        ~ignored.com##.ad
+        @@||whitelist.com^
         0.0.0.0 badsite.cn
         127.0.0.1 popup.net
         """
         res = self.parser.parse_adguard_list(text)
         self.assertIn("ads.example.com", res)
-        # 带 $ 修饰符的规则按策略应被丢弃防误杀
-        self.assertNotIn("tracker.org", res)
         self.assertIn("badsite.cn", res)
         self.assertIn("popup.net", res)
+        # 修饰符、CSS、路径、通配、白名单均应被过滤
+        self.assertNotIn("tracker.org", res)
+        self.assertNotIn("example.com", res)
+        self.assertNotIn("01tube.com##.__inst-container", res)
+        self.assertNotIn("whitelist.com", res)
         self.assertEqual(len(res), 3)
+
+    def test_parse_v2fly_dsl_drops_ads(self):
+        """测试 v2fly DSL 解析时自动丢弃 @ads 广告域名"""
+        text = """
+        # v2fly sample
+        example.cn
+        full:api.example.com
+        ad.example.com @ads
+        tracker.example.com @cn @ads
+        keyword:badword
+        regexp:^ad\\..*
+        """
+        res = self.parser._parse_v2fly_dsl_text(
+            text, "https://example.invalid/data/cn", None, 10, 3, set(), None
+        )
+        self.assertIn("example.cn", res)
+        self.assertIn("api.example.com", res)
+        self.assertNotIn("ad.example.com", res)
+        self.assertNotIn("tracker.example.com", res)
+        self.assertEqual(len(res), 2)
 
     def test_parse_hosts_list(self):
         """测试 hosts 文件格式"""

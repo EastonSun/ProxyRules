@@ -39,8 +39,8 @@ CACHE_DIR  = BASE_DIR / ".cache"
 
 # Mihomo release URL (latest stable)
 MIHOMO_REPO = "https://github.com/MetaCubeX/mihomo/releases"
-# Prefer alpha for latest convert-ruleset support
-MIHOMO_VERSION = "v1.19.3"
+MIHOMO_LATEST_API = "https://api.github.com/repos/MetaCubeX/mihomo/releases/latest"
+MIHOMO_FALLBACK_VERSION = "v1.19.3"
 
 # 架构 → mihomo release asset 后缀
 ARCH_MAP = {
@@ -76,11 +76,37 @@ def detect_platform() -> tuple:
     return sys_name, arch
 
 
+def _github_headers() -> dict:
+    """构造 GitHub API 请求头（若配置了 GITHUB_TOKEN 则自动携带防限流）"""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "ProxyRules-Compiler/1.0",
+    }
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
+
+
+def get_latest_mihomo_version() -> str:
+    """动态获取 Mihomo 最新稳定 Release 版本 tag，失败时回退至默认版本"""
+    try:
+        resp = requests.get(MIHOMO_LATEST_API, headers=_github_headers(), timeout=15)
+        resp.raise_for_status()
+        tag = resp.json().get("tag_name", "").strip()
+        if tag:
+            print(f"  检测到 Mihomo 最新稳定版: {tag}")
+            return tag
+    except Exception as e:
+        print(f"  [WARN] 获取 Mihomo 最新版本失败，回退至 {MIHOMO_FALLBACK_VERSION}: {e}")
+    return MIHOMO_FALLBACK_VERSION
+
+
 def get_mihomo_path() -> Optional[Path]:
     """
     获取 Mihomo 二进制路径
     1. 检查系统 PATH 中的 mihomo
-    2. 检查缓存目录
+    2. 动态获取最新稳定 Release 版本并检查缓存目录
     3. 下载到缓存目录
     """
     # 1. PATH 中查找
@@ -91,9 +117,10 @@ def get_mihomo_path() -> Optional[Path]:
             print(f"  使用系统 mihomo: {path}")
             return path
 
-    # 2. 缓存目录
+    # 2. 获取最新稳定版并检查缓存目录
+    version = get_latest_mihomo_version()
     sys_name, arch = detect_platform()
-    cache_key = f"{sys_name}-{arch}-{MIHOMO_VERSION}"
+    cache_key = f"{sys_name}-{arch}-{version}"
     cached_bin = CACHE_DIR / f"mihomo-{cache_key}"
 
     if cached_bin.exists():
@@ -101,10 +128,10 @@ def get_mihomo_path() -> Optional[Path]:
         return cached_bin
 
     # 3. 下载
-    return download_mihomo(sys_name, arch, cached_bin)
+    return download_mihomo(sys_name, arch, cached_bin, version)
 
 
-def download_mihomo(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
+def download_mihomo(sys_name: str, arch: str, dest: Path, version: str) -> Optional[Path]:
     """下载 Mihomo 二进制到缓存目录"""
     key = (sys_name, arch)
     if key not in ARCH_MAP:
@@ -112,10 +139,10 @@ def download_mihomo(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
         print(f"  支持的平台: {list(ARCH_MAP.keys())}")
         return None
 
-    asset_pattern = ARCH_MAP[key].format(version=MIHOMO_VERSION)
-    download_url = f"{MIHOMO_REPO}/download/{MIHOMO_VERSION}/{asset_pattern}"
+    asset_pattern = ARCH_MAP[key].format(version=version)
+    download_url = f"{MIHOMO_REPO}/download/{version}/{asset_pattern}"
 
-    print(f"  下载 mihomo {MIHOMO_VERSION}: {download_url}")
+    print(f"  下载 mihomo {version}: {download_url}")
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -132,8 +159,7 @@ def download_mihomo(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
         print(f"  下载完成: {gz_path.stat().st_size / 1024 / 1024:.1f} MB")
     except Exception as e:
         print(f"  [ERROR] 下载失败: {e}")
-        # 嘗試 fallback 到 latest release
-        return download_mihomo_latest(sys_name, arch, dest)
+        return None
 
     # 解压
     import gzip
@@ -150,25 +176,6 @@ def download_mihomo(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
 
     print(f"  解压完成: {dest}")
     return dest
-
-
-def download_mihomo_latest(sys_name: str, arch: str, dest: Path) -> Optional[Path]:
-    """Fallback: 获取最新 release 版本号并下载"""
-    print("  尝试获取最新版本...")
-    try:
-        api_url = "https://api.github.com/repos/MetaCubeX/mihomo/releases/latest"
-        resp = requests.get(api_url, timeout=30)
-        resp.raise_for_status()
-        latest_tag = resp.json()["tag_name"]
-        print(f"  最新版本: {latest_tag}")
-
-        global MIHOMO_VERSION
-        MIHOMO_VERSION = latest_tag
-
-        return download_mihomo(sys_name, arch, dest)
-    except Exception as e:
-        print(f"  [ERROR] 获取最新版本失败: {e}")
-        return None
 
 
 def compile_ruleset(mihomo_bin: Path, input_path: Path,

@@ -61,6 +61,9 @@ jobs:
       - name: 安装 Python 依赖
         run: pip install -r scripts/requirements.txt
 
+      - name: 运行单元测试
+        run: python -m unittest discover -s tests -v
+
       - name: 运行抓取与清洗
         timeout-minutes: 12
         run: python scripts/fetch_and_filter.py
@@ -78,6 +81,28 @@ jobs:
           sed -i '$ s/,$//' output/stats.json
           echo "}" >> output/stats.json
           cat output/stats.json
+
+      - name: 产物下限熔断检查
+        run: |
+          python3 -c "
+          import json, sys
+          stats = json.load(open('output/stats.json'))
+          thresholds = {
+              'direct_domain': 5000,
+              'direct_ip': 1000,
+              'reject_domain': 1000,
+              'no_cn_domain': 1000,
+          }
+          failed = []
+          for k, min_v in thresholds.items():
+              actual = stats.get(k, 0)
+              if actual < min_v:
+                  failed.append(f'{k}={actual} < {min_v}')
+          if failed:
+              print('[ERROR] 规则数量低于安全下限，中止发布:', ', '.join(failed))
+              sys.exit(1)
+          print('✅ 规则下限校验通过')
+          "
 
       - name: 上传 output/ (供后续 job 使用)
         uses: actions/upload-artifact@v4
@@ -121,6 +146,8 @@ jobs:
 
       # --- Mihomo 编译 ---
       - name: 编译 Mihomo MRS
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/compile_mihomo.py
           echo ""
@@ -129,6 +156,8 @@ jobs:
 
       # --- Sing-box 编译 ---
       - name: 编译 Sing-box SRS
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/compile_singbox.py
           echo ""
@@ -346,4 +375,5 @@ jobs:
           echo "Shadowrocket SGModule 订阅:"
           echo "  https://raw.githubusercontent.com/${{ github.repository }}/release/Shadowrocket/direct.module"
           echo "  https://raw.githubusercontent.com/${{ github.repository }}/release/Shadowrocket/reject.module"
+          echo "  https://raw.githubusercontent.com/${{ github.repository }}/release/Shadowrocket/private.module"
           echo "  https://raw.githubusercontent.com/${{ github.repository }}/release/Shadowrocket/proxy.module"

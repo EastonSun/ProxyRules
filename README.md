@@ -1,6 +1,6 @@
 # ProxyRules
 
-自动化代理路由规则订阅仓库，以 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 为基础，整合 14 个上游规则源，清洗去重后发布为 Mihomo MRS 二进制规则集、Sing-box SRS 二进制规则集和 Shadowrocket 模块。
+自动化代理路由规则订阅仓库，以 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 为核心，整合精选上游规则源，清洗去重后发布为 Mihomo MRS 二进制规则集、Sing-box SRS 二进制规则集和 Shadowrocket 模块。
 
 > **注意：本项目规则仅适用于白名单分流模式（或科学上网黑名单分流）。**
 
@@ -24,6 +24,7 @@
 | `sing-box/no_cn_domain.srs` | 代理分流 | 非中国大陆域名/需要代理访问的国外域名 | SRS 二进制 |
 | `Shadowrocket/direct.module` | 直连分流 | Shadowrocket 大陆域名 + IP 直连模块 | Surge 模块 |
 | `Shadowrocket/reject.module` | 拦截分流 | Shadowrocket 广告/追踪拦截模块 | Surge 模块 |
+| `Shadowrocket/private.module` | 局域网分流 | Shadowrocket 私有 IP + 局域网域名直连模块 | Surge 模块 |
 | `Shadowrocket/proxy.module` | 代理分流 | Shadowrocket 代理域名与国外服务模块 | Surge 模块 |
 
 - 最后更新时间：2026-12-20 08:01:34
@@ -65,6 +66,7 @@ https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/no_cn_do
 ```text
 https://raw.githubusercontent.com/EastonSun/ProxyRules/release/Shadowrocket/direct.module
 https://raw.githubusercontent.com/EastonSun/ProxyRules/release/Shadowrocket/reject.module
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/Shadowrocket/private.module
 https://raw.githubusercontent.com/EastonSun/ProxyRules/release/Shadowrocket/proxy.module
 ```
 
@@ -143,17 +145,20 @@ rule-providers:
 ```
 
 ### 2. Sing-box
-在 sing-box 的 `route.rule_set` 中配置：
+在 sing-box (1.11+) 的 `route` 中配置：
+
+> **iOS 内存优化提示**：iOS Network Extension 有严格的 **50 MB** 内存上限。如果您采用白名单模式（`final` 默认走 `PROXY`），**强烈建议在 iOS 端省略 `proxy-domain` (`no_cn_domain.srs`)**，并将 `update_interval` 设为 `24h` 或更长，同时在 `dns.rules` 与 `route.rules` 中复用同一套 `rule_set` tag，以大幅降低内存峰值。
+
 ```json
 {
   "route": {
+    "final": "PROXY",
     "rules": [
       {
-        "rule_set": "reject-domain",
-        "action": "reject"
-      },
-      {
-        "rule_set": "reject-ip",
+        "rule_set": [
+          "reject-domain",
+          "reject-ip"
+        ],
         "action": "reject"
       },
       {
@@ -163,11 +168,13 @@ rule-providers:
           "direct-domain",
           "direct-ip"
         ],
-        "action": "direct"
+        "action": "route",
+        "outbound": "direct"
       },
       {
         "rule_set": "proxy-domain",
-        "action": "hijack-to-proxy"
+        "action": "route",
+        "outbound": "PROXY"
       }
     ],
     "rule_set": [
@@ -176,49 +183,56 @@ rule-providers:
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_domain.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "private-ip",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_ip.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "direct-domain",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_domain.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "direct-ip",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_ip.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "reject-domain",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_domain.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "reject-ip",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_ip.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       },
       {
         "tag": "proxy-domain",
         "type": "remote",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/no_cn_domain.srs",
-        "download_detour": "PROXY"
+        "download_detour": "PROXY",
+        "update_interval": "24h"
       }
     ]
   }
@@ -236,20 +250,14 @@ rule-providers:
 
 | 上游源 | 用途 |
 |--------|------|
-| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | **核心基础** — Mihomo 官方生态规则 |
-| [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 直连域名、大陆 IP、广告拦截、私有 IP、非大陆及代理域名 |
-| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 增强版直连域名、广告拦截、非大陆代理域名 |
-| [xkww3n/Rules](https://github.com/xkww3n/Rules) | 中日广告过滤、国内域名 |
-| [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 经典中国域名与广告拦截 |
-| [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules) | 中国区广告规则合集 |
-| [zqzess/rule_for_quantumultX](https://github.com/zqzess/rule_for_quantumultX) | 海量广告域名 |
-| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 全面按服务细分的规则库 |
-| [felixonmars/dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 中国域名白名单 |
-| [gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) | 中国运营商 IP 段 |
-| [REIJI007/AdBlock_Rule_For_Clash](https://github.com/REIJI007/AdBlock_Rule_For_Clash) | 广告域名拦截规则集 |
-| [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | V2Fly 社区域名列表 — 中国域名白名单原始数据 |
-| [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD) | 中文区广告过滤列表 (~98,000+ 条) |
-| [17mon/china_ip_list](https://github.com/17mon/china_ip_list) | 中国 IP 地址段 (ipip.net 数据) |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | **核心基础** — Mihomo 官方生态 CN / 大厂 `@cn` CDN / GFW / GeoIP / Private |
+| [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 直连域名、私有 IP、GFW 与非大陆代理域名 |
+| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 增强版直连域名与非大陆代理域名 |
+| [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 经典中国直连域名 |
+| [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) | 国内本土 App 精简广告与追踪拦截 |
+| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 隐私追踪拦截、HttpDNS 拦截及中国/代理规则 |
+| [gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) | 中国运营商权威 IPv4/IPv6 段 |
+| [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | V2Fly 社区域名列表 — 中国域名白名单原始数据（自动剔除 `@ads`） |
 
 ---
 

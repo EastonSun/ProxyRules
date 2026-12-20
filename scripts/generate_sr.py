@@ -8,6 +8,7 @@ ProxyRules — Shadowrocket .module 模块生成脚本
   build/Shadowrocket/direct.module   — 直连域名 + IP
   build/Shadowrocket/reject.module   — 广告/追踪拦截
   build/Shadowrocket/private.module  — 私有 IP + 局域网域名
+  build/Shadowrocket/proxy.module    — 非中国大陆/代理域名
 
 .module 格式:
   #!name = ModuleName
@@ -52,6 +53,16 @@ MODULE_DEFS = [
         "inputs": [
             {"file": "reject_domain.txt", "type": "domain"},
             {"file": "reject_ip.txt",     "type": "ip"},
+        ],
+    },
+    {
+        "name": "ProxyRules - Private",
+        "filename": "private.module",
+        "desc": "局域网/私有/保留 IP 段与本地专用域名直连规则",
+        "policy": "DIRECT",
+        "inputs": [
+            {"file": "private_domain.txt", "type": "domain"},
+            {"file": "private_ip.txt",     "type": "ip"},
         ],
     },
     {

@@ -1,5 +1,5 @@
 # ============================================================
-# ProxyRules — 上游规则数据源配置 (验证通过版)
+# ProxyRules — 上游规则数据源配置 (精简高质版)
 # ============================================================
 # 格式说明:
 #   domain-list      — 行首带 DOMAIN-SUFFIX, / DOMAIN, / IP-CIDR, 等前缀
@@ -10,29 +10,23 @@
 #   adguard-list     — ||domain^ 或 0.0.0.0 domain 格式
 #   hosts-list       — hosts 文件格式
 #   dnsmasq-conf     — server=/domain/114.114.114.114 格式
-  #   v2fly-dsl        — v2fly/domain-list-community 自定义 DSL (include/domain/full)
+#   v2fly-dsl        — v2fly/domain-list-community 自定义 DSL (include/domain/full)
 # ============================================================
 
 sources:
 
   # ──────────────────────────────────────────────────────────
-  # 1. Loyalsoldier/clash-rules — 每日 06:30 自动构建
+  # 1. Loyalsoldier/clash-rules — 每日自动构建
   #    格式: YAML payload: 列表 (clash-rule-set)
   # ──────────────────────────────────────────────────────────
   - name: Loyalsoldier/clash-rules
-    description: Clash 规则集 — 直连/代理/拦截/GFW/IP/局域网
+    description: Clash 规则集 — 直连/代理/GFW/局域网
     enabled: true
     base_url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release
     files:
       - path: direct.txt
         format: clash-rule-set
         category: direct_domain
-      - path: cncidr.txt
-        format: ip-cidr
-        category: direct_ip
-      # - path: reject.txt
-      #   format: clash-rule-set
-      #   category: reject_domain
       - path: lancidr.txt
         format: ip-cidr
         category: private_ip
@@ -42,11 +36,10 @@ sources:
       - path: proxy.txt
         format: clash-rule-set
         category: no_cn_domain
-      # applications.txt 是 PROCESS-NAME 规则，不适合域名/IP 规则集，跳过
 
   # ──────────────────────────────────────────────────────────
   # 2. Loyalsoldier/v2ray-rules-dat — 每日构建
-  #    格式: 纯域名/IP，一行一个 (bare-domain)
+  #    格式: 纯域名，一行一个 (bare-domain)
   # ──────────────────────────────────────────────────────────
   - name: Loyalsoldier/v2ray-rules-dat
     description: v2ray 路由规则 — 增强版直连/代理列表
@@ -56,34 +49,15 @@ sources:
       - path: direct-list.txt
         format: bare-domain
         category: direct_domain
-      # - path: reject-list.txt
-      #   format: bare-domain
-      #   category: reject_domain
       - path: proxy-list.txt
         format: bare-domain
         category: no_cn_domain
 
   # ──────────────────────────────────────────────────────────
-  # 3. xkww3n/Rules — Surge 风格 (+.domain)
-  # ──────────────────────────────────────────────────────────
-  # - name: xkww3n/Rules
-  #   description: Surge/Clash 文本规则集 — 中日广告 + 国内域名
-  #   enabled: true
-  #   base_url: https://rules.xkww3n.cyou
-  #   files:
-  #     - path: text-plus/domestic.txt
-  #       format: surge-list
-  #       category: direct_domain
-  #     - path: text-plus/reject.txt
-  #       format: surge-list
-  #       category: reject_domain
-
-  # ──────────────────────────────────────────────────────────
-  # 4. ACL4SSR/ACL4SSR — 经典分流规则
-  #    格式: 行首带 DOMAIN-SUFFIX, / DOMAIN-KEYWORD, 等
+  # 3. ACL4SSR/ACL4SSR — 经典分流规则
   # ──────────────────────────────────────────────────────────
   - name: ACL4SSR/ACL4SSR
-    description: 经典 ACL4SSR 规则集
+    description: 经典 ACL4SSR 中国直连域名
     enabled: true
     base_url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master
     files:
@@ -92,19 +66,7 @@ sources:
         category: direct_domain
 
   # ──────────────────────────────────────────────────────────
-  # 5. AdGuard Mobile Filter — 移动端专属过滤器
-  # ──────────────────────────────────────────────────────────
-  - name: AdGuard Mobile Filter
-    description: AdGuard 官方移动端极简广告/追踪/弹窗拦截器
-    enabled: true
-    base_url: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile
-    files:
-      - path: filter.txt
-        format: adguard-list
-        category: reject_domain
-
-  # ──────────────────────────────────────────────────────────
-  # 6. AWAvenue Adblock Rule — 针对国内主流本土 App 广告/追踪拦截
+  # 4. AWAvenue Adblock Rule — 针对国内主流本土 App 广告/追踪拦截
   # ──────────────────────────────────────────────────────────
   - name: AWAvenue Adblock Rule
     description: 针对国内本土 App 的极简广告、追踪统计、弹窗黑名单
@@ -116,11 +78,10 @@ sources:
         category: reject_domain
 
   # ──────────────────────────────────────────────────────────
-  # 7. blackmatrix7/ios_rule_script — 最全面的规则库
-  #    格式: DOMAIN,/DOMAIN-SUFFIX,/IP-CIDR, 前缀
+  # 5. blackmatrix7/ios_rule_script — 按服务细分规则库
   # ──────────────────────────────────────────────────────────
   - name: blackmatrix7/ios_rule_script
-    description: 按服务细分的海量规则库
+    description: 隐私追踪拦截、HttpDNS 拦截及中国/代理规则
     enabled: true
     base_url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master
     files:
@@ -133,52 +94,15 @@ sources:
       - path: rule/Clash/China/China.list
         format: domain-list
         category: direct_domain
-      - path: rule/Clash/ChinaIPs/ChinaIPs.list
-        format: ip-cidr
-        category: direct_ip
       - path: rule/Clash/Proxy/Proxy.list
         format: domain-list
         category: no_cn_domain
 
   # ──────────────────────────────────────────────────────────
-  # 8. DustinWin/ruleset_geodata — 仓库已重构
-  #    数据现分散在 domain-list-custom + geoip 子项目中
-  #    暂时禁用，待后续调研正确路径后重新启用
-  # ──────────────────────────────────────────────────────────
-  # - name: DustinWin/ruleset_geodata
-  #   description: geosite/geoip 增强版规则集
-  #   enabled: false
-  #   ...
-
-  # ──────────────────────────────────────────────────────────
-  # 9. QuixoticHeart/rule-set — 仓库已重构为脚本生成模式
-  #    不再直接提供预编译文本文件
-  #    暂时禁用
-  # ──────────────────────────────────────────────────────────
-  # - name: QuixoticHeart/rule-set
-  #   description: 多平台规则集
-  #   enabled: false
-  #   ...
-
-  # ──────────────────────────────────────────────────────────
-  # 10. felixonmars/dnsmasq-china-list — "万源之源"
-  #     中国域名白名单，dnsmasq 格式
-  # ──────────────────────────────────────────────────────────
-  - name: felixonmars/dnsmasq-china-list
-    description: 中国域名白名单(dnsmasq 格式）
-    enabled: true
-    base_url: https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master
-    files:
-      - path: accelerated-domains.china.conf
-        format: dnsmasq-conf
-        category: direct_domain
-
-  # ──────────────────────────────────────────────────────────
-  # 11. gaoyifan/china-operator-ip
-  #     中国运营商 IP 段，分支: ip-lists
+  # 6. gaoyifan/china-operator-ip — 中国运营商权威 IP 段
   # ──────────────────────────────────────────────────────────
   - name: gaoyifan/china-operator-ip
-    description: 中国运营商 IP 段（按 ISP 拆分）
+    description: 中国运营商 IP 段（持续维护，IPv4/IPv6 聚合度高）
     enabled: true
     base_url: https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists
     files:
@@ -187,654 +111,51 @@ sources:
         category: direct_ip
 
   # ──────────────────────────────────────────────────────────
-  # 12. MetaCubeX/meta-rules-dat — Mihomo 官方生态
-  #     格式: .list 文件 (纯文本, 一行一个域名, bare-domain)
-  #     仓库将规则按服务拆分，我们抓取多个 @cn / -cn 后缀的文件
+  # 7. MetaCubeX/meta-rules-dat — Mihomo 官方生态
+  #    仅保留汇总列表与核心大厂 @cn，移除与 cn.list 重复的子文件及误配的 @ads
   # ──────────────────────────────────────────────────────────
   - name: MetaCubeX/meta-rules-dat
-    description: Mihomo 官方生态规则
+    description: Mihomo 官方生态规则 — CN/核心大厂 CDN/GFW/GeoIP/Private
     enabled: true
     base_url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta
     files:
-      # 全量 @cn / -cn 域名 + cn.list 汇总 (共 209 个文件)
       - path: geo/geosite/cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/acer@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/adidas@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/adobe@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/aerogard@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/airwick@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/akamai@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/alibaba@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/alibabacloud@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/alphabet@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/amazon@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/amp@cn.list
         format: bare-domain
         category: direct_domain
       - path: geo/geosite/apple-cn.list
         format: bare-domain
         category: direct_domain
-      - path: geo/geosite/apple-dev@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/apple-pki@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/apple@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/asus@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/att@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/aws-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/aws-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/aws@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/azure@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/beats@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/bestbuy@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/bing@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/bluearchive@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/bmw@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/booking@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/bridgestone@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/broadcom@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/calgoncarbon@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/canon@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ai-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-antivirus@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-automobile-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-bank-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-blog-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-cas@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-cdn-!cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-cdn-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-cdn-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-collaborate-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-companies@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-cryptocurrency@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-dev-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-dev-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-dev@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-documents-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ecommerce@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-education-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-electronic-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-enhance-gaming@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-enterprise-query-platform-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-entertainment-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-entertainment-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-entertainment-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-entertainment@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-finance@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-food-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-food-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-food-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-game-accelerator-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-game-platforms-download@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-games-!cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-games-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-games-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-games-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-games@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-hospital-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-httpdns-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-httpdns-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ip-geo-detect@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-logistics-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-logistics-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-media-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-media-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-media@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-mooc-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-netdisk-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-network-security-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ntp-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ntp-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ntp@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-number-verification-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-outsource-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-remote-control@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-ru@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-scholar-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-securities-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-social-media-!cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-social-media-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-social-media-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-speedtest@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-tech-media@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/category-wiki-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/cisco@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/clearasil@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/cloudflare-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/cloudflare-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/cloudflare@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/connectivity-check@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/dell@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/dettol@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/digicert@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/duolingo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/durex@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/ebay@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/entrust@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/epicgames@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/eset@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/familymart@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/farfetch@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/fflogs@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/finish@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/firebase@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/geolocation-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/geolocation-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/gigabyte@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/globalsign@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/gmo-internet@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/gog@cn.list
-        format: bare-domain
-        category: direct_domain
       - path: geo/geosite/google-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/google-play@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/google-trust-services@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/google@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/gucci@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/hketgroup@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/hm@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/hp@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/hsbc-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/icloud@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/ifast@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/ikea@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/intel@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/itunes@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/jetbrains@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/kaspersky@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/kindle@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/linkedin@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/louisvuitton@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/lysol@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mapbox@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mastercard@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mcdonalds@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/meadjohnson@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/microsoft-dev@cn.list
         format: bare-domain
         category: direct_domain
       - path: geo/geosite/microsoft@cn.list
         format: bare-domain
         category: direct_domain
-      - path: geo/geosite/mihoyo-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mihoyo-cn@ads.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mihoyo-cn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mihoyo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/miniso@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/mortein@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/movefree@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/msn@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/muji@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/nike@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/nintendo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/nurofen@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/nvidia@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/okaapps@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/okx@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/openjsfoundation@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/oreilly@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/panasonic@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/paypal@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/pearson@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/primevideo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/qnap@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/qualcomm@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/razer@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/rb@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/reabble@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/riot@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/samsung@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/sectigo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/shopee@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/sky@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/sslcom@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/st@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/starbucks@cn.list
+      - path: geo/geosite/icloud@cn.list
         format: bare-domain
         category: direct_domain
       - path: geo/geosite/steam@cn.list
         format: bare-domain
         category: direct_domain
-      - path: geo/geosite/strepsils@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/swift@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/synology@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/teamviewer@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/tesla@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/test-ipv6@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/thelinuxfoundation@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/thetype@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/tld-cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/tvb@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/ubiquiti@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/vanish@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/veet@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/visa@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/vmware@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/volvo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/walmart@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/webex@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/westerndigital@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/woolite@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/xbox@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/yahoo@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/yostar@cn.list
-        format: bare-domain
-        category: direct_domain
-      - path: geo/geosite/youtube@cn.list
+      - path: geo/geosite/category-games@cn.list
         format: bare-domain
         category: direct_domain
       - path: geo/geosite/gfw.list
         format: bare-domain
         category: no_cn_domain
-      # 中国大陆 IP
       - path: geo/geoip/cn.list
         format: ip-cidr
         category: direct_ip
-      # 私有/局域网 IP + 域名
       - path: geo/geoip/private.list
         format: ip-cidr
         category: private_ip
       - path: geo/geosite/private.list
         format: bare-domain
         category: private_domain
-      # 广告/追踪已移除 (精简体积)
 
   # ──────────────────────────────────────────────────────────
-  # 14. v2fly/domain-list-community — V2Fly 社区域名列表
-  #     格式: 自定义 DSL (include/domain/full: 指令)
-  #     cn 是入口文件，递归解析 30+ 个 category-*-cn 和独立服务文件
+  # 8. v2fly/domain-list-community — V2Fly 社区域名列表
+  #    cn 是入口文件，递归解析 category-*-cn 和独立服务文件（自动过滤 @ads）
   # ──────────────────────────────────────────────────────────
   - name: v2fly/domain-list-community
     description: V2Fly 社区域名列表 — 中国域名白名单原始数据
@@ -845,19 +166,6 @@ sources:
         format: v2fly-dsl
         category: direct_domain
 
-  # ──────────────────────────────────────────────────────────
-  # 16. 17mon/china_ip_list — 中国 IP 段 (ipip.net 数据)
-  #     格式: 一行一个 CIDR (ip-cidr)，约 7000+ 条
-  # ──────────────────────────────────────────────────────────
-  - name: 17mon/china_ip_list
-    description: 中国 IP 地址段 (ipip.net 数据)
-    enabled: true
-    base_url: https://raw.githubusercontent.com/17mon/china_ip_list/master
-    files:
-      - path: china_ip_list.txt
-        format: ip-cidr
-        category: direct_ip
-
 
 # ============================================================
 # 全局配置
@@ -866,5 +174,6 @@ global:
   fetch_timeout: 30
   max_retries: 3
   retry_delay: 2
+  max_fail_ratio: 0.2
   user_agent: "ProxyRules-Fetcher/1.0 (+https://github.com/EastonSun/ProxyRules)"
   output_dir: output
