@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-19 08:04:06 (北京时间)
-#!rule_count = 28980
+#!update = 2026-12-20 08:01:53 (北京时间)
+#!rule_count = 28993
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -4619,6 +4619,7 @@ DOMAIN-SUFFIX,bokepvidz.com,PROXY
 DOMAIN-SUFFIX,boldgrid.com,PROXY
 DOMAIN-SUFFIX,bolehvpn.net,PROXY
 DOMAIN-SUFFIX,bollywoodlife.com,PROXY
+DOMAIN-SUFFIX,bolt.new,PROXY
 DOMAIN-SUFFIX,boltdns.net,PROXY
 DOMAIN-SUFFIX,bonbonme.com,PROXY
 DOMAIN-SUFFIX,bondagecomixxx.net,PROXY
@@ -11377,6 +11378,8 @@ DOMAIN-SUFFIX,gopivotal.com,PROXY
 DOMAIN-SUFFIX,gopivotal.net,PROXY
 DOMAIN-SUFFIX,goporngate.com,PROXY
 DOMAIN-SUFFIX,goproxing.net,PROXY
+DOMAIN-SUFFIX,goq.co.jp,PROXY
+DOMAIN-SUFFIX,goqsystem.com,PROXY
 DOMAIN-SUFFIX,goragay.com,PROXY
 DOMAIN-SUFFIX,gordonmoore.com,PROXY
 DOMAIN-SUFFIX,goreforum.com,PROXY
@@ -15570,6 +15573,9 @@ DOMAIN-SUFFIX,lotsawahouse.org,PROXY
 DOMAIN-SUFFIX,lotuslight.org.hk,PROXY
 DOMAIN-SUFFIX,lotuslight.org.tw,PROXY
 DOMAIN-SUFFIX,louisvuitton.com,PROXY
+DOMAIN-SUFFIX,lovable.app,PROXY
+DOMAIN-SUFFIX,lovable.dev,PROXY
+DOMAIN-SUFFIX,lovableproject.com,PROXY
 DOMAIN-SUFFIX,lovart.ai,PROXY
 DOMAIN-SUFFIX,love-sextoys.co.uk,PROXY
 DOMAIN-SUFFIX,love4porn.com,PROXY
@@ -22338,6 +22344,7 @@ DOMAIN-SUFFIX,sgzhan.com,PROXY
 DOMAIN-SUFFIX,sh-xuxingda.com,PROXY
 DOMAIN-SUFFIX,sh83.xyz,PROXY
 DOMAIN-SUFFIX,shadbase.com,PROXY
+DOMAIN-SUFFIX,shadcn.com,PROXY
 DOMAIN-SUFFIX,shadeyouvpn.com,PROXY
 DOMAIN-SUFFIX,shadow.ma,PROXY
 DOMAIN-SUFFIX,shadowcomplex.com,PROXY
@@ -25074,6 +25081,7 @@ DOMAIN-SUFFIX,turbobit.net,PROXY
 DOMAIN-SUFFIX,turbogvideos.com,PROXY
 DOMAIN-SUFFIX,turbohide.com,PROXY
 DOMAIN-SUFFIX,turbopages.org,PROXY
+DOMAIN-SUFFIX,turborepo.dev,PROXY
 DOMAIN-SUFFIX,turborepo.org,PROXY
 DOMAIN-SUFFIX,turbotax.com,PROXY
 DOMAIN-SUFFIX,turkeyblocks.org,PROXY
@@ -25633,6 +25641,9 @@ DOMAIN-SUFFIX,v.gd,PROXY
 DOMAIN-SUFFIX,v.ps,PROXY
 DOMAIN-SUFFIX,v.recipes,PROXY
 DOMAIN-SUFFIX,v.roucdn,PROXY
+DOMAIN-SUFFIX,v0.app,PROXY
+DOMAIN-SUFFIX,v0.com,PROXY
+DOMAIN-SUFFIX,v0.dev,PROXY
 DOMAIN-SUFFIX,v2.help,PROXY
 DOMAIN-SUFFIX,v2.hysteria.network,PROXY
 DOMAIN-SUFFIX,v2ex.co,PROXY
@@ -25817,7 +25828,9 @@ DOMAIN-SUFFIX,veporn.com,PROXY
 DOMAIN-SUFFIX,vepornhd.club,PROXY
 DOMAIN-SUFFIX,veporno.net,PROXY
 DOMAIN-SUFFIX,vercel-dns.com,PROXY
+DOMAIN-SUFFIX,vercel-insights.com,PROXY
 DOMAIN-SUFFIX,vercel-status.com,PROXY
+DOMAIN-SUFFIX,vercel-storage.com,PROXY
 DOMAIN-SUFFIX,vercel.app,PROXY
 DOMAIN-SUFFIX,vercel.blog,PROXY
 DOMAIN-SUFFIX,vercel.com,PROXY
