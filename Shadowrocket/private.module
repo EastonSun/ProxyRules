@@ -2,7 +2,7 @@
 #!desc = 局域网/私有/保留 IP 段与本地专用域名直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-22 08:02:22 (北京时间)
+#!update = 2026-12-23 08:01:47 (北京时间)
 #!rule_count = 156
 
 [Rule]
