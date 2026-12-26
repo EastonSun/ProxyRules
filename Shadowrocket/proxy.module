@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-25 08:02:02 (北京时间)
-#!rule_count = 29032
+#!update = 2026-12-26 08:02:12 (北京时间)
+#!rule_count = 29033
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -26977,6 +26977,7 @@ DOMAIN-SUFFIX,welcomix.com,PROXY
 DOMAIN-SUFFIX,weldberies.ru,PROXY
 DOMAIN-SUFFIX,weldberres.ru,PROXY
 DOMAIN-SUFFIX,weldberric.ru,PROXY
+DOMAIN-SUFFIX,welib.gl,PROXY
 DOMAIN-SUFFIX,wellberes.ru,PROXY
 DOMAIN-SUFFIX,wellberies.ru,PROXY
 DOMAIN-SUFFIX,wellfuckedwife.com,PROXY
