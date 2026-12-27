@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-26 08:02:12 (北京时间)
-#!rule_count = 40794
+#!update = 2026-12-27 08:01:51 (北京时间)
+#!rule_count = 40801
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -4388,6 +4388,7 @@ DOMAIN-SUFFIX,ad.kirara-support.jp,REJECT
 DOMAIN-SUFFIX,ad.life.360.cn,REJECT
 DOMAIN-SUFFIX,ad.magokoro-care-shoku.com,REJECT
 DOMAIN-SUFFIX,ad.maoyan.com,REJECT
+DOMAIN-SUFFIX,ad.nbxskeji.com,REJECT
 DOMAIN-SUFFIX,ad.ordersuit.info,REJECT
 DOMAIN-SUFFIX,ad.partner.gifshow.com,REJECT
 DOMAIN-SUFFIX,ad.player.baidu.com,REJECT
@@ -25479,6 +25480,7 @@ DOMAIN-SUFFIX,reply.osv.com,REJECT
 DOMAIN-SUFFIX,report.23video.com,REJECT
 DOMAIN-SUFFIX,report.appmetrica.yandex.net.iberostar.com,REJECT
 DOMAIN-SUFFIX,report.dxunion.cn,REJECT
+DOMAIN-SUFFIX,report.shunchangzhixing.com,REJECT
 DOMAIN-SUFFIX,report.tencentmusic.com,REJECT
 DOMAIN-SUFFIX,report.tv.kohesport.qq.com,REJECT
 DOMAIN-SUFFIX,reportic.app,REJECT
@@ -26736,6 +26738,7 @@ DOMAIN-SUFFIX,sdc2.credit-suisse.com,REJECT
 DOMAIN-SUFFIX,sdcs.felissimo.co.jp,REJECT
 DOMAIN-SUFFIX,sdjthl.tvguide.dk,REJECT
 DOMAIN-SUFFIX,sdk-ab-config.qquanquan.com,REJECT
+DOMAIN-SUFFIX,sdk-adx.shanghailingye.cn,REJECT
 DOMAIN-SUFFIX,sdk-analytics-web.cloud.itau.com.br,REJECT
 DOMAIN-SUFFIX,sdk-cache.video.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,sdk-track.66mobi.com,REJECT
@@ -34844,6 +34847,7 @@ DOMAIN-SUFFIX,tltpyy.saatchiart.com,REJECT
 DOMAIN-SUFFIX,tm-eps.neutrino.nu,REJECT
 DOMAIN-SUFFIX,tm-marketing.wolterskluwer.com,REJECT
 DOMAIN-SUFFIX,tm.msgs.jp,REJECT
+DOMAIN-SUFFIX,tm.sigmob.cn,REJECT
 DOMAIN-SUFFIX,tm.swp.de,REJECT
 DOMAIN-SUFFIX,tm.tradetracker.net,REJECT
 DOMAIN-SUFFIX,tm.urssaf.fr,REJECT
@@ -37667,6 +37671,7 @@ DOMAIN-SUFFIX,tsliat.medme.pl,REJECT
 DOMAIN-SUFFIX,tsp.onjoyri.de,REJECT
 DOMAIN-SUFFIX,tss.sport2000.fr,REJECT
 DOMAIN-SUFFIX,tst-link-ccontact.focuscura.com,REJECT
+DOMAIN-SUFFIX,tstatic.66mobi.com,REJECT
 DOMAIN-SUFFIX,tswafl.lascana.nl,REJECT
 DOMAIN-SUFFIX,tt.natwest.com,REJECT
 DOMAIN-SUFFIX,tt.pluralsight.com,REJECT
@@ -37904,6 +37909,7 @@ DOMAIN-SUFFIX,ulhyys.naehwelt.de,REJECT
 DOMAIN-SUFFIX,ulidoo.montblanc.com,REJECT
 DOMAIN-SUFFIX,ulinyo.bandito.com.tr,REJECT
 DOMAIN-SUFFIX,ulog-sdk.gifshow.com,REJECT
+DOMAIN-SUFFIX,ulog-sdk.ksapisrv.com,REJECT
 DOMAIN-SUFFIX,ulogjs.gifshow.com,REJECT
 DOMAIN-SUFFIX,ulogs.umeng.com,REJECT
 DOMAIN-SUFFIX,ulogs.umengcloud.com,REJECT
@@ -37940,6 +37946,7 @@ DOMAIN-SUFFIX,unifiedwfo.verintsystemsinc.com,REJECT
 DOMAIN-SUFFIX,unifilabs.actonservice.com,REJECT
 DOMAIN-SUFFIX,union-mlog.bigda.com,REJECT
 DOMAIN-SUFFIX,union-record.oss-cn-zhangjiakou.aliyuncs.com,REJECT
+DOMAIN-SUFFIX,union.eff.qq.com,REJECT
 DOMAIN-SUFFIX,unitedautocredit.actonservice.com,REJECT
 DOMAIN-SUFFIX,units.knotch.it,REJECT
 DOMAIN-SUFFIX,unitusccu.actonservice.com,REJECT
