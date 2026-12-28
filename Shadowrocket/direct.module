@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-27 08:01:51 (北京时间)
-#!rule_count = 113812
+#!update = 2026-12-28 08:02:28 (北京时间)
+#!rule_count = 113814
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -108967,6 +108967,7 @@ IP-CIDR,103.28.8.0/24,DIRECT,no-resolve
 IP-CIDR,103.29.136.0/22,DIRECT,no-resolve
 IP-CIDR,103.29.16.0/22,DIRECT,no-resolve
 IP-CIDR,103.29.24.0/23,DIRECT,no-resolve
+IP-CIDR,103.29.29.0/24,DIRECT,no-resolve
 IP-CIDR,103.3.112.0/20,DIRECT,no-resolve
 IP-CIDR,103.3.128.0/22,DIRECT,no-resolve
 IP-CIDR,103.3.136.0/21,DIRECT,no-resolve
@@ -110620,6 +110621,7 @@ IP-CIDR,163.61.202.0/23,DIRECT,no-resolve
 IP-CIDR,163.61.214.0/23,DIRECT,no-resolve
 IP-CIDR,165.101.208.0/23,DIRECT,no-resolve
 IP-CIDR,165.101.70.0/24,DIRECT,no-resolve
+IP-CIDR,165.99.4.0/24,DIRECT,no-resolve
 IP-CIDR,166.111.0.0/16,DIRECT,no-resolve
 IP-CIDR,167.139.0.0/16,DIRECT,no-resolve
 IP-CIDR,167.189.0.0/16,DIRECT,no-resolve
