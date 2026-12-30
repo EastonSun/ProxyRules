@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-29 08:01:54 (北京时间)
-#!rule_count = 29069
+#!update = 2026-12-30 08:01:53 (北京时间)
+#!rule_count = 29093
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -1011,6 +1011,7 @@ DOMAIN-SUFFIX,adporn.cc,PROXY
 DOMAIN-SUFFIX,adpornu.xyz,PROXY
 DOMAIN-SUFFIX,ads-pixiv.net,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
+DOMAIN-SUFFIX,ads.yandex,PROXY
 DOMAIN-SUFFIX,adsadvisor.io,PROXY
 DOMAIN-SUFFIX,adsense.com,PROXY
 DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY
@@ -1025,6 +1026,7 @@ DOMAIN-SUFFIX,adskengpr.net,PROXY
 DOMAIN-SUFFIX,adtcc.com,PROXY
 DOMAIN-SUFFIX,adtidy.net,PROXY
 DOMAIN-SUFFIX,adtidy.org,PROXY
+DOMAIN-SUFFIX,adtrafficquality.google,PROXY
 DOMAIN-SUFFIX,adult-doujin-free-information-bureau.officialblog.jp,PROXY
 DOMAIN-SUFFIX,adult-h.com,PROXY
 DOMAIN-SUFFIX,adult-home-videos.com,PROXY
@@ -13555,6 +13557,7 @@ DOMAIN-SUFFIX,institut-tibetain.org,PROXY
 DOMAIN-SUFFIX,instituteofwar.org,PROXY
 DOMAIN-SUFFIX,instructables.com,PROXY
 DOMAIN-SUFFIX,insuyo.xyz,PROXY
+DOMAIN-SUFFIX,int-azure-api.net,PROXY
 DOMAIN-SUFFIX,intagram.com,PROXY
 DOMAIN-SUFFIX,intagrm.com,PROXY
 DOMAIN-SUFFIX,intc.com,PROXY
@@ -17790,6 +17793,7 @@ DOMAIN-SUFFIX,namgyal.org,PROXY
 DOMAIN-SUFFIX,namgyalmonastery.org,PROXY
 DOMAIN-SUFFIX,namu.wiki,PROXY
 DOMAIN-SUFFIX,nan-net.com,PROXY
+DOMAIN-SUFFIX,nano.org,PROXY
 DOMAIN-SUFFIX,nanopool.org,PROXY
 DOMAIN-SUFFIX,nantobank.co.jp,PROXY
 DOMAIN-SUFFIX,nanyang.com,PROXY
@@ -21355,6 +21359,7 @@ DOMAIN-SUFFIX,regex101.com,PROXY
 DOMAIN-SUFFIX,regiongold.com,PROXY
 DOMAIN-SUFFIX,registerhulu.com,PROXY
 DOMAIN-SUFFIX,registeridm.com,PROXY
+DOMAIN-SUFFIX,regprivate.ru,PROXY
 DOMAIN-SUFFIX,reimu.net,PROXY
 DOMAIN-SUFFIX,reiporno.com,PROXY
 DOMAIN-SUFFIX,relateiq.com,PROXY
@@ -23443,6 +23448,7 @@ DOMAIN-SUFFIX,starlink.com,PROXY
 DOMAIN-SUFFIX,starott.com,PROXY
 DOMAIN-SUFFIX,starp2p.com,PROXY
 DOMAIN-SUFFIX,starplus.com,PROXY
+DOMAIN-SUFFIX,starrails.com,PROXY
 DOMAIN-SUFFIX,starship-ent.com,PROXY
 DOMAIN-SUFFIX,starsze.icu,PROXY
 DOMAIN-SUFFIX,start.com,PROXY
@@ -23518,6 +23524,7 @@ DOMAIN-SUFFIX,steemit.com,PROXY
 DOMAIN-SUFFIX,steezylist.com,PROXY
 DOMAIN-SUFFIX,steganos.com,PROXY
 DOMAIN-SUFFIX,steganos.net,PROXY
+DOMAIN-SUFFIX,stel.com,PROXY
 DOMAIN-SUFFIX,stellasora.global,PROXY
 DOMAIN-SUFFIX,stellasora.jp,PROXY
 DOMAIN-SUFFIX,stepchina.com,PROXY
@@ -25654,6 +25661,7 @@ DOMAIN-SUFFIX,usus.cc,PROXY
 DOMAIN-SUFFIX,usvimosquito.com,PROXY
 DOMAIN-SUFFIX,usvimosquitoproject.com,PROXY
 DOMAIN-SUFFIX,utdstc.com,PROXY
+DOMAIN-SUFFIX,utopia.cool,PROXY
 DOMAIN-SUFFIX,utopianpal.com,PROXY
 DOMAIN-SUFFIX,uu-gg.com,PROXY
 DOMAIN-SUFFIX,uug22.com,PROXY
@@ -25718,6 +25726,7 @@ DOMAIN-SUFFIX,v2.help,PROXY
 DOMAIN-SUFFIX,v2.hysteria.network,PROXY
 DOMAIN-SUFFIX,v2ex.co,PROXY
 DOMAIN-SUFFIX,v2ex.com,PROXY
+DOMAIN-SUFFIX,v2ex.pro,PROXY
 DOMAIN-SUFFIX,v2fly.org,PROXY
 DOMAIN-SUFFIX,v2mm.tech,PROXY
 DOMAIN-SUFFIX,v2ph.com,PROXY
@@ -27240,6 +27249,7 @@ DOMAIN-SUFFIX,willyporn.com,PROXY
 DOMAIN-SUFFIX,wilsoncenter.org,PROXY
 DOMAIN-SUFFIX,wimpmusic.com,PROXY
 DOMAIN-SUFFIX,windows-int.net,PROXY
+DOMAIN-SUFFIX,windows-ppe.net,PROXY
 DOMAIN-SUFFIX,windows.com,PROXY
 DOMAIN-SUFFIX,windows.net,PROXY
 DOMAIN-SUFFIX,windows.nl,PROXY
@@ -28625,11 +28635,16 @@ DOMAIN-SUFFIX,youtube.co.hu,PROXY
 DOMAIN-SUFFIX,youtube.co.id,PROXY
 DOMAIN-SUFFIX,youtube.co.il,PROXY
 DOMAIN-SUFFIX,youtube.co.in,PROXY
+DOMAIN-SUFFIX,youtube.co.it,PROXY
 DOMAIN-SUFFIX,youtube.co.jp,PROXY
 DOMAIN-SUFFIX,youtube.co.ke,PROXY
 DOMAIN-SUFFIX,youtube.co.kr,PROXY
 DOMAIN-SUFFIX,youtube.co.ma,PROXY
+DOMAIN-SUFFIX,youtube.co.me,PROXY
+DOMAIN-SUFFIX,youtube.co.ni,PROXY
+DOMAIN-SUFFIX,youtube.co.nl,PROXY
 DOMAIN-SUFFIX,youtube.co.nz,PROXY
+DOMAIN-SUFFIX,youtube.co.rs,PROXY
 DOMAIN-SUFFIX,youtube.co.th,PROXY
 DOMAIN-SUFFIX,youtube.co.tz,PROXY
 DOMAIN-SUFFIX,youtube.co.ug,PROXY
@@ -28647,6 +28662,7 @@ DOMAIN-SUFFIX,youtube.com.bo,PROXY
 DOMAIN-SUFFIX,youtube.com.br,PROXY
 DOMAIN-SUFFIX,youtube.com.by,PROXY
 DOMAIN-SUFFIX,youtube.com.co,PROXY
+DOMAIN-SUFFIX,youtube.com.cy,PROXY
 DOMAIN-SUFFIX,youtube.com.do,PROXY
 DOMAIN-SUFFIX,youtube.com.ec,PROXY
 DOMAIN-SUFFIX,youtube.com.ee,PROXY
@@ -28660,6 +28676,7 @@ DOMAIN-SUFFIX,youtube.com.hn,PROXY
 DOMAIN-SUFFIX,youtube.com.hr,PROXY
 DOMAIN-SUFFIX,youtube.com.jm,PROXY
 DOMAIN-SUFFIX,youtube.com.jo,PROXY
+DOMAIN-SUFFIX,youtube.com.kh,PROXY
 DOMAIN-SUFFIX,youtube.com.kw,PROXY
 DOMAIN-SUFFIX,youtube.com.lb,PROXY
 DOMAIN-SUFFIX,youtube.com.lv,PROXY
@@ -28692,6 +28709,7 @@ DOMAIN-SUFFIX,youtube.cr,PROXY
 DOMAIN-SUFFIX,youtube.cz,PROXY
 DOMAIN-SUFFIX,youtube.de,PROXY
 DOMAIN-SUFFIX,youtube.dk,PROXY
+DOMAIN-SUFFIX,youtube.ec,PROXY
 DOMAIN-SUFFIX,youtube.ee,PROXY
 DOMAIN-SUFFIX,youtube.es,PROXY
 DOMAIN-SUFFIX,youtube.fi,PROXY
@@ -28700,8 +28718,10 @@ DOMAIN-SUFFIX,youtube.ge,PROXY
 DOMAIN-SUFFIX,youtube.gr,PROXY
 DOMAIN-SUFFIX,youtube.gt,PROXY
 DOMAIN-SUFFIX,youtube.hk,PROXY
+DOMAIN-SUFFIX,youtube.hn,PROXY
 DOMAIN-SUFFIX,youtube.hr,PROXY
 DOMAIN-SUFFIX,youtube.hu,PROXY
+DOMAIN-SUFFIX,youtube.id,PROXY
 DOMAIN-SUFFIX,youtube.ie,PROXY
 DOMAIN-SUFFIX,youtube.in,PROXY
 DOMAIN-SUFFIX,youtube.iq,PROXY
@@ -28712,6 +28732,7 @@ DOMAIN-SUFFIX,youtube.jp,PROXY
 DOMAIN-SUFFIX,youtube.kr,PROXY
 DOMAIN-SUFFIX,youtube.kz,PROXY
 DOMAIN-SUFFIX,youtube.la,PROXY
+DOMAIN-SUFFIX,youtube.li,PROXY
 DOMAIN-SUFFIX,youtube.lk,PROXY
 DOMAIN-SUFFIX,youtube.lt,PROXY
 DOMAIN-SUFFIX,youtube.lu,PROXY
@@ -28753,6 +28774,7 @@ DOMAIN-SUFFIX,youtube.ua,PROXY
 DOMAIN-SUFFIX,youtube.ug,PROXY
 DOMAIN-SUFFIX,youtube.uy,PROXY
 DOMAIN-SUFFIX,youtube.vn,PROXY
+DOMAIN-SUFFIX,youtubebrandcast.com,PROXY
 DOMAIN-SUFFIX,youtubecisco.com,PROXY
 DOMAIN-SUFFIX,youtubeeducation.com,PROXY
 DOMAIN-SUFFIX,youtubefanfest.com,PROXY
@@ -28765,6 +28787,8 @@ DOMAIN-SUFFIX,youtubego.id,PROXY
 DOMAIN-SUFFIX,youtubego.in,PROXY
 DOMAIN-SUFFIX,youtubekids.com,PROXY
 DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY
+DOMAIN-SUFFIX,youtubemusic.com,PROXY
+DOMAIN-SUFFIX,youtubetv.com,PROXY
 DOMAIN-SUFFIX,youversion.com,PROXY
 DOMAIN-SUFFIX,youversionapi.com,PROXY
 DOMAIN-SUFFIX,youwin.com,PROXY
