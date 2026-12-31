@@ -2,8 +2,8 @@
 #!desc = 广告、追踪、统计域名与IP拦截规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-30 08:01:53 (北京时间)
-#!rule_count = 40819
+#!update = 2026-12-31 08:03:05 (北京时间)
+#!rule_count = 40830
 
 [Rule]
 DOMAIN-SUFFIX,0.myikas.com,REJECT
@@ -7634,6 +7634,7 @@ DOMAIN-SUFFIX,bjdqbl.nippn-kenko.net,REJECT
 DOMAIN-SUFFIX,bjfbac.hyundaivaudreuil.com,REJECT
 DOMAIN-SUFFIX,bjpsuk.fray-id.com,REJECT
 DOMAIN-SUFFIX,bjqnpe.i-office1.net,REJECT
+DOMAIN-SUFFIX,bjuser.jpush.cn,REJECT
 DOMAIN-SUFFIX,bjuvux.andgino.jp,REJECT
 DOMAIN-SUFFIX,bk.brookeo.fr,REJECT
 DOMAIN-SUFFIX,bke.actonservice.com,REJECT
@@ -8384,6 +8385,8 @@ DOMAIN-SUFFIX,cdnwidget.com,REJECT
 DOMAIN-SUFFIX,cdp.cifinancial.com,REJECT
 DOMAIN-SUFFIX,cdrive.compellent.com,REJECT
 DOMAIN-SUFFIX,cdtm.cdiscount.com,REJECT
+DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn,REJECT
+DOMAIN-SUFFIX,ce3e75d5.jpush.cn,REJECT
 DOMAIN-SUFFIX,ceggfe.msc-kreuzfahrten.de,REJECT
 DOMAIN-SUFFIX,celigo.actonservice.com,REJECT
 DOMAIN-SUFFIX,cellstats.mako.co.il,REJECT
@@ -9030,6 +9033,7 @@ DOMAIN-SUFFIX,confiant-integrations.net,REJECT
 DOMAIN-SUFFIX,confiant.msn.com,REJECT
 DOMAIN-SUFFIX,config.chsmarttv.com,REJECT
 DOMAIN-SUFFIX,config.inmobi.com,REJECT
+DOMAIN-SUFFIX,config.jpush.cn,REJECT
 DOMAIN-SUFFIX,configure.adlermode.com,REJECT
 DOMAIN-SUFFIX,confirm.aon.com,REJECT
 DOMAIN-SUFFIX,confirm.ptvgroup.com,REJECT
@@ -14972,6 +14976,7 @@ DOMAIN-SUFFIX,ilpostoplus.openapp.link,REJECT
 DOMAIN-SUFFIX,iltcaf.immobilienscout24.de,REJECT
 DOMAIN-SUFFIX,ilvqos.lyst.es,REJECT
 DOMAIN-SUFFIX,im-x.jd.com,REJECT
+DOMAIN-SUFFIX,im64.jpush.cn,REJECT
 DOMAIN-SUFFIX,image-ad.sm.cn,REJECT
 DOMAIN-SUFFIX,image.ard.de,REJECT
 DOMAIN-SUFFIX,image.deginvest.de,REJECT
@@ -16789,7 +16794,6 @@ DOMAIN-SUFFIX,jhzwle.ryuryumall.jp,REJECT
 DOMAIN-SUFFIX,jiciqm.antalyahomes.com,REJECT
 DOMAIN-SUFFIX,jifflenow.actonservice.com,REJECT
 DOMAIN-SUFFIX,jifjai.instamotion.com,REJECT
-DOMAIN-SUFFIX,jiguang.cn,REJECT
 DOMAIN-SUFFIX,jiktq0fr9hv6.meleton.ru,REJECT
 DOMAIN-SUFFIX,jinair.nsc.jinair.com,REJECT
 DOMAIN-SUFFIX,jinair.sc.jinair.com,REJECT
@@ -16912,7 +16916,6 @@ DOMAIN-SUFFIX,jponmlkj.carte-gr.total.fr,REJECT
 DOMAIN-SUFFIX,jprbql.jdsports.fr,REJECT
 DOMAIN-SUFFIX,jptgtr.astellas.jp,REJECT
 DOMAIN-SUFFIX,jptobh.network.com.tr,REJECT
-DOMAIN-SUFFIX,jpush.cn,REJECT
 DOMAIN-SUFFIX,jpush.html5.qq.com,REJECT
 DOMAIN-SUFFIX,jpush.io,REJECT
 DOMAIN-SUFFIX,jpwfkn.besthotels.es,REJECT
@@ -25934,6 +25937,7 @@ DOMAIN-SUFFIX,s.innoq.com,REJECT
 DOMAIN-SUFFIX,s.insidehalton.com,REJECT
 DOMAIN-SUFFIX,s.insideottawavalley.com,REJECT
 DOMAIN-SUFFIX,s.inspectelement.co,REJECT
+DOMAIN-SUFFIX,s.jpush.cn,REJECT
 DOMAIN-SUFFIX,s.justblinds.com,REJECT
 DOMAIN-SUFFIX,s.latam.cemex.com,REJECT
 DOMAIN-SUFFIX,s.leolabs.org,REJECT
@@ -27709,6 +27713,7 @@ DOMAIN-SUFFIX,singleplatform.actonservice.com,REJECT
 DOMAIN-SUFFIX,sinkou.tireshop.com.br,REJECT
 DOMAIN-SUFFIX,sinmo.chasecenter.com,REJECT
 DOMAIN-SUFFIX,sipulo.katies.com.au,REJECT
+DOMAIN-SUFFIX,sis-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,sis8.premieremoisson.com,REJECT
 DOMAIN-SUFFIX,sisdtb.climatempo.com.br,REJECT
 DOMAIN-SUFFIX,sit-metrics.nab.com.au,REJECT
@@ -31696,6 +31701,8 @@ DOMAIN-SUFFIX,ssmr.nuro.jp,REJECT
 DOMAIN-SUFFIX,ssmr.so-net.ne.jp,REJECT
 DOMAIN-SUFFIX,ssmr.sonynetwork.co.jp,REJECT
 DOMAIN-SUFFIX,ssmr2.so-net.ne.jp,REJECT
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp.rambler.ru,REJECT
 DOMAIN-SUFFIX,ssp.seznam.cz,REJECT
 DOMAIN-SUFFIX,sspkbf.ragtag.jp,REJECT
@@ -32240,6 +32247,7 @@ DOMAIN-SUFFIX,stats-bq.stylight.net,REJECT
 DOMAIN-SUFFIX,stats-dc1.frz.io,REJECT
 DOMAIN-SUFFIX,stats-dev.brid.tv,REJECT
 DOMAIN-SUFFIX,stats-factory.digitregroup.io,REJECT
+DOMAIN-SUFFIX,stats-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats-locations.com,REJECT
 DOMAIN-SUFFIX,stats-messages.gifs.com,REJECT
 DOMAIN-SUFFIX,stats-newyork1.bloxcms.com,REJECT
@@ -32603,6 +32611,7 @@ DOMAIN-SUFFIX,stats.jetzt-aktivieren.de,REJECT
 DOMAIN-SUFFIX,stats.jhsheridan.com,REJECT
 DOMAIN-SUFFIX,stats.jjude.com,REJECT
 DOMAIN-SUFFIX,stats.joaopedro.dev,REJECT
+DOMAIN-SUFFIX,stats.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats.jsbible.com,REJECT
 DOMAIN-SUFFIX,stats.jtrees.io,REJECT
 DOMAIN-SUFFIX,stats.jun-etan.com,REJECT
@@ -37681,6 +37690,7 @@ DOMAIN-SUFFIX,tsbmkf.zonnebrillen.com,REJECT
 DOMAIN-SUFFIX,tse.telerama.fr,REJECT
 DOMAIN-SUFFIX,tsedvc.aboutyou.ch,REJECT
 DOMAIN-SUFFIX,tshuxi.bbqguys.com,REJECT
+DOMAIN-SUFFIX,tsis.jpush.cn,REJECT
 DOMAIN-SUFFIX,tsj0.madeindesign.com,REJECT
 DOMAIN-SUFFIX,tsliat.medme.pl,REJECT
 DOMAIN-SUFFIX,tsp.onjoyri.de,REJECT
@@ -38075,6 +38085,7 @@ DOMAIN-SUFFIX,usdbbx.mmartan.com.br,REJECT
 DOMAIN-SUFFIX,use.fvr.to,REJECT
 DOMAIN-SUFFIX,use.lunos.app,REJECT
 DOMAIN-SUFFIX,user-metrics.onthemarket.com,REJECT
+DOMAIN-SUFFIX,user.jpush.cn,REJECT
 DOMAIN-SUFFIX,userexperience.thehut.net,REJECT
 DOMAIN-SUFFIX,users.rentbabe.com,REJECT
 DOMAIN-SUFFIX,usersegment.wpdigital.net,REJECT

@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-30 08:01:53 (北京时间)
-#!rule_count = 29093
+#!update = 2026-12-31 08:03:05 (北京时间)
+#!rule_count = 29100
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -1013,6 +1013,7 @@ DOMAIN-SUFFIX,ads-pixiv.net,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
 DOMAIN-SUFFIX,ads.yandex,PROXY
 DOMAIN-SUFFIX,adsadvisor.io,PROXY
+DOMAIN-SUFFIX,adsbygoogle.com,PROXY
 DOMAIN-SUFFIX,adsense.com,PROXY
 DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY
 DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY
@@ -4194,6 +4195,7 @@ DOMAIN-SUFFIX,blurams.app,PROXY
 DOMAIN-SUFFIX,blurams.com,PROXY
 DOMAIN-SUFFIX,blylq.buzz,PROXY
 DOMAIN-SUFFIX,blz-contentstack.com,PROXY
+DOMAIN-SUFFIX,blzstatic.com,PROXY
 DOMAIN-SUFFIX,bm-bank.ru,PROXY
 DOMAIN-SUFFIX,bmdru.com,PROXY
 DOMAIN-SUFFIX,bmfinn.com,PROXY
@@ -18658,6 +18660,7 @@ DOMAIN-SUFFIX,nudekenya.com,PROXY
 DOMAIN-SUFFIX,nudelive.com,PROXY
 DOMAIN-SUFFIX,nudematurewomenpics.com,PROXY
 DOMAIN-SUFFIX,nudemilfporn.com,PROXY
+DOMAIN-SUFFIX,nudeov.com,PROXY
 DOMAIN-SUFFIX,nudes7.com,PROXY
 DOMAIN-SUFFIX,nudespree.com,PROXY
 DOMAIN-SUFFIX,nudeteen.org,PROXY
@@ -20721,6 +20724,7 @@ DOMAIN-SUFFIX,prostoporno.net,PROXY
 DOMAIN-SUFFIX,prostores.com,PROXY
 DOMAIN-SUFFIX,prostudiobeatscybersale.com,PROXY
 DOMAIN-SUFFIX,prothots.com,PROXY
+DOMAIN-SUFFIX,protobuf.dev,PROXY
 DOMAIN-SUFFIX,proton.me,PROXY
 DOMAIN-SUFFIX,protondb.com,PROXY
 DOMAIN-SUFFIX,protonmail.ch,PROXY
@@ -22044,6 +22048,7 @@ DOMAIN-SUFFIX,screenwisetrends.com,PROXY
 DOMAIN-SUFFIX,screenwisetrendspanel.com,PROXY
 DOMAIN-SUFFIX,screw-my-wife.com,PROXY
 DOMAIN-SUFFIX,scribd.com,PROXY
+DOMAIN-SUFFIX,scriptcat.org,PROXY
 DOMAIN-SUFFIX,scripts-for-ucoz.ru,PROXY
 DOMAIN-SUFFIX,scriptspot.com,PROXY
 DOMAIN-SUFFIX,scrolller.com,PROXY
@@ -26413,6 +26418,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com,PROXY
 DOMAIN-SUFFIX,vmwservices.com,PROXY
 DOMAIN-SUFFIX,vmwxw.com,PROXY
 DOMAIN-SUFFIX,vnanchoi.ca,PROXY
+DOMAIN-SUFFIX,vneshtbank.ru,PROXY
 DOMAIN-SUFFIX,vnet.link,PROXY
 DOMAIN-SUFFIX,vnware.net,PROXY
 DOMAIN-SUFFIX,voa.mobi,PROXY
@@ -27372,6 +27378,7 @@ DOMAIN-SUFFIX,wordpress.org,PROXY
 DOMAIN-SUFFIX,wordpress.tv,PROXY
 DOMAIN-SUFFIX,work2icu.org,PROXY
 DOMAIN-SUFFIX,workatruna.com,PROXY
+DOMAIN-SUFFIX,workbuddy.ai,PROXY
 DOMAIN-SUFFIX,workerdemo.org.hk,PROXY
 DOMAIN-SUFFIX,workerempowerment.org,PROXY
 DOMAIN-SUFFIX,workers.dev,PROXY
