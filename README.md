@@ -27,12 +27,12 @@
 | `Shadowrocket/private.module` | 局域网分流 | Shadowrocket 私有 IP + 局域网域名直连模块 | Surge 模块 |
 | `Shadowrocket/proxy.module` | 代理分流 | Shadowrocket 代理域名与国外服务模块 | Surge 模块 |
 
-- 最后更新时间：2026-12-30 08:01:35
-- DIRECT_DOMAIN 规则数：108419，update +9
-- DIRECT_IP 规则数：5401，update -3
-- REJECT_DOMAIN 规则数：40763，update +0
+- 最后更新时间：2026-12-31 08:02:44
+- DIRECT_DOMAIN 规则数：108418，update -1
+- DIRECT_IP 规则数：5399，update -2
+- REJECT_DOMAIN 规则数：40774，update +11
 - REJECT_IP 规则数：56，update +0
-- NO_CN_DOMAIN 规则数：29093，update +24
+- NO_CN_DOMAIN 规则数：29100，update +7
 
 ---
 
