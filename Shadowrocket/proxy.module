@@ -2,8 +2,8 @@
 #!desc = 非中国大陆/需要代理访问的域名与服务规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2026-12-31 08:03:05 (北京时间)
-#!rule_count = 29100
+#!update = 2027-01-01 08:01:19 (北京时间)
+#!rule_count = 29101
 
 [Rule]
 DOMAIN-SUFFIX,000webhost.com,PROXY
@@ -25056,6 +25056,7 @@ DOMAIN-SUFFIX,tsundora.com,PROXY
 DOMAIN-SUFFIX,tsuradou.noonvob.com,PROXY
 DOMAIN-SUFFIX,tsyum.com,PROXY
 DOMAIN-SUFFIX,tt-rss.org,PROXY
+DOMAIN-SUFFIX,tt.ru,PROXY
 DOMAIN-SUFFIX,tt1069.com,PROXY
 DOMAIN-SUFFIX,ttcdn-us.com,PROXY
 DOMAIN-SUFFIX,ttl.com.tw,PROXY
