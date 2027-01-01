@@ -250,12 +250,13 @@ rule-providers:
 
 | 上游源 | 用途 |
 |--------|------|
-| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | **核心基础** — Mihomo 官方生态 CN / 大厂 `@cn` CDN / GFW / GeoIP / Private |
-| [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 直连域名、私有 IP、GFW 与非大陆代理域名 |
-| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 增强版直连域名与非大陆代理域名 |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | **核心基础** — Mihomo 官方生态 CN / 大厂 `@cn` CDN / 广告联盟 (`category-ads-all`) / GFW / GeoIP / Private |
+| [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD) | 中文互联网高命中 DNS 级去广告合集（融合 EasyList China / AdGuard DNS / 乘风等并经防误杀清洗） |
+| [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) | 国内本土 App 开屏与 SDK 精简广告拦截 |
+| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | HttpDNS 拦截及中国/代理规则 |
+| [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 私有 IP、GFW 与非大陆代理域名 |
+| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 增强版非大陆代理域名 |
 | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 经典中国直连域名 |
-| [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) | 国内本土 App 精简广告与追踪拦截 |
-| [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 隐私追踪拦截、HttpDNS 拦截及中国/代理规则 |
 | [gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) | 中国运营商权威 IPv4/IPv6 段 |
 | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | V2Fly 社区域名列表 — 中国域名白名单原始数据（自动剔除 `@ads`） |
 
@@ -266,7 +267,7 @@ rule-providers:
 ```mermaid
 graph TD
     A[外部定时触发器<br/>cron-job.org 精准推送] --> B[sync.yml / repository_dispatch]
-    B --> C[fetch_and_filter.py<br/>抓取 14 个数据源清洗去重]
+    B --> C[fetch_and_filter.py<br/>抓取精选上游数据源清洗去重]
     C --> D[生成 output/ 纯文本规则]
     
     D --> E[compile_mihomo.py]

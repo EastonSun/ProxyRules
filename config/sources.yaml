@@ -18,15 +18,13 @@ sources:
   # ──────────────────────────────────────────────────────────
   # 1. Loyalsoldier/clash-rules — 每日自动构建
   #    格式: YAML payload: 列表 (clash-rule-set)
+  #    注: 已移除 direct.txt（其上游合并了 dnsmasq-china-list 约 7 万冷门长尾域名）
   # ──────────────────────────────────────────────────────────
   - name: Loyalsoldier/clash-rules
-    description: Clash 规则集 — 直连/代理/GFW/局域网
+    description: Clash 规则集 — 代理/GFW/局域网
     enabled: true
     base_url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release
     files:
-      - path: direct.txt
-        format: clash-rule-set
-        category: direct_domain
       - path: lancidr.txt
         format: ip-cidr
         category: private_ip
@@ -40,15 +38,13 @@ sources:
   # ──────────────────────────────────────────────────────────
   # 2. Loyalsoldier/v2ray-rules-dat — 每日构建
   #    格式: 纯域名，一行一个 (bare-domain)
+  #    注: 已移除 direct-list.txt（同上，避免引入海量长尾直连域名撑爆 iOS 内存）
   # ──────────────────────────────────────────────────────────
   - name: Loyalsoldier/v2ray-rules-dat
-    description: v2ray 路由规则 — 增强版直连/代理列表
+    description: v2ray 路由规则 — 增强版代理列表
     enabled: true
     base_url: https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release
     files:
-      - path: direct-list.txt
-        format: bare-domain
-        category: direct_domain
       - path: proxy-list.txt
         format: bare-domain
         category: no_cn_domain
@@ -78,16 +74,27 @@ sources:
         category: reject_domain
 
   # ──────────────────────────────────────────────────────────
-  # 5. blackmatrix7/ios_rule_script — 按服务细分规则库
+  # 5. privacy-protection-tools/anti-AD — 高命中 DNS 级去广告合集
+  #    融合 EasyList China / AdGuard DNS / 乘风等并经防误杀清洗
+  # ──────────────────────────────────────────────────────────
+  - name: privacy-protection-tools/anti-AD
+    description: 中文互联网高命中 DNS 级去广告合集（融合 EasyList China/AdGuard DNS/乘风等并经防误杀清洗）
+    enabled: true
+    base_url: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master
+    files:
+      - path: anti-ad-domains.txt
+        format: bare-domain
+        category: reject_domain
+
+  # ──────────────────────────────────────────────────────────
+  # 6. blackmatrix7/ios_rule_script — 按服务细分规则库
+  #    注: 已移除 Privacy.list（约 3.9 万海外小众追踪子域，内存占比高但对可见广告拦截低）
   # ──────────────────────────────────────────────────────────
   - name: blackmatrix7/ios_rule_script
-    description: 隐私追踪拦截、HttpDNS 拦截及中国/代理规则
+    description: HttpDNS 拦截及中国/代理规则
     enabled: true
     base_url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master
     files:
-      - path: rule/Clash/Privacy/Privacy.list
-        format: domain-list
-        category: reject_domain
       - path: rule/Clash/BlockHttpDNS/BlockHttpDNS.yaml
         format: domain-list
         category: reject_domain
@@ -99,7 +106,7 @@ sources:
         category: no_cn_domain
 
   # ──────────────────────────────────────────────────────────
-  # 6. gaoyifan/china-operator-ip — 中国运营商权威 IP 段
+  # 7. gaoyifan/china-operator-ip — 中国运营商权威 IP 段
   # ──────────────────────────────────────────────────────────
   - name: gaoyifan/china-operator-ip
     description: 中国运营商 IP 段（持续维护，IPv4/IPv6 聚合度高）
@@ -111,11 +118,11 @@ sources:
         category: direct_ip
 
   # ──────────────────────────────────────────────────────────
-  # 7. MetaCubeX/meta-rules-dat — Mihomo 官方生态
-  #    仅保留汇总列表与核心大厂 @cn，移除与 cn.list 重复的子文件及误配的 @ads
+  # 8. MetaCubeX/meta-rules-dat — Mihomo 官方生态
+  #    保留汇总列表、核心大厂 @cn 与官方广告联盟列表 category-ads-all
   # ──────────────────────────────────────────────────────────
   - name: MetaCubeX/meta-rules-dat
-    description: Mihomo 官方生态规则 — CN/核心大厂 CDN/GFW/GeoIP/Private
+    description: Mihomo 官方生态规则 — CN/核心大厂 CDN/广告联盟/GFW/GeoIP/Private
     enabled: true
     base_url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta
     files:
@@ -140,6 +147,9 @@ sources:
       - path: geo/geosite/category-games@cn.list
         format: bare-domain
         category: direct_domain
+      - path: geo/geosite/category-ads-all.list
+        format: bare-domain
+        category: reject_domain
       - path: geo/geosite/gfw.list
         format: bare-domain
         category: no_cn_domain
@@ -154,7 +164,7 @@ sources:
         category: private_domain
 
   # ──────────────────────────────────────────────────────────
-  # 8. v2fly/domain-list-community — V2Fly 社区域名列表
+  # 9. v2fly/domain-list-community — V2Fly 社区域名列表
   #    cn 是入口文件，递归解析 category-*-cn 和独立服务文件（自动过滤 @ads）
   # ──────────────────────────────────────────────────────────
   - name: v2fly/domain-list-community
