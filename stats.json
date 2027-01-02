@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01 13:58:28",
-  "direct_domain": 107662,
-  "direct_ip": 5407,
+  "timestamp": "2027-01-02 08:01:14",
+  "direct_domain": 107661,
+  "direct_ip": 5411,
   "no_cn_domain": 28918,
   "private_domain": 131,
   "private_ip": 25,
-  "reject_domain": 108638,
+  "reject_domain": 108936,
   "reject_ip": 46
 }

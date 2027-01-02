@@ -2,8 +2,8 @@
 #!desc = 中国大陆域名、CDN与IP直连规则
 #!author = ProxyRules
 #!homepage = https://github.com/EastonSun/ProxyRules
-#!update = 2027-01-01 13:58:59 (北京时间)
-#!rule_count = 113069
+#!update = 2027-01-02 08:01:31 (北京时间)
+#!rule_count = 113072
 
 [Rule]
 DOMAIN-SUFFIX,0.zone,DIRECT
@@ -29374,7 +29374,6 @@ DOMAIN-SUFFIX,easipay.net,DIRECT
 DOMAIN-SUFFIX,easitcn.com,DIRECT
 DOMAIN-SUFFIX,easiu.com,DIRECT
 DOMAIN-SUFFIX,easonad.com,DIRECT
-DOMAIN-SUFFIX,easou.com,DIRECT
 DOMAIN-SUFFIX,east-regis.com,DIRECT
 DOMAIN-SUFFIX,east.net,DIRECT
 DOMAIN-SUFFIX,east263.com,DIRECT
@@ -111049,6 +111048,7 @@ IP-CIDR,223.122.26.0/23,DIRECT,no-resolve
 IP-CIDR,223.122.29.0/24,DIRECT,no-resolve
 IP-CIDR,223.122.5.0/24,DIRECT,no-resolve
 IP-CIDR,223.122.6.0/23,DIRECT,no-resolve
+IP-CIDR,223.123.122.0/23,DIRECT,no-resolve
 IP-CIDR,223.123.176.0/22,DIRECT,no-resolve
 IP-CIDR,223.123.180.0/23,DIRECT,no-resolve
 IP-CIDR,223.123.182.0/24,DIRECT,no-resolve
@@ -111056,6 +111056,9 @@ IP-CIDR,223.123.198.0/23,DIRECT,no-resolve
 IP-CIDR,223.123.206.0/23,DIRECT,no-resolve
 IP-CIDR,223.123.208.0/20,DIRECT,no-resolve
 IP-CIDR,223.123.224.0/19,DIRECT,no-resolve
+IP-CIDR,223.123.50.0/23,DIRECT,no-resolve
+IP-CIDR,223.123.52.0/23,DIRECT,no-resolve
+IP-CIDR,223.123.68.0/23,DIRECT,no-resolve
 IP-CIDR,223.124.0.0/14,DIRECT,no-resolve
 IP-CIDR,223.128.0.0/15,DIRECT,no-resolve
 IP-CIDR,223.144.0.0/12,DIRECT,no-resolve
